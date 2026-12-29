@@ -1,0 +1,153 @@
+{
+ "10.1093/pubmed/fdag073": {
+  "doi": "10.1093/pubmed/fdag073",
+  "title": "Workplace and age associated with severity of occupational injuries and cardiovascular emergencies: a nationwide study in Japan",
+  "authors": [
+   "Ratanachina Jate",
+   "Hirayama Atsushi",
+   "Kitamura Tetsuhisa",
+   "Kiyohara Kosuke",
+   "Kawasaki Ryo"
+  ],
+  "journal": "Journal of Public Health",
+  "year": 2026,
+  "volume": "48",
+  "issue": "4",
+  "page": "898-907",
+  "published": [
+   2026,
+   10,
+   21
+  ]
+ },
+ "10.1093/pubmed/fdab407": {
+  "doi": "10.1093/pubmed/fdab407",
+  "title": "Virtual reality for public health: a study on a VR intervention to enhance occupational injury prevention",
+  "authors": [
+   "Namkoong Kang",
+   "Chen Junhan",
+   "Leach John",
+   "Song Yongwook",
+   "Vincent Stacy",
+   "Byrd Alex P",
+   "Mazur Joan"
+  ],
+  "journal": "Journal of Public Health",
+  "year": 2022,
+  "volume": "45",
+  "issue": "1",
+  "page": "136-144",
+  "published": [
+   2022,
+   1,
+   20
+  ]
+ },
+ "10.1093/pubmed/fdae062": {
+  "doi": "10.1093/pubmed/fdae062",
+  "title": "Epidemiological anomaly detection in Philippine public health surveillance data through Newcomb-Benford analysis",
+  "authors": [
+   "Parreño Samuel John E"
+  ],
+  "journal": "Journal of Public Health",
+  "year": 2024,
+  "volume": "46",
+  "issue": "3",
+  "page": "e483-e493",
+  "published": [
+   2024,
+   5,
+   1
+  ]
+ },
+ "10.1093/pubmed/fdaa193": {
+  "doi": "10.1093/pubmed/fdaa193",
+  "title": "Using Benford’s law to assess the quality of COVID-19 register data in Brazil",
+  "authors": [
+   "Silva Lucas",
+   "Figueiredo Filho Dalson"
+  ],
+  "journal": "Journal of Public Health",
+  "year": 2020,
+  "volume": "43",
+  "issue": "1",
+  "page": "107-110",
+  "published": [
+   2020,
+   10,
+   24
+  ]
+ },
+ "10.1093/pubmed/fdaf076": {
+  "doi": "10.1093/pubmed/fdaf076",
+  "title": "Still dealing with paracetamol overdoses: epidemiology and quality of data collected in the Scottish health system from 2010 to 2023",
+  "authors": [
+   "Ali Nasloon",
+   "Radley Andrew",
+   "De Paoli Giorgia"
+  ],
+  "journal": "Journal of Public Health",
+  "year": 2025,
+  "volume": "47",
+  "issue": "4",
+  "page": "721-727",
+  "published": [
+   2025,
+   7,
+   4
+  ]
+ },
+ "10.1093/pubmed/fdae299": {
+  "doi": "10.1093/pubmed/fdae299",
+  "title": "Sources of bias in studies reporting birth prevalence of congenital anomalies: a scoping review and reporting checklist",
+  "authors": [
+   "Dharmarajan Sumedha",
+   "Bhide Prajkta",
+   "Kar Anita"
+  ],
+  "journal": "Journal of Public Health",
+  "year": 2024,
+  "volume": "47",
+  "issue": "1",
+  "page": "e38-e55",
+  "published": [
+   2024,
+   11,
+   25
+  ]
+ },
+ "10.1093/pubmed/fdae131": {
+  "doi": "10.1093/pubmed/fdae131",
+  "title": "Occupational health and safety intervention strategies for MSMEs in Indonesia",
+  "authors": [
+   "Mahendra I Gede Budi"
+  ],
+  "journal": "Journal of Public Health",
+  "year": 2024,
+  "volume": "47",
+  "issue": "1",
+  "page": "e154-e155",
+  "published": [
+   2024,
+   7,
+   16
+  ]
+ },
+ "10.1093/pubmed/fdab161": {
+  "doi": "10.1093/pubmed/fdab161",
+  "title": "COVID-19 deaths in the USA: Benford’s law and under-reporting",
+  "authors": [
+   "Campolieti Michele"
+  ],
+  "journal": "Journal of Public Health",
+  "year": 2021,
+  "volume": "44",
+  "issue": "2",
+  "page": "e268-e271",
+  "published": [
+   2021,
+   5,
+   24
+  ]
+ }
+}

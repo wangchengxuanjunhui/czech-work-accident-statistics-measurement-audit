@@ -1,0 +1,402 @@
+{
+ "checked_at": "2026-12-29T18:59:46",
+ "n_checks": 74,
+ "n_pass": 74,
+ "n_fail": 0,
+ "checks": [
+  {
+   "check": "pdf_pages_91",
+   "pass": true,
+   "value": 91
+  },
+  {
+   "check": "t412_years_2015_2025",
+   "pass": true,
+   "value": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  {
+   "check": "t412_2015_all_sum",
+   "pass": true,
+   "value": 46331
+  },
+  {
+   "check": "t412_2015_gt3_sum",
+   "pass": true,
+   "value": 45621
+  },
+  {
+   "check": "t412_2015_severe_sum",
+   "pass": true,
+   "value": 1311
+  },
+  {
+   "check": "t412_2015_fatal_sum",
+   "pass": true,
+   "value": 131
+  },
+  {
+   "check": "t412_2016_all_sum",
+   "pass": true,
+   "value": 47379
+  },
+  {
+   "check": "t412_2016_gt3_sum",
+   "pass": true,
+   "value": 46713
+  },
+  {
+   "check": "t412_2016_severe_sum",
+   "pass": true,
+   "value": 1315
+  },
+  {
+   "check": "t412_2016_fatal_sum",
+   "pass": true,
+   "value": 104
+  },
+  {
+   "check": "t412_2017_all_sum",
+   "pass": true,
+   "value": 47491
+  },
+  {
+   "check": "t412_2017_gt3_sum",
+   "pass": true,
+   "value": 46870
+  },
+  {
+   "check": "t412_2017_severe_sum",
+   "pass": true,
+   "value": 1146
+  },
+  {
+   "check": "t412_2017_fatal_sum",
+   "pass": true,
+   "value": 95
+  },
+  {
+   "check": "t412_2018_all_sum",
+   "pass": true,
+   "value": 46223
+  },
+  {
+   "check": "t412_2018_gt3_sum",
+   "pass": true,
+   "value": 45666
+  },
+  {
+   "check": "t412_2018_severe_sum",
+   "pass": true,
+   "value": 1148
+  },
+  {
+   "check": "t412_2018_fatal_sum",
+   "pass": true,
+   "value": 123
+  },
+  {
+   "check": "t412_2019_all_sum",
+   "pass": true,
+   "value": 44552
+  },
+  {
+   "check": "t412_2019_gt3_sum",
+   "pass": true,
+   "value": 43959
+  },
+  {
+   "check": "t412_2019_severe_sum",
+   "pass": true,
+   "value": 1007
+  },
+  {
+   "check": "t412_2019_fatal_sum",
+   "pass": true,
+   "value": 92
+  },
+  {
+   "check": "t412_2020_all_sum",
+   "pass": true,
+   "value": 41358
+  },
+  {
+   "check": "t412_2020_gt3_sum",
+   "pass": true,
+   "value": 40569
+  },
+  {
+   "check": "t412_2020_severe_sum",
+   "pass": true,
+   "value": 830
+  },
+  {
+   "check": "t412_2020_fatal_sum",
+   "pass": true,
+   "value": 108
+  },
+  {
+   "check": "t412_2021_all_sum",
+   "pass": true,
+   "value": 44933
+  },
+  {
+   "check": "t412_2021_gt3_sum",
+   "pass": true,
+   "value": 43980
+  },
+  {
+   "check": "t412_2021_severe_sum",
+   "pass": true,
+   "value": 788
+  },
+  {
+   "check": "t412_2021_fatal_sum",
+   "pass": true,
+   "value": 88
+  },
+  {
+   "check": "t412_2022_all_sum",
+   "pass": true,
+   "value": 44608
+  },
+  {
+   "check": "t412_2022_gt3_sum",
+   "pass": true,
+   "value": 43561
+  },
+  {
+   "check": "t412_2022_severe_sum",
+   "pass": true,
+   "value": 797
+  },
+  {
+   "check": "t412_2022_fatal_sum",
+   "pass": true,
+   "value": 88
+  },
+  {
+   "check": "t412_2023_all_sum",
+   "pass": true,
+   "value": 43476
+  },
+  {
+   "check": "t412_2023_gt3_sum",
+   "pass": true,
+   "value": 42500
+  },
+  {
+   "check": "t412_2023_severe_sum",
+   "pass": true,
+   "value": 732
+  },
+  {
+   "check": "t412_2023_fatal_sum",
+   "pass": true,
+   "value": 77
+  },
+  {
+   "check": "t412_2024_all_sum",
+   "pass": true,
+   "value": 43815
+  },
+  {
+   "check": "t412_2024_gt3_sum",
+   "pass": true,
+   "value": 42756
+  },
+  {
+   "check": "t412_2024_severe_sum",
+   "pass": true,
+   "value": 746
+  },
+  {
+   "check": "t412_2024_fatal_sum",
+   "pass": true,
+   "value": 70
+  },
+  {
+   "check": "t412_2025_all_sum",
+   "pass": true,
+   "value": 43704
+  },
+  {
+   "check": "t412_2025_gt3_sum",
+   "pass": true,
+   "value": 42541
+  },
+  {
+   "check": "t412_2025_severe_sum",
+   "pass": true,
+   "value": 783
+  },
+  {
+   "check": "t412_2025_fatal_sum",
+   "pass": true,
+   "value": 87
+  },
+  {
+   "check": "t412_2015_all",
+   "pass": true,
+   "value": 46331
+  },
+  {
+   "check": "t412_2015_gt3",
+   "pass": true,
+   "value": 45621
+  },
+  {
+   "check": "t412_2015_severe",
+   "pass": true,
+   "value": 1311
+  },
+  {
+   "check": "t412_2015_fatal",
+   "pass": true,
+   "value": 131
+  },
+  {
+   "check": "t412_2024_all",
+   "pass": true,
+   "value": 43815
+  },
+  {
+   "check": "t412_2024_fatal",
+   "pass": true,
+   "value": 70
+  },
+  {
+   "check": "t412_2025_all",
+   "pass": true,
+   "value": 43704
+  },
+  {
+   "check": "t412_2025_gt3",
+   "pass": true,
+   "value": 42541
+  },
+  {
+   "check": "t412_2025_severe",
+   "pass": true,
+   "value": 783
+  },
+  {
+   "check": "t412_2025_fatal",
+   "pass": true,
+   "value": 87
+  },
+  {
+   "check": "insured_2015",
+   "pass": true,
+   "value": 4507.0
+  },
+  {
+   "check": "insured_2024",
+   "pass": true,
+   "value": 4764.8
+  },
+  {
+   "check": "insured_2025",
+   "pass": true,
+   "value": 4706.8
+  },
+  {
+   "check": "insured_years_11",
+   "pass": true,
+   "value": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  {
+   "check": "rate_2015",
+   "pass": true,
+   "value": 1028.0
+  },
+  {
+   "check": "rate_2024",
+   "pass": true,
+   "value": 919.6
+  },
+  {
+   "check": "rate_2025",
+   "pass": true,
+   "value": 928.5
+  },
+  {
+   "check": "frate_2015",
+   "pass": true,
+   "value": 2.91
+  },
+  {
+   "check": "frate_2025",
+   "pass": true,
+   "value": 1.85
+  },
+  {
+   "check": "text_dpp_note",
+   "pass": true,
+   "value": "Od roku 2024 nejsou zahrnuty osoby pracu"
+  },
+  {
+   "check": "text_dup_2022_note",
+   "pass": true,
+   "value": "Údaje za rok 2022 nejsou z metodických d"
+  },
+  {
+   "check": "text_esaw_677",
+   "pass": true,
+   "value": "677"
+  },
+  {
+   "check": "text_esaw_rank16",
+   "pass": true,
+   "value": "16. místo"
+  },
+  {
+   "check": "text_esaw_eu27_1500",
+   "pass": true,
+   "value": "1 500"
+  },
+  {
+   "check": "docx_has_t412_2014_2024_segment",
+   "pass": true,
+   "value": true
+  },
+  {
+   "check": "docx_2024_all_43815",
+   "pass": true,
+   "value": true
+  },
+  {
+   "check": "docx_2015_all_46331",
+   "pass": true,
+   "value": true
+  },
+  {
+   "check": "docx_2015_fatal_131",
+   "pass": true,
+   "value": true
+  }
+ ]
+}

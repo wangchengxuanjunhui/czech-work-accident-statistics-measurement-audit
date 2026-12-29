@@ -1,0 +1,96 @@
+{
+  "generated_at": "2026-12-29 21:26:02",
+  "dpi": 600,
+  "script": "_src/round027_czech/stage3/make_figures_cz.py",
+  "generated_script_sha256": "1d91976c94d14708554b3e37b909ed45262114eb9a98aa084fc9f67040b2e785",
+  "captions_file": "figure_captions.md",
+  "captions_bytes": 2613,
+  "captions_sha256": "c2a3aece29a96e41667563ab6434dca75c0174fd48300807cca3e89ede14bb38",
+  "source_panels": {
+    "cz_main_panel_2015_2025.csv": {
+      "bytes": 2831,
+      "sha256": "6c833ae7c659191a8cd1097c8f40739c8201a28316c140c2df36d7d27eb9ede5"
+    },
+    "cz_esaw_comparison_2015_2024.csv": {
+      "bytes": 1198,
+      "sha256": "0709eb597c61acea37cb00309faedd6a1e37022d01bc2cd59ee526293400f04b"
+    },
+    "stage2_cz_results.json": {
+      "bytes": 21303,
+      "sha256": "f7eecfbd4ef80c20a063a9c33ace128747021168edcf858aff508fadd06f4654"
+    }
+  },
+  "figures": {
+    "Figure1": {
+      "png": {
+        "file": "Figure1_Czech_rates_denominator_decomposition.png",
+        "bytes": 828592,
+        "sha256": "d140d47266befe290fc9266ebc6177ffe6959ee87dc73ad2de6a794f879b73ab",
+        "width_px": 4016,
+        "height_px": 6360,
+        "dpi": [
+          599.9988,
+          599.9988
+        ],
+        "mode": "RGB"
+      },
+      "tif": {
+        "file": "Figure1_Czech_rates_denominator_decomposition.tif",
+        "bytes": 1602054,
+        "sha256": "9f965769e2088ac38b73b53d8b03ee7969508ecdf729de89e2f8547fad15dff0",
+        "width_px": 4016,
+        "height_px": 6360,
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "mode": "RGB"
+      },
+      "source_csv": "Figure1_source.csv",
+      "source_csv_bytes": 2572,
+      "source_csv_sha256": "77dcf019110f3249ebe2be5648433b44508cbecd676b636ba7c64e83d56a8b03",
+      "source_csv_rows": 52,
+      "source_panels": [
+        "cz_main_panel_2015_2025.csv",
+        "stage2_cz_results.json"
+      ],
+      "panels": "A all-accident and more-than-3-day rate 2015-2025, B average sickness-insured persons, C log decomposition and counterfactual rates, D DPP counterfactual for 2024 and the 2024-2025 change"
+    },
+    "Figure2": {
+      "png": {
+        "file": "Figure2_Czech_ESAW_gap_factors.png",
+        "bytes": 686846,
+        "sha256": "5c2f7be556df8e6d61bfeea5c4e0111207ed2bb54e60f6d380547f16043ad0ea",
+        "width_px": 4016,
+        "height_px": 5520,
+        "dpi": [
+          599.9988,
+          599.9988
+        ],
+        "mode": "RGB"
+      },
+      "tif": {
+        "file": "Figure2_Czech_ESAW_gap_factors.tif",
+        "bytes": 1250746,
+        "sha256": "4bba7dd2c432c5591c133f85ea2188e09025c283912bbeb203958272ac7ac669",
+        "width_px": 4016,
+        "height_px": 5520,
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "mode": "RGB"
+      },
+      "source_csv": "Figure2_source.csv",
+      "source_csv_bytes": 2893,
+      "source_csv_sha256": "7721acd18a41bab9bf1589ca32f14fd3baf71d6c6b43f6f7d5d13eef09d7e404",
+      "source_csv_rows": 70,
+      "source_panels": [
+        "cz_esaw_comparison_2015_2024.csv",
+        "cz_main_panel_2015_2025.csv",
+        "stage2_cz_results.json"
+      ],
+      "panels": "A ESAW standardised non-fatal rate and national more-than-3-day rate 2015-2024, B three-factor decomposition 2023 and 2024, C ESAW standardised fatal rate and national fatal rate 2015-2024"
+    }
+  }
+}

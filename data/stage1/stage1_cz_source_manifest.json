@@ -1,0 +1,21 @@
+{
+ "created_at": "2026-12-29T18:59:44",
+ "files": [
+  {
+   "file": "cz_2025_report.pdf",
+   "origin": "https://csu.gov.cz/docs/107508/9c607d15-1a7d-b93a-f9b5-f486d0b11954/26000425p2.pdf?version=1.1",
+   "source_cache_file": "cz_26000425p2.pdf",
+   "bytes": 5106502,
+   "sha256": "2ced2d0a92d0b53350fbb68ace1a7509bb456c75851578f6a6e417bfa10a4688",
+   "sha256_16": "2ced2d0a92d0b533"
+  },
+  {
+   "file": "cz_2024_report.docx",
+   "origin": "https://csu.gov.cz/docs/107508/59da55c9-9377-e3c3-4251-66b6fc817ef1/26000424p2a.docx?version=1.1",
+   "source_cache_file": "cz_26000424p2a.pdf",
+   "bytes": 252134,
+   "sha256": "6876fa215958ca9dfd1cf7379cdba4cf9eed4588091fb6979c451dee20428f7f",
+   "sha256_16": "6876fa215958ca9d"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+  "searched_at": "2026-12-29",
+  "tool": "paper_search (OpenAlex, Crossref, PubMed; Semantic Scholar rate-limited)",
+  "queries": [
+    {
+      "id": "S1",
+      "query": "Czech Republic occupational accidents statistics work incapacity sickness absence",
+      "returned": 15,
+      "top_relevant": [
+        {"title": "Legal Aspects and Statistics of Work Injuries in the Czech Republic", "doi": "10.2478/mape-2018-0075", "year": 2018, "venue": "Multidisciplinary Aspects of Production Engineering", "cited": 2},
+        {"title": "COMPARATIVE ANALYSIS OF LEGAL FRAMEWORK ON WORK ACCIDENTS AND OCCUPATIONAL DISEASES IN CZECH REPUBLIC AND IN PORTUGAL", "doi": "10.24840/978-989-54863-7-3_0001-0010", "year": 2025, "venue": "International Symposium on Occupational Safety and Hygiene: Proceedings Book of the SHO2025", "cited": 0},
+        {"title": "The Effect of Changes in Sickness Insurance on Incapacity for Work in Selected Regions of the Czech Republic", "doi": "10.11118/actaun201664030961", "year": 2016, "venue": "Acta Universitatis Agriculturae et Silviculturae Mendelianae Brunensis", "cited": 0},
+        {"title": "DISABILITY IN ACCIDENT INSURANCE", "doi": "10.32725/jnss.2012.004", "year": 2012, "venue": "Journal of Nursing, Social Studies, Public Health and Rehabilitation", "cited": 0},
+        {"title": "Low-back Pain Disorders as Occupational Diseases in the Czech Republic and 22 European Countries", "doi": "10.21101/cejph.a4185", "year": 2015, "venue": "Central European Journal of Public Health", "cited": 36}
+      ]
+    },
+    {
+      "id": "S2",
+      "query": "occupational injury reporting Czech Republic ESAW data quality",
+      "returned": 12,
+      "top_relevant": [
+        {"title": "Legal Aspects and Statistics of Work Injuries in the Czech Republic", "doi": "10.2478/mape-2018-0075", "year": 2018, "cited": 2},
+        {"title": "Analysis of Work Accidents in Selected Activities in Slovakia, Czech Republic and Austria", "doi": "W2565524256", "year": 2013, "venue": "Croatian journal of forest engineering", "cited": 9},
+        {"title": "Occupational Accidents Assessment by Field of Activity and Investigation Model for Prevention and Control", "doi": "10.3390/safety5010012", "year": 2019, "venue": "Safety", "cited": 87},
+        {"title": "ESAW-Link: Hierarchical Multidimensional Text Classification of Occupational Accident Narratives", "doi": "10.3390/bdcc10120439", "year": 2026, "venue": "Big Data and Cognitive Computing", "cited": 0}
+      ]
+    }
+  ],
+  "paper_get_verified": [
+    {"doi": "10.2478/mape-2018-0075", "authors": ["Martina Krügerová", "Michal Kozieł", "Jana Martiníková"], "year": 2018, "venue": "Multidisciplinary Aspects of Production Engineering", "openalex_crossref_s2": true},
+    {"doi": "10.24840/978-989-54863-7-3_0001-0010", "authors": ["Tomáš Nedělka", "Cláudia Vieira", "Helena Faria", "Paulo Laranjeira"], "year": 2025, "venue": "SHO2025 Proceedings", "crossref_only": true},
+    {"doi": "10.11118/actaun201664030961", "authors": ["Ivana Koštuříková"], "year": 2016, "venue": "Acta Universitatis Agriculturae et Silviculturae Mendelianae Brunensis", "openalex_crossref": true}
+  ],
+  "gap": "No peer-reviewed measurement audit of the Czech ČSÚ work accident four-series (2015-2025) and insured-person denominator found in the searched indexes",
+  "limitations": ["Semantic Scholar rate-limited", "Scopus, Web of Science, Embase, CNKI and Czech-language local indexes not searched", "no full-text reading of the closest papers"]
+}

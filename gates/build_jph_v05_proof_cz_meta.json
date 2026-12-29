@@ -1,0 +1,167 @@
+{
+  "generated": "2026-12-29 21:28:43",
+  "journal": "Journal of Public Health (OUP)",
+  "article_type": "Original Paper",
+  "sources": {
+    "manuscript": {
+      "file": "Manuscript_draft_v0.5.md",
+      "sha256": "b7ed95393f459befd97e2cda57309d89fa753e8f4bfc0f5c010335b7bc922335"
+    },
+    "strobe": {
+      "file": "STROBE_checklist_en_v5_Czech.md",
+      "sha256": "021a9f613979d4403aa088ace7fc69c5cc3353ec28e44202075cbc3322fdca36"
+    },
+    "supp": {
+      "file": "Supplementary_Tables_S1_S6_Czech_v05.md",
+      "sha256": "2b7396468e00f745a0e8046450d5b13b6cf9dd706a1d5cf03b1ffcb9bff1d45e"
+    }
+  },
+  "outputs": {
+    "manuscript": {
+      "docx": "Manuscript_v0.5_JPH_门A校样.docx",
+      "pdf": "Manuscript_v0.5_JPH_门A校样.pdf",
+      "docx_bytes": 1385614,
+      "pdf_bytes": 481667,
+      "docx_sha256": "400d683010511f5cca7636b4cb8167c50bf2cd049a1bd1c33fa07fd5b7e8420f",
+      "pdf_sha256": "d9ac3618527f5a85a2986db10d927ce4d0d53def91326c37ad316a66b30703a1",
+      "pages": 11,
+      "words": 4759,
+      "counts": {
+        "title": 1,
+        "p": 45,
+        "h1": 9,
+        "h2": 19,
+        "numitem": 20,
+        "table": 3,
+        "image": 2,
+        "reference_entries": 20
+      }
+    },
+    "strobe": {
+      "docx": "STROBE_v5_JPH_门A校样.docx",
+      "pdf": "STROBE_v5_JPH_门A校样.pdf",
+      "docx_bytes": 42429,
+      "pdf_bytes": 140595,
+      "docx_sha256": "2d7aed0ed7ce2dd34fbf7b1fc5d4a1ae784b4580e94ae23988bb6a331953d20f",
+      "pdf_sha256": "f25ce6533931483cc3b79101cbef71369374bfeb733c414c73293ca95b7b6aa8",
+      "pages": 2,
+      "words": 1525,
+      "counts": {
+        "title": 1,
+        "p": 3,
+        "table": 1
+      }
+    },
+    "supp": {
+      "docx": "Supplementary_Tables_S1_S6_JPH_v05_门A校样.docx",
+      "pdf": "Supplementary_Tables_S1_S6_JPH_v05_门A校样.pdf",
+      "docx_bytes": 49180,
+      "pdf_bytes": 241502,
+      "docx_sha256": "e19f477576148ec057cd033f49826d609c5375b93c2ad9619a751a46167e83d2",
+      "pdf_sha256": "8b954eec13b332d2a6afab342458e9e494b23664170e3cd663aa7dcc095d1d54",
+      "pages": 3,
+      "words": 1304,
+      "counts": {
+        "title": 1,
+        "p": 8,
+        "h1": 6,
+        "table": 7
+      }
+    }
+  },
+  "checks": {
+    "manuscript": {
+      "docx_paras": 99,
+      "docx_tables": 3,
+      "pdf_pages": 11,
+      "no_placeholder": true,
+      "docx_chars": 34130,
+      "pdf_chars": 34877,
+      "paras_missing_in_pdf": 0,
+      "paras_missing_sample": [],
+      "table_cells_missing_in_pdf": 0,
+      "table_cells_missing_sample": [],
+      "has_page_field": true,
+      "manual_page_breaks": 0,
+      "embedded_media": 2,
+      "front_matter": {
+        "has_title": true,
+        "has_author": true,
+        "has_corresponding_email": true,
+        "has_orcid": true,
+        "single_anonymised_review": true
+      },
+      "required_strings": {
+        "jph_self_cites_in_refs": 3,
+        "repo_url_present": true,
+        "ai_disclosure_count": 2
+      },
+      "abstract_words": 247,
+      "keyword_count": 5,
+      "keywords": [
+        "Occupational injuries",
+        "Population surveillance",
+        "Insurance data",
+        "Data accuracy",
+        "Czech Republic"
+      ],
+      "table_source_count": 3,
+      "table_docx_count": 3,
+      "table_rows_match_source": true,
+      "table_rows_expected": [
+        11,
+        8,
+        6
+      ],
+      "table_rows_docx": [
+        11,
+        8,
+        6
+      ],
+      "image_blocks_source": 2,
+      "reference_entries_source": 20
+    },
+    "strobe": {
+      "docx_paras": 5,
+      "docx_tables": 1,
+      "pdf_pages": 2,
+      "no_placeholder": true,
+      "docx_chars": 10922,
+      "pdf_chars": 11280,
+      "paras_missing_in_pdf": 0,
+      "paras_missing_sample": [],
+      "table_cells_missing_in_pdf": 0,
+      "table_cells_missing_sample": [],
+      "has_page_field": true,
+      "manual_page_breaks": 0,
+      "embedded_media": 0
+    },
+    "supp": {
+      "docx_paras": 22,
+      "docx_tables": 7,
+      "pdf_pages": 3,
+      "no_placeholder": true,
+      "docx_chars": 10535,
+      "pdf_chars": 11398,
+      "paras_missing_in_pdf": 0,
+      "paras_missing_sample": [],
+      "table_cells_missing_in_pdf": 0,
+      "table_cells_missing_sample": [],
+      "has_page_field": true,
+      "manual_page_breaks": 0,
+      "embedded_media": 0
+    }
+  },
+  "format": {
+    "page": "A4",
+    "font": "Times New Roman",
+    "body_pt": 12,
+    "margins_cm": {
+      "manuscript": 2.2,
+      "strobe_supp_landscape": 1.5
+    },
+    "manuscript_headings": "level-1 BOLD CAPS, level-2 bold sentence case",
+    "figure_width_cm": 10.5,
+    "rule": "JPH Original Paper: 2,000-3,000 words, <=4 tables/figures, STROBE for observational studies, single-anonymised review (author identity shown)"
+  }
+}

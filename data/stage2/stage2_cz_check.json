@@ -1,0 +1,315 @@
+{
+ "checked_at": "2026-12-29T19:23:29",
+ "n_checks": 60,
+ "n_pass": 60,
+ "n_fail": 0,
+ "checks": [
+  {
+   "check": "manifest_files_13",
+   "pass": true,
+   "value": 13
+  },
+  {
+   "check": "manifest_hash_match_all",
+   "pass": true,
+   "value": "13/13"
+  },
+  {
+   "check": "main_rows_11",
+   "pass": true,
+   "value": 11
+  },
+  {
+   "check": "main_years_2015_2025",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "main_sex_sums_all_years",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "main_short_equal_all_minus_gt3",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "main_rate_recomputed",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "main_2015_accidents",
+   "pass": true,
+   "value": "46331"
+  },
+  {
+   "check": "main_2025_accidents",
+   "pass": true,
+   "value": "43704"
+  },
+  {
+   "check": "main_2024_fatal_70",
+   "pass": true,
+   "value": "70"
+  },
+  {
+   "check": "main_2025_fatal_87",
+   "pass": true,
+   "value": "87"
+  },
+  {
+   "check": "main_2023_fatal_77",
+   "pass": true,
+   "value": "77"
+  },
+  {
+   "check": "main_insured_2025_4706_8",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "main_insured_sex_2025_sum",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "ind_rows_20",
+   "pass": true,
+   "value": 20
+  },
+  {
+   "check": "ind_gt3_sum_42541",
+   "pass": true,
+   "value": 42541
+  },
+  {
+   "check": "ind_women_sum_15086",
+   "pass": true,
+   "value": 15086
+  },
+  {
+   "check": "ind_C_14558",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "size_rows_6",
+   "pass": true,
+   "value": 6
+  },
+  {
+   "check": "size_gt3_sum_42541",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "size_women_sum_15086",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "esaw_rows_10",
+   "pass": true,
+   "value": 10
+  },
+  {
+   "check": "esaw_2023_sinc_676_8",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "esaw_2023_acn_nr_26113",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "esaw_2023_total_nr_35762",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "esaw_2023_fatal_78",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "esaw_2023_ratio_0_7591",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "esaw_2015_sinc_968_02",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "esaw_api_total_2023",
+   "pass": true,
+   "value": 35762
+  },
+  {
+   "check": "esaw_api_acn_2023",
+   "pass": true,
+   "value": 26113
+  },
+  {
+   "check": "esaw_api_total_2024",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "esaw_api_acn_2024",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "esaw_api_B_2024",
+   "pass": true,
+   "value": 366
+  },
+  {
+   "check": "esaw_api_O_2024",
+   "pass": true,
+   "value": 936
+  },
+  {
+   "check": "dpp_increase_958918",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "dpp_2023_4670825",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "dpp_counterfactual_rate_matches",
+   "pass": true,
+   "value": 765.5
+  },
+  {
+   "check": "dpp_counterfactual_change_matches",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "dpp_footnote_2024_full_docx",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "dpp_2025_total_5025381",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "dpp_2025_uninsured_587307",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "dpp_footnote_text_in_2024_docx",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "rev_cells_2",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "rev_78_to_77",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "rev_suip_77",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "rev_2024_five_sources_70",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "rev_eurostat_2023_78",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "rev_fatal_rate_2023_1_62_1_64",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "esaw_identity_2023",
+   "pass": true,
+   "value": 0.7591
+  },
+  {
+   "check": "esaw_num_factor_0_6144",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "esaw_den_factor_1_3583",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "esaw_std_factor_0_9096",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "esaw_fatal_gap_positive_2023",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "trend_full_all_slope_matches",
+   "pass": true,
+   "value": -12.1777
+  },
+  {
+   "check": "text_checks_all_true",
+   "pass": true,
+   "value": {
+    "dpp_note_2025": true,
+    "dpp_clean_note_2025": true,
+    "dup_2022_note": true,
+    "mean_904_sentence": true,
+    "esaw_677": true,
+    "esaw_rank16": true
+   }
+  },
+  {
+   "check": "csv_exists_cz_main_panel_2015_2025.csv",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "csv_exists_cz_industry_panel_2025.csv",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "csv_exists_cz_size_panel_2025.csv",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "csv_exists_cz_esaw_comparison_2015_2024.csv",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "csv_exists_cz_esaw_industry_2024.csv",
+   "pass": true,
+   "value": null
+  }
+ ]
+}

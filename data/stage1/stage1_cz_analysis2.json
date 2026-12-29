@@ -1,0 +1,45 @@
+{
+ "rate_2024_recomputed": 919.6,
+ "rate_2025_recomputed": 928.5,
+ "rate_change_2024_2025_pct": 0.98,
+ "rate_change_2024_2025_log_decomp": {
+  "numerator_effect_pct": -0.25,
+  "denominator_effect_pct": 1.22,
+  "net_pct": 0.97
+ },
+ "counterfactual_rate_2025_with_2024_insured": 917.2,
+ "counterfactual_rate_2025_with_2024_accidents": 930.9,
+ "insured_change_2024_2025_k": -58.0,
+ "insured_change_2024_2025_pct": -1.22,
+ "gt3_rate_2025": 903.8,
+ "gt3_rate_2024": 897.3,
+ "all_vs_gt3_rate_2025_diff_pct": 2.73,
+ "short_dpn_accidents_2025": 1163,
+ "short_dpn_accidents_2015": 710,
+ "esaw_677_vs_domestic_928_5_ratio": 0.729,
+ "esaw_gap_pct": -27.1,
+ "fatal_2023_revision_2024report_to_2025report": {
+  "2024_report": 78,
+  "2025_report": 77,
+  "delta": -1,
+  "males": {
+   "2024_report": 74,
+   "2025_report": 73
+  }
+ },
+ "n_revision_cells": 2,
+ "series_min_max": {
+  "accidents": [
+   41358,
+   47491
+  ],
+  "fatal": [
+   70,
+   131
+  ],
+  "severe": [
+   732,
+   1315
+  ]
+ }
+}

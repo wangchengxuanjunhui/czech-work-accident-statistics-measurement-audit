@@ -1,0 +1,944 @@
+{
+ "built_at": "2026-12-29T19:23:25",
+ "source_manifest_sha256": "66af3d7fada0483f1600e720ff59ec8a155176b2ecf7392e4e611e911d8f5116",
+ "years": [
+  2015,
+  2025
+ ],
+ "main_panel": {
+  "accidents_2015": 46331,
+  "accidents_2024": 43815,
+  "accidents_2025": 43704,
+  "accidents_change_2015_2025_pct": -5.67,
+  "accidents_change_2024_2025_pct": -0.25,
+  "insured_2015_k": 4507.0,
+  "insured_2024_k": 4764.8,
+  "insured_2025_k": 4706.8,
+  "insured_change_2015_2025_pct": 4.43,
+  "insured_change_2024_2025_pct": -1.22,
+  "rate_2015": 1027.98,
+  "rate_2024": 919.56,
+  "rate_2025": 928.53,
+  "rate_change_2015_2025_pct": -9.67,
+  "rate_change_2024_2025_pct": 0.98,
+  "fatal_2015": 131,
+  "fatal_2024": 70,
+  "fatal_2025": 87,
+  "fatal_change_2015_2025_pct": -33.59,
+  "fatal_change_2024_2025_pct": 24.29,
+  "severe_2015": 1311,
+  "severe_2024": 746,
+  "severe_2025": 783,
+  "severe_change_2015_2025_pct": -40.27,
+  "severe_change_2024_2025_pct": 4.96,
+  "fatal_rate_2015": 2.91,
+  "fatal_rate_2025": 1.85,
+  "gt3_2015": 45621,
+  "gt3_2025": 42541,
+  "gt3_change_2015_2025_pct": -6.75,
+  "gt3_change_2024_2025_pct": -0.5,
+  "short_2015": 710,
+  "short_2025": 1163,
+  "short_change_2015_2025_pct": 63.8,
+  "male_share_2025_pct": 64.6,
+  "fatal_male_2025": 75,
+  "fatal_female_2025": 12
+ },
+ "decomp_2024_2025": {
+  "rate_2024": 919.56,
+  "rate_2025": 928.53,
+  "rate_change_pct": 0.98,
+  "numerator_change_pct": -0.25,
+  "denominator_change_pct": -1.22,
+  "log_num_effect": -0.00254,
+  "log_den_effect": 0.01225,
+  "log_net": 0.00971,
+  "counterfactual_rate_2025_if_insured_2024": 917.2,
+  "counterfactual_rate_2025_if_accidents_2024": 930.9
+ },
+ "short_checks": {
+  "short_2015": 710,
+  "short_2024": 1059,
+  "short_2025": 1163,
+  "short_change_2015_2025_pct": 63.8,
+  "short_change_2024_2025_pct": 9.82,
+  "gt3_rate_2024": 897.33,
+  "gt3_rate_2025": 903.82,
+  "gt3_rate_change_2024_2025_pct": 0.72,
+  "gt3_rate_change_2015_2025_pct": -10.71,
+  "all_rate_change_2015_2025_pct": -9.67,
+  "report_904_check": 903.82,
+  "report_904_diff_to_all_rate_pct": -2.66,
+  "report_904_abs_gap_to_all_rate": 24.71,
+  "all_rate_over_904_pct": 2.73
+ },
+ "industry_2025": {
+  "total_gt3": 42541,
+  "total_women": 15086,
+  "nace_sections_sum": 42541,
+  "nace_sections_count": 20,
+  "top_counts": [
+   {
+    "nace": "C",
+    "label": "Zpracovatelský průmysl",
+    "gt3": 14558,
+    "share_pct": 34.22
+   },
+   {
+    "nace": "G",
+    "label": "Velkoobchod a maloobchod; opravy a údržba",
+    "gt3": 5161,
+    "share_pct": 12.13
+   },
+   {
+    "nace": "H",
+    "label": "Doprava a skladování",
+    "gt3": 4178,
+    "share_pct": 9.82
+   },
+   {
+    "nace": "Q",
+    "label": "Zdravotní a sociální péče",
+    "gt3": 3380,
+    "share_pct": 7.95
+   },
+   {
+    "nace": "F",
+    "label": "Stavebnictví",
+    "gt3": 3065,
+    "share_pct": 7.2
+   }
+  ],
+  "top_rates": [
+   {
+    "nace": "A",
+    "rate": 2378
+   },
+   {
+    "nace": "E",
+    "rate": 2171
+   },
+   {
+    "nace": "B",
+    "rate": 1745
+   },
+   {
+    "nace": "H",
+    "rate": 1450
+   },
+   {
+    "nace": "C",
+    "rate": 1304
+   }
+  ],
+  "bottom_rates": [
+   {
+    "nace": "K",
+    "rate": 71
+   },
+   {
+    "nace": "J",
+    "rate": 95
+   },
+   {
+    "nace": "M",
+    "rate": 161
+   }
+  ],
+  "total_rate_fig": 904,
+  "manufacturing_share_pct": 34.2,
+  "top3_count_share_pct": 56.2
+ },
+ "size_2025": {
+  "total_gt3": 42541,
+  "rows": {
+   "OSVČ": {
+    "gt3": 260,
+    "share_pct": 0.61,
+    "women_share_pct": 11.15
+   },
+   "1–49 zaměstnanců": {
+    "gt3": 11167,
+    "share_pct": 26.25,
+    "women_share_pct": 28.28
+   },
+   "50–99 zaměstnanců": {
+    "gt3": 6094,
+    "share_pct": 14.33,
+    "women_share_pct": 37.81
+   },
+   "100–249 zaměstnanců": {
+    "gt3": 7733,
+    "share_pct": 18.18,
+    "women_share_pct": 35.11
+   },
+   "250–499 zaměstnanců": {
+    "gt3": 4526,
+    "share_pct": 10.64,
+    "women_share_pct": 33.85
+   },
+   "500 a více zaměstnanců": {
+    "gt3": 12761,
+    "share_pct": 30.0,
+    "women_share_pct": 41.91
+   }
+  },
+  "over_500_share_pct": 30.0,
+  "under_50_share_pct": 26.86
+ },
+ "revision": {
+  "revision_cells_2024_vs_2025": [
+   {
+    "year": 2023,
+    "col": 9,
+    "report_2024": 78,
+    "report_2025": 77
+   },
+   {
+    "year": 2023,
+    "col": 10,
+    "report_2024": 74,
+    "report_2025": 73
+   }
+  ],
+  "n_overlap_years": 10,
+  "n_overlap_cells": 120,
+  "n_revision_cells": 2,
+  "fatal_2023_2024report": 78,
+  "fatal_2023_2025report": 77,
+  "fatal_2023_male_2024report": 74,
+  "fatal_2023_male_2025report": 73,
+  "suip_2024report_fatal_2023": [
+   74,
+   3,
+   77
+  ],
+  "suip_2024report_fatal_2024": [
+   69,
+   1,
+   70
+  ],
+  "suip_2025report_fatal_2023": [
+   74,
+   3,
+   77
+  ],
+  "suip_2025report_fatal_2024": [
+   69,
+   1,
+   70
+  ],
+  "suip_2025report_fatal_2025": [
+   85,
+   2,
+   87
+  ],
+  "eurostat_2023_fatal_total_nr": 78,
+  "eurostat_2024_fatal_total_nr": 70,
+  "fatal_2024_2024report": 70,
+  "fatal_2024_2025report": 70,
+  "fatal_2024_five_source_agreement": [
+   70,
+   70,
+   70,
+   70,
+   70
+  ],
+  "fatal_2023_four_source_values": {
+   "cs2024_report": 78,
+   "cs2025_report": 77,
+   "suip2024_report": 77,
+   "suip2025_report": 77,
+   "eurostat_2024_release": 78
+  },
+  "fatal_rate_2023_with_78": 1.64,
+  "fatal_rate_2023_with_77": 1.62,
+  "fatal_2025_vs_2024_pct": 24.29,
+  "fatal_2025_rate_vs_2024_pct": 25.85
+ },
+ "dpp": {
+  "cssz_emp_2024_end": 5629743,
+  "cssz_employers_2024_end": 353690,
+  "cssz_emp_increase_2024": 958918,
+  "cssz_emp_increase_pct": 20.5,
+  "cssz_emp_2023_derived": 4670825,
+  "cssz_2025_total_employees_sep30": 5025381,
+  "cssz_2025_insured_employees_sep30": 4438074,
+  "cssz_2025_dpp_without_insurance_sep30": 587307,
+  "dpp_share_of_registered_2024_pct": 17.03,
+  "dpp_share_of_total_employees_2025_pct": 11.69,
+  "insured_employees_2024_avg_k": 4669.4,
+  "insured_employees_2023_avg_k": 4667.9,
+  "raw_uncleaned_2024_denominator_k_approx": 5723.7,
+  "rate_2024_published": 919.56,
+  "rate_2024_if_uncleaned_denominator": 765.5,
+  "rate_change_2024_2025_published_pct": 0.98,
+  "rate_change_2024_2025_if_2024_uncleaned_pct": 21.3,
+  "raw_inflation_pct": 20.13,
+  "raw_inflation_of_employees_pct": 20.54,
+  "footnote_2024_report_pdf_present": false,
+  "footnote_2024_report_full_docx_present": true,
+  "cssz_2025_osvc_insured_sep30": 95766
+ },
+ "esaw": {
+  "eyebrow_2023": {
+   "year": 2023,
+   "domestic_gt3_rate": 891.56,
+   "esaw_standardised_rate": 676.8,
+   "domestic_all_rate": 912.04,
+   "gap_pct_vs_gt3": -24.09,
+   "ratio_vs_gt3": 0.7591,
+   "domestic_gt3_n": 42500,
+   "esaw_acn_n": 26113,
+   "esaw_total_n": 35762,
+   "num_factor_acn_over_domestic": 0.6144,
+   "num_factor_total_over_domestic": 0.8415,
+   "num_factor_acn_over_esaw_total": 0.7302,
+   "implied_esaw_employed_acn": 3509387.3,
+   "insured_total_persons": 4766900.0,
+   "den_factor_insured_over_esaw_employed": 1.3583,
+   "esaw_acn_crude_rate": 744.09,
+   "std_factor": 0.9096,
+   "identity_product": 0.7591,
+   "log_contrib_num": -0.4871,
+   "log_contrib_den": 0.3063,
+   "log_contrib_std": -0.0948,
+   "log_total": -0.2756,
+   "fatal_domestic_rate": 1.62,
+   "fatal_esaw_sinc": 2.04,
+   "fatal_gap_pct": 25.93,
+   "fatal_esaw_total_nr": 78,
+   "fatal_esaw_acn_nr": 70
+  },
+  "esaw_gap_2024": {
+   "year": 2024,
+   "domestic_gt3_rate": 897.33,
+   "esaw_standardised_rate": 669.81,
+   "domestic_all_rate": 919.56,
+   "gap_pct_vs_gt3": -25.36,
+   "ratio_vs_gt3": 0.7464,
+   "domestic_gt3_n": 42756,
+   "esaw_acn_n": 25039,
+   "esaw_total_n": 35874,
+   "num_factor_acn_over_domestic": 0.5856,
+   "num_factor_total_over_domestic": 0.839,
+   "num_factor_acn_over_esaw_total": 0.698,
+   "implied_esaw_employed_acn": 3455657.1,
+   "insured_total_persons": 4764800.0,
+   "den_factor_insured_over_esaw_employed": 1.3788,
+   "esaw_acn_crude_rate": 724.58,
+   "std_factor": 0.9244,
+   "identity_product": 0.7464,
+   "log_contrib_num": -0.5351,
+   "log_contrib_den": 0.3212,
+   "log_contrib_std": -0.0786,
+   "log_total": -0.2924,
+   "fatal_domestic_rate": 1.47,
+   "fatal_esaw_sinc": 2.14,
+   "fatal_gap_pct": 45.58,
+   "fatal_esaw_total_nr": 70,
+   "fatal_esaw_acn_nr": 67
+  },
+  "esaw_sinc_2015": 968.02,
+  "esaw_sinc_2024": 669.81,
+  "esaw_sinc_change_2015_2024_pct": -30.81,
+  "domestic_gt3_rate_2015": 1012.23,
+  "domestic_gt3_rate_2024": 897.33,
+  "domestic_gt3_change_2015_2024_pct": -11.35,
+  "ratio_sinc_to_gt3_2015": 0.9563,
+  "ratio_sinc_to_gt3_2024": 0.7464,
+  "gap_pct_sinc_vs_gt3_2015": -4.37,
+  "gap_pct_sinc_vs_gt3_2024": -25.36,
+  "sections_sum_2023": 31714,
+  "sections_sum_2024": 30746,
+  "unallocated_nace_nr_2023": 4048,
+  "unallocated_nace_nr_2024": 5128,
+  "unallocated_nace_change_pct": 26.68,
+  "nace_b_nr_2023": 222,
+  "nace_b_nr_2024": 366,
+  "nace_ou_nr_2023": 5379,
+  "nace_ou_nr_2024": 5341,
+  "nace_non_acn_2023": 9649,
+  "nace_non_acn_2024": 10835,
+  "esaw_2023_total_nr": 35762,
+  "esaw_2023_acn_nr": 26113,
+  "esaw_2023_sinc": 676.8,
+  "esaw_2024_sinc": 669.81,
+  "esaw_2024_total_nr": 35874,
+  "esaw_2024_acn_nr": 25039,
+  "suip_gt3_2023": 35763,
+  "suip_gt3_2024": 35874,
+  "suip_gt3_2025": 36076,
+  "esaw_nace_table": {
+   "A": {
+    "2023": {
+     "nr": 1830,
+     "rt": 1701.46
+    },
+    "2024": {
+     "nr": 1884,
+     "rt": 1770.84
+    }
+   },
+   "B": {
+    "2023": {
+     "nr": 222,
+     "rt": 1232.36
+    },
+    "2024": {
+     "nr": 366,
+     "rt": 2378.66
+    }
+   },
+   "C": {
+    "2023": {
+     "nr": 12357,
+     "rt": 1049.11
+    },
+    "2024": {
+     "nr": 11461,
+     "rt": 999.14
+    }
+   },
+   "D": {
+    "2023": {
+     "nr": 136,
+     "rt": 352.11
+    },
+    "2024": {
+     "nr": 159,
+     "rt": 403.13
+    }
+   },
+   "E": {
+    "2023": {
+     "nr": 931,
+     "rt": 1594.18
+    },
+    "2024": {
+     "nr": 983,
+     "rt": 1662.92
+    }
+   },
+   "F": {
+    "2023": {
+     "nr": 1973,
+     "rt": 788.46
+    },
+    "2024": {
+     "nr": 1936,
+     "rt": 789.59
+    }
+   },
+   "G": {
+    "2023": {
+     "nr": 3536,
+     "rt": 563.03
+    },
+    "2024": {
+     "nr": 3453,
+     "rt": 565.62
+    }
+   },
+   "H": {
+    "2023": {
+     "nr": 3216,
+     "rt": 1094.91
+    },
+    "2024": {
+     "nr": 3065,
+     "rt": 1038.05
+    }
+   },
+   "I": {
+    "2023": {
+     "nr": 500,
+     "rt": 346.72
+    },
+    "2024": {
+     "nr": 628,
+     "rt": 430.38
+    }
+   },
+   "J": {
+    "2023": {
+     "nr": 104,
+     "rt": 65.59
+    },
+    "2024": {
+     "nr": 101,
+     "rt": 63.36
+    }
+   },
+   "K": {
+    "2023": {
+     "nr": 59,
+     "rt": 64.71
+    },
+    "2024": {
+     "nr": 48,
+     "rt": 53.26
+    }
+   },
+   "L": {
+    "2023": {
+     "nr": 283,
+     "rt": 378.57
+    },
+    "2024": {
+     "nr": 208,
+     "rt": 274.96
+    }
+   },
+   "M": {
+    "2023": {
+     "nr": 318,
+     "rt": 137.46
+    },
+    "2024": {
+     "nr": 325,
+     "rt": 140.41
+    }
+   },
+   "N": {
+    "2023": {
+     "nr": 870,
+     "rt": 341.31
+    },
+    "2024": {
+     "nr": 788,
+     "rt": 315.04
+    }
+   },
+   "O": {
+    "2023": {
+     "nr": 1087,
+     "rt": 419.27
+    },
+    "2024": {
+     "nr": 936,
+     "rt": 365.66
+    }
+   },
+   "P": {
+    "2023": {
+     "nr": 1423,
+     "rt": 339.63
+    },
+    "2024": {
+     "nr": 1399,
+     "rt": 306.77
+    }
+   },
+   "Q": {
+    "2023": {
+     "nr": 2445,
+     "rt": 563.55
+    },
+    "2024": {
+     "nr": 2492,
+     "rt": 553.36
+    }
+   },
+   "R": {
+    "2023": {
+     "nr": 277,
+     "rt": 421.11
+    },
+    "2024": {
+     "nr": 333,
+     "rt": 501.05
+    }
+   },
+   "S": {
+    "2023": {
+     "nr": 146,
+     "rt": 240.69
+    },
+    "2024": {
+     "nr": 179,
+     "rt": 287.48
+    }
+   },
+   "T": {
+    "2023": {
+     "nr": 1,
+     "rt": 30.02
+    },
+    "2024": {
+     "nr": 1,
+     "rt": 37.89
+    }
+   },
+   "U": {
+    "2023": {
+     "nr": 0,
+     "rt": 0
+    },
+    "2024": {
+     "nr": 1,
+     "rt": 184.31
+    }
+   }
+  }
+ },
+ "robustness": {
+  "R1_trend_windows": {
+   "full_2015_2025": {
+    "n_years": 11,
+    "rate_all": {
+     "slope_per_year": -12.1777,
+     "p": 0.0034,
+     "r2": 0.634,
+     "n_years": 11
+    },
+    "rate_gt3": {
+     "slope_per_year": -13.3168,
+     "p": 0.0016,
+     "r2": 0.6888,
+     "n_years": 11
+    },
+    "rate_fatal": {
+     "slope_per_year": -0.1031,
+     "p": 0.0028,
+     "r2": 0.6491,
+     "n_years": 11
+    }
+   },
+   "excl_2020_2021": {
+    "n_years": 9,
+    "rate_all": {
+     "slope_per_year": -12.1904,
+     "p": 0.0005,
+     "r2": 0.8405,
+     "n_years": 9
+    },
+    "rate_gt3": {
+     "slope_per_year": -13.3157,
+     "p": 0.0002,
+     "r2": 0.8809,
+     "n_years": 9
+    },
+    "rate_fatal": {
+     "slope_per_year": -0.1024,
+     "p": 0.0071,
+     "r2": 0.6685,
+     "n_years": 9
+    }
+   },
+   "excl_2022": {
+    "n_years": 10,
+    "rate_all": {
+     "slope_per_year": -12.3065,
+     "p": 0.0061,
+     "r2": 0.6305,
+     "n_years": 10
+    },
+    "rate_gt3": {
+     "slope_per_year": -13.402,
+     "p": 0.0032,
+     "r2": 0.6832,
+     "n_years": 10
+    },
+    "rate_fatal": {
+     "slope_per_year": -0.1029,
+     "p": 0.0055,
+     "r2": 0.6389,
+     "n_years": 10
+    }
+   },
+   "excl_2020_2021_2022": {
+    "n_years": 8,
+    "rate_all": {
+     "slope_per_year": -12.1618,
+     "p": 0.0015,
+     "r2": 0.8335,
+     "n_years": 8
+    },
+    "rate_gt3": {
+     "slope_per_year": -13.2371,
+     "p": 0.0006,
+     "r2": 0.8752,
+     "n_years": 8
+    },
+    "rate_fatal": {
+     "slope_per_year": -0.1025,
+     "p": 0.0145,
+     "r2": 0.6584,
+     "n_years": 8
+    }
+   },
+   "pre_covid_2015_2019": {
+    "n_years": 5,
+    "rate_all": {
+     "slope_per_year": -23.307,
+     "p": 0.0252,
+     "r2": 0.8527,
+     "n_years": 5
+    },
+    "rate_gt3": {
+     "slope_per_year": -22.384,
+     "p": 0.0296,
+     "r2": 0.8365,
+     "n_years": 5
+    },
+    "rate_fatal": {
+     "slope_per_year": -0.162,
+     "p": 0.25,
+     "r2": 0.4028,
+     "n_years": 5
+    }
+   },
+   "post_2022_2025": {
+    "n_years": 4,
+    "rate_all": {
+     "slope_per_year": -2.548,
+     "p": 0.7224,
+     "r2": 0.0771,
+     "n_years": 4
+    },
+    "rate_gt3": {
+     "slope_per_year": -3.521,
+     "p": 0.5921,
+     "r2": 0.1664,
+     "n_years": 4
+    },
+    "rate_fatal": {
+     "slope_per_year": -0.015,
+     "p": 0.8961,
+     "r2": 0.0108,
+     "n_years": 4
+    }
+   }
+  },
+  "R2_definition": {
+   "rate_all_2015_2025_pct": -9.67,
+   "rate_gt3_2015_2025_pct": -10.71,
+   "rate_all_2024_2025_pct": 0.98,
+   "rate_gt3_2024_2025_pct": 0.72,
+   "gt3_share_2015": 98.47,
+   "gt3_share_2025": 97.34
+  },
+  "R3_sex": {
+   "men": {
+    "rate_all_2015": 1395.6,
+    "rate_all_2024": 1225.84,
+    "rate_all_2025": 1222.17,
+    "rate_all_change_2024_2025_pct": -0.3,
+    "rate_all_change_2015_2025_pct": -12.43,
+    "rate_fatal_2024": 2.78,
+    "rate_fatal_2025": 3.25,
+    "accidents_change_2024_2025_pct": -1.62,
+    "insured_change_2024_2025_pct": -1.33
+   },
+   "women": {
+    "rate_all_2015": 644.42,
+    "rate_all_2024": 623.73,
+    "rate_all_2025": 645.54,
+    "rate_all_change_2024_2025_pct": 3.5,
+    "rate_all_change_2015_2025_pct": 0.17,
+    "rate_fatal_2024": 0.21,
+    "rate_fatal_2025": 0.5,
+    "accidents_change_2024_2025_pct": 2.35,
+    "insured_change_2024_2025_pct": -1.11
+   },
+   "women_share_accidents_2024": 34.5,
+   "women_share_accidents_2025": 35.4
+  },
+  "R4_denominator": {
+   "rate_all_total_insured_2024": 919.56,
+   "rate_all_total_insured_2025": 928.53,
+   "rate_all_total_insured_change_2024_2025_pct": 0.98,
+   "rate_all_employees_only_2024": 938.34,
+   "rate_all_employees_only_2025": 947.61,
+   "rate_all_employees_only_change_2024_2025_pct": 0.99,
+   "osvc_share_insured_2025_pct": 2.01,
+   "osvc_share_gt3_accidents_2025_pct": 0.61
+  },
+  "R5_short_absence": {
+   "short_2015": 710,
+   "short_2024": 1059,
+   "short_2025": 1163,
+   "change_2015_2025_pct": 63.8,
+   "change_2024_2025_pct": 9.82,
+   "short_share_2015_pct": 1.53,
+   "short_share_2025_pct": 2.66,
+   "gt3_change_2015_2025_pct": -6.75,
+   "gt3_change_2024_2025_pct": -0.5
+  },
+  "R6_dpp_counterfactual": {
+   "raw_dpp_increase": 958918,
+   "raw_inflation_of_insured_employees_pct": 20.13,
+   "rate_2024_published": 919.56,
+   "rate_2024_if_uncleaned": 765.5,
+   "rate_change_2024_2025_published_pct": 0.98,
+   "rate_change_2024_2025_if_2024_uncleaned_pct": 21.3
+  },
+  "R7_revision_sensitivity": {
+   "fatal_rate_2023_with_77": 1.62,
+   "fatal_rate_2023_with_78": 1.64,
+   "difference_pct": 1.23,
+   "fatal_2024_stable_sources": [
+    70,
+    70,
+    70,
+    70,
+    70
+   ],
+   "if_2024_revised_to_69_fatal_2025_vs_2024_pct": 26.09,
+   "published_fatal_2025_vs_2024_pct": 24.29
+  },
+  "R8_external_control": {
+   "esaw_2023_standardised_matches_report": true,
+   "esaw_2024_standardised": 669.81,
+   "esaw_total_nr_2023": 35762,
+   "esaw_total_nr_2024": 35874,
+   "suip_gt3_2023": 35763,
+   "suip_gt3_2024": 35874,
+   "suip_gt3_2025": 36076,
+   "suip_minus_esaw_total_nr_2023": 1,
+   "suip_minus_esaw_total_nr_2024": 0,
+   "suip_vs_domestic_gt3_2024_pct": -16.1,
+   "suip_vs_domestic_gt3_2025_pct": -15.2,
+   "esaw_gap_2023": {
+    "year": 2023,
+    "domestic_gt3_rate": 891.56,
+    "esaw_standardised_rate": 676.8,
+    "domestic_all_rate": 912.04,
+    "gap_pct_vs_gt3": -24.09,
+    "ratio_vs_gt3": 0.7591,
+    "domestic_gt3_n": 42500,
+    "esaw_acn_n": 26113,
+    "esaw_total_n": 35762,
+    "num_factor_acn_over_domestic": 0.6144,
+    "num_factor_total_over_domestic": 0.8415,
+    "num_factor_acn_over_esaw_total": 0.7302,
+    "implied_esaw_employed_acn": 3509387.3,
+    "insured_total_persons": 4766900.0,
+    "den_factor_insured_over_esaw_employed": 1.3583,
+    "esaw_acn_crude_rate": 744.09,
+    "std_factor": 0.9096,
+    "identity_product": 0.7591,
+    "log_contrib_num": -0.4871,
+    "log_contrib_den": 0.3063,
+    "log_contrib_std": -0.0948,
+    "log_total": -0.2756,
+    "fatal_domestic_rate": 1.62,
+    "fatal_esaw_sinc": 2.04,
+    "fatal_gap_pct": 25.93,
+    "fatal_esaw_total_nr": 78,
+    "fatal_esaw_acn_nr": 70
+   },
+   "esaw_gap_2024": {
+    "year": 2024,
+    "domestic_gt3_rate": 897.33,
+    "esaw_standardised_rate": 669.81,
+    "domestic_all_rate": 919.56,
+    "gap_pct_vs_gt3": -25.36,
+    "ratio_vs_gt3": 0.7464,
+    "domestic_gt3_n": 42756,
+    "esaw_acn_n": 25039,
+    "esaw_total_n": 35874,
+    "num_factor_acn_over_domestic": 0.5856,
+    "num_factor_total_over_domestic": 0.839,
+    "num_factor_acn_over_esaw_total": 0.698,
+    "implied_esaw_employed_acn": 3455657.1,
+    "insured_total_persons": 4764800.0,
+    "den_factor_insured_over_esaw_employed": 1.3788,
+    "esaw_acn_crude_rate": 724.58,
+    "std_factor": 0.9244,
+    "identity_product": 0.7464,
+    "log_contrib_num": -0.5351,
+    "log_contrib_den": 0.3212,
+    "log_contrib_std": -0.0786,
+    "log_total": -0.2924,
+    "fatal_domestic_rate": 1.47,
+    "fatal_esaw_sinc": 2.14,
+    "fatal_gap_pct": 45.58,
+    "fatal_esaw_total_nr": 70,
+    "fatal_esaw_acn_nr": 67
+   },
+   "esaw_fatal_2023_vs_domestic_pct": 25.93,
+   "esaw_fatal_2024_vs_domestic_pct": 45.58,
+   "revision_check": {
+    "revision_cells_2024_vs_2025": [
+     {
+      "year": 2023,
+      "col": 9,
+      "report_2024": 78,
+      "report_2025": 77
+     },
+     {
+      "year": 2023,
+      "col": 10,
+      "report_2024": 74,
+      "report_2025": 73
+     }
+    ],
+    "n_overlap_years": 10,
+    "n_overlap_cells": 120,
+    "n_revision_cells": 2,
+    "fatal_2023_2024report": 78,
+    "fatal_2023_2025report": 77,
+    "fatal_2023_male_2024report": 74,
+    "fatal_2023_male_2025report": 73,
+    "suip_2024report_fatal_2023": [
+     74,
+     3,
+     77
+    ],
+    "suip_2024report_fatal_2024": [
+     69,
+     1,
+     70
+    ],
+    "suip_2025report_fatal_2023": [
+     74,
+     3,
+     77
+    ],
+    "suip_2025report_fatal_2024": [
+     69,
+     1,
+     70
+    ],
+    "suip_2025report_fatal_2025": [
+     85,
+     2,
+     87
+    ],
+    "eurostat_2023_fatal_total_nr": 78,
+    "eurostat_2024_fatal_total_nr": 70,
+    "fatal_2024_2024report": 70,
+    "fatal_2024_2025report": 70,
+    "fatal_2024_five_source_agreement": [
+     70,
+     70,
+     70,
+     70,
+     70
+    ],
+    "fatal_2023_four_source_values": {
+     "cs2024_report": 78,
+     "cs2025_report": 77,
+     "suip2024_report": 77,
+     "suip2025_report": 77,
+     "eurostat_2024_release": 78
+    },
+    "fatal_rate_2023_with_78": 1.64,
+    "fatal_rate_2023_with_77": 1.62,
+    "fatal_2025_vs_2024_pct": 24.29,
+    "fatal_2025_rate_vs_2024_pct": 25.85
+   }
+  }
+ },
+ "text_checks": {
+  "dpp_note_2025": true,
+  "dpp_clean_note_2025": true,
+  "dup_2022_note": true,
+  "mean_904_sentence": true,
+  "esaw_677": true,
+  "esaw_rank16": true
+ },
+ "insured_2025_precise": 4706794
+}

@@ -1,0 +1,127 @@
+# Numbers traceability: Czech stage 3 v0.2 (JPH Original Paper)
+
+> Generated 2026-12-29 20:17:18. Manuscript `Manuscript_draft_v0.2.md` (34,297 bytes, 213 lines, SHA-256 `18045f8ef399edb5db4f1c9148f0e7e6ffd6cffd98b12471fb2457a8a3301a6b`). Checks: 109, failed: 0.
+
+## Structure
+
+- Abstract words (including four labels): 233 (limit 250)
+- Main text words (Introduction to Conclusions, body without headings): 2898 (limit 2,000-3,000)
+- Main text words including headings: 3000
+- Keywords: 5 (Occupational injuries; Population surveillance; Insurance; Data accuracy; Czech Republic)
+- References: 23, first-appearance order 1-23
+- JPH self-citations: 7 (refs 4, 5, 6, 7, 8, 9, 10)
+- Tables and figures: 2 tables + 2 figures = 4 (limit 4); v0.1 Table 3 moved to Supplementary Table S6
+- Figures: Figure1 4016x6360 PNG/TIFF 600 dpi, Figure2 4016x5520 PNG/TIFF 600 dpi; figure_sources.json and verify_figures_cz_result.json all_pass
+- STROBE: 34 sub-items, 33 Reported, 1 Not applicable, 0 Partial
+
+## Check groups
+
+- [PASS] P1: main panel has 11 rows 2015-2025 in order
+- [PASS] P2: sex closure: men + women = all accidents for all 11 years
+- [PASS] P3: sex closure: men + women = >3-day for all 11 years
+- [PASS] P4: sex closure: men + women = fatal for all 11 years
+- [PASS] P5: short-absence = all - >3-day for all 11 years
+- [PASS] P6: insured total = employees + self-employed (0.1 rounding, tolerance 0.11) all years
+- [PASS] P7: all-accident rate recomputed from counts, 11 years
+- [PASS] P8: fatal rate recomputed from counts, 11 years
+- [PASS] E1: 2015-2025 accidents 46,331 to 43,704 (-5.67%) — -5.67
+- [PASS] E2: 2015-2025 >3-day 45,621 to 42,541 (-6.75%) — -6.751
+- [PASS] E3: 2015-2025 fatal 131 to 87 (-33.59%) — -33.588
+- [PASS] E4: 2015-2025 severe 1,311 to 783 (-40.27%) — -40.275
+- [PASS] E5: 2015-2025 insured 4,507.0 to 4,706.8 (+4.43%) — 4.433
+- [PASS] E6: 2015-2025 all rate 1,027.98 to 928.53 (-9.67%) — -9.674
+- [PASS] E7: 2015-2025 >3-day rate 1,012.23 to 903.82 (-10.71%) — -10.71
+- [PASS] E8: fatal rate 2.91 to 1.85 per 100,000
+- [PASS] E9: 2024-2025 accidents 43,815 to 43,704 (-0.25%) — -0.2533
+- [PASS] E10: 2024-2025 insured 4,764.8 to 4,706.8 (-1.22%) — -1.2173
+- [PASS] E11: 2024-2025 all rate 919.56 to 928.53 (+0.98%) — 0.9755
+- [PASS] E12: 2024-2025 >3-day -0.50% — -0.5029
+- [PASS] E13: 2024-2025 >3-day rate +0.72% — 0.7233
+- [PASS] E14: 2024-2025 fatal 70 to 87 (+24.29%) — 24.286
+- [PASS] E15: 2024-2025 fatal rate 1.47 to 1.85 (+25.85%) — 25.85
+- [PASS] E16: 2024-2025 severe +4.96% — 4.96
+- [PASS] D1: accident ratio 0.9975 — 0.997467
+- [PASS] D2: insured ratio 0.9878 — 0.987827
+- [PASS] D3: rate ratio 1.0098 — 1.009755
+- [PASS] D4: log numerator effect -0.00254 — -0.002537
+- [PASS] D5: log denominator effect +0.01225 — 0.012247
+- [PASS] D6: log net effect +0.00971 — 0.009711
+- [PASS] D7: counterfactual 2025 rate with 2024 insured = 917.2 — 917.226
+- [PASS] D8: counterfactual with 2024 accidents = 930.9 — 930.887
+- [PASS] D9: counterfactual 917.2 is 0.26% below 2024 rate 919.56 — -0.254
+- [PASS] D10: official results JSON matches decomposition
+- [PASS] K1: registered employees 2023 4,670,825 to 2024 5,629,743, +958,918 (+20.5%) — 20.53
+- [PASS] K2: average insured employees 4,667.9 (2023) and 4,669.4 (2024) thousand
+- [PASS] K3: uncleaned denominator 5,723.7 thousand — 5723.72
+- [PASS] K4: inflation +20.13% — 20.125
+- [PASS] K5: 2024 rate without cleaning 765.5 — 765.5
+- [PASS] K6: 2024-2025 change without cleaning +21.30% — 21.297
+- [PASS] K7: 2025-09-30 registered 5,025,381 insured 4,438,074 DPP uninsured 587,307 = 11.69% — 11.687
+- [PASS] K8: DPP share of registered employees 2024 = 17.03% — 17.033
+- [PASS] R1: 10 overlap years, 120 cells, 2 revision cells
+- [PASS] R2: 2023 fatal 78 -> 77, male 74 -> 73, female 4 unchanged
+- [PASS] R3: SÚIP 2024 and 2025 both 77 (74+3)
+- [PASS] R4: SÚIP 2024 and 2025 both 70 (69+1); 2025 87 (85+2)
+- [PASS] R5: Eurostat 2023 fatal 78, 2024 fatal 70
+- [PASS] R6: 2024 fatal 70 in five sources
+- [PASS] R7: 2023 fatal rate 1.62 (with 77) and 1.64 (with 78) — (1.615, 1.636)
+- [PASS] R8: revision difference 1.23% — 1.235
+- [PASS] R9: if 2024 revised to 69, 2025 increase 26.09% — 26.087
+- [PASS] T1: report mean 904 equals 42,541/4,706,794*100,000 = 903.82 — 903.821
+- [PASS] T2: gap 928.53 - 903.82 = 24.71 and 2.73% — 2.734
+- [PASS] T3: short-absence 710 (2015), 1,059 (2024), 1,163 (2025)
+- [PASS] T4: short-absence +63.80% 2015-2025 and +9.82% 2024-2025 — (63.803, 9.821)
+- [PASS] T5: short share 1.53% (2015), 2.42% (2024), 2.66% (2025)
+- [PASS] T6: 20 NACE sections sum to 42,541 and women 15,086
+- [PASS] T7: six size classes sum to 42,541 and women 15,086
+- [PASS] T8: top-3 NACE share 56.2%
+- [PASS] T9: rate range 33.5-fold (2378/71) — 33.49
+- [PASS] T10: women share 41.91% (500+) and 11.15% (self-employed)
+- [PASS] T11: sex rate change 2024-2025 men -0.30%, women +3.50% — (-0.299, 3.497)
+- [PASS] T12: women accidents +2.35%, men accidents -1.62% — (2.348, -1.624)
+- [PASS] W1: 2023 ESAW standardised 676.8, national >3-day 891.56, all 912.04
+- [PASS] W2: 2023 gap -24.09%, ratio 0.7591 — -24.088
+- [PASS] W3: factors 0.6144, 1.3583, 0.9096 — (0.6144, 1.3583, 0.9096)
+- [PASS] W4: product of factors = 0.7591 — 0.75911
+- [PASS] W5: numerator splits 0.8415 (35,762/42,500) and 0.7302 (26,113/35,762)
+- [PASS] W6: ESAW total vs SÚIP 2023: 35,762 vs 35,763 (1 case); 2024 exact 35,874
+- [PASS] W7: SÚIP vs national 2024 -16.10% and 2025 -15.20% — (-16.096, -15.197)
+- [PASS] W8: 2024 ESAW 669.81 vs 897.33 ratio 0.7464, -25.36%
+- [PASS] W9: 2024 factors 0.5856, 1.3788, 0.9244
+- [PASS] W10: 2015-2024 ESAW -30.81%, national >3-day -11.35%, gap -4.37% to -25.36%
+- [PASS] W11: fatal: 2023 2.04 vs 1.62 +25.93%; 2024 2.14 vs 1.47 +45.58% — (25.93, 45.58)
+- [PASS] W12: ESAW fatal totals 78 and 70; A+C-N 70 and 67
+- [PASS] S1: full-period slope -12.18 (p=0.0034)
+- [PASS] S2: 2015-2019 slope -23.31 (p=0.0252); 2022-2025 -2.55 (p=0.7224)
+- [PASS] S3: excluding 2020-2021 slope -12.19 (p=0.0005)
+- [PASS] S4: employees-only rate 938.34 to 947.61 (+0.99%)
+- [PASS] M1: all 130 key numeric tokens appear in manuscript — []
+- [PASS] M2: abstract structured with 4 labels and <=250 words — 233
+- [PASS] M3: 5 keywords — ['Occupational injuries', 'Population surveillance', 'Insurance', 'Data accuracy', 'Czech Republic']
+- [PASS] M4: main text body 2,000-3,000 words — 2898
+- [PASS] M5: main text including headings <=3,000 words — 3000
+- [PASS] M6: two tables + two figures = 4 items (<=4) — (2, 1)
+- [PASS] M6b: figure images embedded and files exist
+- [PASS] M6c: Figure 1 cited as A, C, D and Figure 2 cited; Table S6 cited twice; Table 3 absent — (2, False)
+- [PASS] M7: JPH discussion subheadings present (known / adds)
+- [PASS] M8: STROBE mentioned in Methods
+- [PASS] M9: data availability and AI disclosure statements present
+- [PASS] C1: 23 numbered references — 23
+- [PASS] C2: all cited refs exist and all 23 refs are cited — ([], [])
+- [PASS] C3: first-appearance order is 1..23 — [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+- [PASS] C4: JPH self-citations >=3 — [4, 5, 6, 7, 8, 9, 10]
+- [PASS] C5: every DOI in manuscript is in the verified DOI list — ['10.1093/pubmed/fdag073', '10.1093/pubmed/fdab407', '10.1093/pubmed/fdae062', '10.1093/pubmed/fdaa193', '10.1093/pubmed/fdaf076', '10.1093/pubmed/fdae299', '10.1093/pubmed/fdae131', '10.2478/mape-2018-0075', '10.24840/978-989-54863-7-3_0001-0010', '10.3389/fpubh.2023.1118330', '10.11118/actaun201664030961', '10.1016/j.jclinepi.2007.11.008']
+- [PASS] B1: STROBE 34 sub-items, 33 Reported, 1 N/A, 0 Partial — (34, 33, 1, 0)
+- [PASS] B2: STROBE cites Manuscript_draft_v0.2.md (213 lines) and line count matches — 213
+- [PASS] B3: STROBE item 6b marked N/A
+- [PASS] U1: supplementary contains tables S1-S6
+- [PASS] U2: supplementary S5 lists 13 frozen files
+- [PASS] F1: figure_sources.json records two figures and their hashes match files
+- [PASS] F2: figure verification all_pass true — (137, 137, 0)
+- [PASS] F3: two PNG and two TIFF files at 600 dpi (4016 px wide)
+- [PASS] F4: manuscript figure legends match figure_captions.md paragraphs
+- [PASS] F5: figure source CSVs have 52 and 70 rows
+- [PASS] V1: v0.2 word count edits present (unit sentence, pattern sentence)
+- [PASS] V2: Table S6 retains fatal cross-source rows and ESAW factor rows in supplementary
+- [PASS] V3: main text no longer contains Table 3 tables
+- [PASS] V4: v0.2 body and incl-heading word counts within 3,000 — (2898, 3000)

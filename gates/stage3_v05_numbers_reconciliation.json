@@ -1,0 +1,855 @@
+{
+ "generated_at": "2026-12-29 21:30:24",
+ "manuscript": {
+  "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-捷克工作事故统计测量审计\\Manuscript_draft_v0.5.md",
+  "bytes": 35136,
+  "lines": 210,
+  "sha256": "b7ed95393f459befd97e2cda57309d89fa753e8f4bfc0f5c010335b7bc922335",
+  "abstract_words": 247,
+  "main_body_words": 2885,
+  "main_incl_headings_words": 2988,
+  "references": 20,
+  "jph_selfcites": 3,
+  "tables": 2,
+  "figures": 2
+ },
+ "strobe": {
+  "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-捷克工作事故统计测量审计\\STROBE_checklist_en_v5_Czech.md",
+  "bytes": 11373,
+  "sha256": "021a9f613979d4403aa088ace7fc69c5cc3353ec28e44202075cbc3322fdca36",
+  "items": 34,
+  "reported": 33,
+  "not_applicable": 1,
+  "partial": 0
+ },
+ "supplementary": {
+  "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-捷克工作事故统计测量审计\\Supplementary_Tables_S1_S6_Czech_v05.md",
+  "bytes": 12487,
+  "sha256": "2b7396468e00f745a0e8046450d5b13b6cf9dd706a1d5cf03b1ffcb9bff1d45e"
+ },
+ "figures": {
+  "Figure1": {
+   "png_sha256": "d140d47266befe290fc9266ebc6177ffe6959ee87dc73ad2de6a794f879b73ab",
+   "png_bytes": 828592,
+   "tif_sha256": "9f965769e2088ac38b73b53d8b03ee7969508ecdf729de89e2f8547fad15dff0",
+   "tif_bytes": 1602054,
+   "width_px": 4016,
+   "height_px": 6360,
+   "source_csv_sha256": "77dcf019110f3249ebe2be5648433b44508cbecd676b636ba7c64e83d56a8b03",
+   "source_csv_rows": 52
+  },
+  "Figure2": {
+   "png_sha256": "5c2f7be556df8e6d61bfeea5c4e0111207ed2bb54e60f6d380547f16043ad0ea",
+   "png_bytes": 686846,
+   "tif_sha256": "4bba7dd2c432c5591c133f85ea2188e09025c283912bbeb203958272ac7ac669",
+   "tif_bytes": 1250746,
+   "width_px": 4016,
+   "height_px": 5520,
+   "source_csv_sha256": "7721acd18a41bab9bf1589ca32f14fd3baf71d6c6b43f6f7d5d13eef09d7e404",
+   "source_csv_rows": 70
+  }
+ },
+ "checks_total": 133,
+ "checks_failed": 0,
+ "all_pass": true,
+ "checks": [
+  {
+   "id": "P1",
+   "desc": "main panel has 11 rows 2015-2025 in order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P2",
+   "desc": "sex closure: men + women = all accidents for all 11 years",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P3",
+   "desc": "sex closure: men + women = >3-day for all 11 years",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P4",
+   "desc": "sex closure: men + women = fatal for all 11 years",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P5",
+   "desc": "short-absence = all - >3-day for all 11 years",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P6",
+   "desc": "insured total = employees + self-employed (0.1 rounding, tolerance 0.11) all years",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P7",
+   "desc": "all-accident rate recomputed from counts, 11 years",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P8",
+   "desc": "fatal rate recomputed from counts, 11 years",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E1",
+   "desc": "2015-2025 accidents 46,331 to 43,704 (-5.67%)",
+   "ok": true,
+   "detail": "-5.67"
+  },
+  {
+   "id": "E2",
+   "desc": "2015-2025 >3-day 45,621 to 42,541 (-6.75%)",
+   "ok": true,
+   "detail": "-6.751"
+  },
+  {
+   "id": "E3",
+   "desc": "2015-2025 fatal 131 to 87 (-33.59%)",
+   "ok": true,
+   "detail": "-33.588"
+  },
+  {
+   "id": "E4",
+   "desc": "2015-2025 severe 1,311 to 783 (-40.27%)",
+   "ok": true,
+   "detail": "-40.275"
+  },
+  {
+   "id": "E5",
+   "desc": "2015-2025 insured 4,507.0 to 4,706.8 (+4.43%)",
+   "ok": true,
+   "detail": "4.433"
+  },
+  {
+   "id": "E6",
+   "desc": "2015-2025 all rate 1,027.98 to 928.53 (-9.67%)",
+   "ok": true,
+   "detail": "-9.674"
+  },
+  {
+   "id": "E7",
+   "desc": "2015-2025 >3-day rate 1,012.23 to 903.82 (-10.71%)",
+   "ok": true,
+   "detail": "-10.71"
+  },
+  {
+   "id": "E8",
+   "desc": "fatal rate 2.91 to 1.85 per 100,000",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E9",
+   "desc": "2024-2025 accidents 43,815 to 43,704 (-0.25%)",
+   "ok": true,
+   "detail": "-0.2533"
+  },
+  {
+   "id": "E10",
+   "desc": "2024-2025 insured 4,764.8 to 4,706.8 (-1.22%)",
+   "ok": true,
+   "detail": "-1.2173"
+  },
+  {
+   "id": "E11",
+   "desc": "2024-2025 all rate 919.56 to 928.53 (+0.98%)",
+   "ok": true,
+   "detail": "0.9755"
+  },
+  {
+   "id": "E12",
+   "desc": "2024-2025 >3-day -0.50%",
+   "ok": true,
+   "detail": "-0.5029"
+  },
+  {
+   "id": "E13",
+   "desc": "2024-2025 >3-day rate +0.72%",
+   "ok": true,
+   "detail": "0.7233"
+  },
+  {
+   "id": "E14",
+   "desc": "2024-2025 fatal 70 to 87 (+24.29%)",
+   "ok": true,
+   "detail": "24.286"
+  },
+  {
+   "id": "E15",
+   "desc": "2024-2025 fatal rate exact counts +25.82% (unrounded 25.82)",
+   "ok": true,
+   "detail": "25.817"
+  },
+  {
+   "id": "E16",
+   "desc": "2024-2025 severe +4.96%",
+   "ok": true,
+   "detail": "4.96"
+  },
+  {
+   "id": "D1",
+   "desc": "accident ratio 0.9975",
+   "ok": true,
+   "detail": "0.997467"
+  },
+  {
+   "id": "D2",
+   "desc": "insured ratio 0.9878",
+   "ok": true,
+   "detail": "0.987827"
+  },
+  {
+   "id": "D3",
+   "desc": "rate ratio 1.0098",
+   "ok": true,
+   "detail": "1.009755"
+  },
+  {
+   "id": "D4",
+   "desc": "log numerator effect -0.00254",
+   "ok": true,
+   "detail": "-0.002537"
+  },
+  {
+   "id": "D5",
+   "desc": "log denominator effect +0.01225",
+   "ok": true,
+   "detail": "0.012247"
+  },
+  {
+   "id": "D6",
+   "desc": "log net effect +0.00971",
+   "ok": true,
+   "detail": "0.009711"
+  },
+  {
+   "id": "D7",
+   "desc": "counterfactual 2025 rate with 2024 insured = 917.2",
+   "ok": true,
+   "detail": "917.226"
+  },
+  {
+   "id": "D8",
+   "desc": "counterfactual with 2024 accidents = 930.9",
+   "ok": true,
+   "detail": "930.887"
+  },
+  {
+   "id": "D9",
+   "desc": "counterfactual 917.2 is 0.26% below 2024 rate 919.56",
+   "ok": true,
+   "detail": "-0.254"
+  },
+  {
+   "id": "D10",
+   "desc": "official results JSON matches decomposition",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K1",
+   "desc": "registered employees 2023 4,670,825 to 2024 5,629,743, +958,918 (+20.5%)",
+   "ok": true,
+   "detail": "20.53"
+  },
+  {
+   "id": "K2",
+   "desc": "average insured employees 4,667.9 (2023) and 4,669.4 (2024) thousand",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K3",
+   "desc": "uncleaned denominator 5,723.7 thousand",
+   "ok": true,
+   "detail": "5723.72"
+  },
+  {
+   "id": "K4",
+   "desc": "inflation +20.13%",
+   "ok": true,
+   "detail": "20.125"
+  },
+  {
+   "id": "K5",
+   "desc": "2024 rate without cleaning 765.5",
+   "ok": true,
+   "detail": "765.5"
+  },
+  {
+   "id": "K6",
+   "desc": "2024-2025 change without cleaning +21.30%",
+   "ok": true,
+   "detail": "21.297"
+  },
+  {
+   "id": "K6b",
+   "desc": "half-year prorated denominator 5,244.3 thousand (+10.06%)",
+   "ok": true,
+   "detail": "(5244.26, 10.06)"
+  },
+  {
+   "id": "K6c",
+   "desc": "prorated 2024 rate 835.5 and change +11.14%",
+   "ok": true,
+   "detail": "(835.49, 11.14)"
+  },
+  {
+   "id": "K7",
+   "desc": "2025-09-30 registered 5,025,381 insured 4,438,074 DPP uninsured 587,307 = 11.69%",
+   "ok": true,
+   "detail": "11.687"
+  },
+  {
+   "id": "K8",
+   "desc": "DPP share of registered employees 2024 = 17.03%",
+   "ok": true,
+   "detail": "17.033"
+  },
+  {
+   "id": "R1",
+   "desc": "10 overlap years, 120 cells, 2 revision cells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R2",
+   "desc": "2023 fatal 78 -> 77, male 74 -> 73, female 4 unchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R3",
+   "desc": "SÚIP 2024 and 2025 both 77 (74+3)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R4",
+   "desc": "SÚIP 2024 and 2025 both 70 (69+1); 2025 87 (85+2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R5",
+   "desc": "Eurostat 2023 fatal 78, 2024 fatal 70",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R6",
+   "desc": "2024 fatal 70 in five sources",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R7",
+   "desc": "2023 fatal rate 1.62 (with 77) and 1.64 (with 78)",
+   "ok": true,
+   "detail": "(1.615, 1.636)"
+  },
+  {
+   "id": "R8",
+   "desc": "revision difference -1.28% from exact counts 78 to 77",
+   "ok": true,
+   "detail": "-1.282"
+  },
+  {
+   "id": "R9",
+   "desc": "if 2024 revised to 69, 2025 increase 26.09%",
+   "ok": true,
+   "detail": "26.087"
+  },
+  {
+   "id": "T1",
+   "desc": "report mean 904 equals 42,541/4,706,794*100,000 = 903.82",
+   "ok": true,
+   "detail": "903.821"
+  },
+  {
+   "id": "T2",
+   "desc": "gap 928.53 - 903.82 = 24.71 and 2.73%",
+   "ok": true,
+   "detail": "2.734"
+  },
+  {
+   "id": "T3",
+   "desc": "short-absence 710 (2015), 1,059 (2024), 1,163 (2025)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "desc": "short-absence +63.80% 2015-2025 and +9.82% 2024-2025",
+   "ok": true,
+   "detail": "(63.803, 9.821)"
+  },
+  {
+   "id": "T5",
+   "desc": "short share 1.53% (2015), 2.42% (2024), 2.66% (2025)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T6",
+   "desc": "20 NACE sections sum to 42,541 and women 15,086",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T7",
+   "desc": "six size classes sum to 42,541 and women 15,086",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T8",
+   "desc": "top-3 NACE share 56.2%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T9",
+   "desc": "rate range 33.5-fold (2378/71)",
+   "ok": true,
+   "detail": "33.49"
+  },
+  {
+   "id": "T10",
+   "desc": "women share 41.91% (500+) and 11.15% (self-employed)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T11",
+   "desc": "sex rate change 2024-2025 men -0.30%, women +3.50%",
+   "ok": true,
+   "detail": "(-0.299, 3.497)"
+  },
+  {
+   "id": "T12",
+   "desc": "women accidents +2.35%, men accidents -1.62%",
+   "ok": true,
+   "detail": "(2.348, -1.624)"
+  },
+  {
+   "id": "W1",
+   "desc": "2023 ESAW standardised 676.8, national >3-day 891.56, all 912.04",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "W2",
+   "desc": "2023 gap -24.09%, ratio 0.7591",
+   "ok": true,
+   "detail": "-24.088"
+  },
+  {
+   "id": "W3",
+   "desc": "factors 0.6144, 1.3583, 0.9096 (denominator-scope factor)",
+   "ok": true,
+   "detail": "(0.6144, 1.3583, 0.9096)"
+  },
+  {
+   "id": "W3b",
+   "desc": "implied ESAW employed = 26,113 / 744.09 x 100,000 = 3,509,387",
+   "ok": true,
+   "detail": "3509387.31"
+  },
+  {
+   "id": "W3c",
+   "desc": "ratio without denominator-scope factor 0.5589 (-44.1%)",
+   "ok": true,
+   "detail": "(0.5589, -44.1)"
+  },
+  {
+   "id": "W4",
+   "desc": "product of factors = 0.7591",
+   "ok": true,
+   "detail": "0.75911"
+  },
+  {
+   "id": "W5",
+   "desc": "numerator splits 0.8415 (35,762/42,500) and 0.7302 (26,113/35,762)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "W6",
+   "desc": "ESAW total vs SÚIP 2023: 35,762 vs 35,763 (1 case); 2024 exact 35,874",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "W7",
+   "desc": "SÚIP vs national 2024 -16.10% and 2025 -15.20%",
+   "ok": true,
+   "detail": "(-16.096, -15.197)"
+  },
+  {
+   "id": "W7b",
+   "desc": "SÚIP 2025 count 36,076 in results JSON",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "W8",
+   "desc": "2024 ESAW 669.81 vs 897.33 ratio 0.7464, -25.36%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "W9",
+   "desc": "2024 factors 0.5856, 1.3788, 0.9244",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "W10",
+   "desc": "2015-2024 ESAW -30.81%, national >3-day -11.35%, gap -4.37% to -25.36%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "W11",
+   "desc": "fatal: 2023 2.04 vs 1.62 +25.93%; 2024 2.14 vs 1.47 +45.58%",
+   "ok": true,
+   "detail": "(25.93, 45.58)"
+  },
+  {
+   "id": "W12",
+   "desc": "ESAW fatal totals 78 and 70; A+C-N 70 and 67",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S1",
+   "desc": "full-period slope -12.18 (p=0.0034)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S2",
+   "desc": "2015-2019 slope -23.31 (p=0.0252); 2022-2025 -2.55 (p=0.7224)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S3",
+   "desc": "excluding 2020-2021 slope -12.19 (p=0.0005)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S4",
+   "desc": "employees-only rate 938.34 to 947.61 (+0.99%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S5",
+   "desc": "fatal rate ratio 1.26 (95% CI 0.92 to 1.72) with insured offset",
+   "ok": true,
+   "detail": "(1.2582, 0.9185, 1.7235)"
+  },
+  {
+   "id": "S6",
+   "desc": "counterfactual 917.2 is 0.25% below 2024 from unrounded values",
+   "ok": true,
+   "detail": "0.2533"
+  },
+  {
+   "id": "S7",
+   "desc": "904 vs 928.53: 2.66% below and 2.73% higher",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S8",
+   "desc": "ratio without denominator-scope factor 0.5589 (-44.1%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M1",
+   "desc": "all key v0.4 numeric tokens appear in manuscript",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "id": "M2",
+   "desc": "abstract structured with 4 labels and <=250 words",
+   "ok": true,
+   "detail": "247"
+  },
+  {
+   "id": "M3",
+   "desc": "5 keywords",
+   "ok": true,
+   "detail": "['Occupational injuries', 'Population surveillance', 'Insurance data', 'Data accuracy', 'Czech Republic']"
+  },
+  {
+   "id": "M4",
+   "desc": "main text body 2,000-3,000 words",
+   "ok": true,
+   "detail": "2885"
+  },
+  {
+   "id": "M5",
+   "desc": "main text including headings <=3,000 words",
+   "ok": true,
+   "detail": "2988"
+  },
+  {
+   "id": "M6",
+   "desc": "two tables + two figures = 4 items (<=4)",
+   "ok": true,
+   "detail": "(2, 1)"
+  },
+  {
+   "id": "M6b",
+   "desc": "figure images embedded and files exist",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M6c",
+   "desc": "Figure 1 cited as A, C, D and Figure 2 cited; Table S6 cited twice; Table 3 absent",
+   "ok": true,
+   "detail": "(2, False)"
+  },
+  {
+   "id": "M7",
+   "desc": "JPH discussion subheadings present (known / manuscript add)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M8",
+   "desc": "STROBE mentioned in Methods",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M9",
+   "desc": "data availability and AI disclosure statements present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C1",
+   "desc": "20 numbered references",
+   "ok": true,
+   "detail": "20"
+  },
+  {
+   "id": "C2",
+   "desc": "all cited refs exist and all 20 refs are cited",
+   "ok": true,
+   "detail": "([], [])"
+  },
+  {
+   "id": "C3",
+   "desc": "first-appearance order is 1..20",
+   "ok": true,
+   "detail": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]"
+  },
+  {
+   "id": "C4",
+   "desc": "JPH self-citations exactly 3 of 20 (15%)",
+   "ok": true,
+   "detail": "[4, 5, 6]"
+  },
+  {
+   "id": "C5",
+   "desc": "every DOI in manuscript is in the verified DOI list (8 DOIs)",
+   "ok": true,
+   "detail": "['10.1093/pubmed/fdag073', '10.1093/pubmed/fdae062', '10.1093/pubmed/fdae299', '10.2478/mape-2018-0075', '10.24840/978-989-54863-7-3_0001-0010', '10.3389/fpubh.2023.1118330', '10.11118/actaun201664030961', '10.1016/j.jclinepi.2007.11.008']"
+  },
+  {
+   "id": "B1",
+   "desc": "STROBE 34 sub-items, 33 Reported, 1 N/A, 0 Partial",
+   "ok": true,
+   "detail": "(34, 33, 1, 0)"
+  },
+  {
+   "id": "B2",
+   "desc": "STROBE cites Manuscript_draft_v0.5.md (210 lines) and line count matches",
+   "ok": true,
+   "detail": "210"
+  },
+  {
+   "id": "B3",
+   "desc": "STROBE item 6b official wording and marked N/A",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B4",
+   "desc": "STROBE header cites J Clin Epidemiol 2008 matching reference 11",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B5",
+   "desc": "STROBE 1b note updated to 247 words",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U1",
+   "desc": "supplementary contains tables S1-S6",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U2",
+   "desc": "supplementary S5 lists 13 frozen files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "F1",
+   "desc": "figure_sources.json records two figures and their hashes match files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "F2",
+   "desc": "figure verification all_pass true",
+   "ok": true,
+   "detail": "(137, 137, 0)"
+  },
+  {
+   "id": "F3",
+   "desc": "two PNG and two TIFF files at 600 dpi (4016 px wide)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "F4",
+   "desc": "manuscript figure legends match figure_captions.md paragraphs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "F5",
+   "desc": "figure source CSVs have 52 and 70 rows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V1",
+   "desc": "v0.2 wording retained (unit sentence, pattern sentence)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V2",
+   "desc": "Table S6 retains fatal cross-source rows and ESAW factor rows in supplementary",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V3",
+   "desc": "main text no longer contains Table 3 tables",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V4",
+   "desc": "v0.4 body 2,885 and incl-heading 2,988 within 3,000; abstract 247",
+   "ok": true,
+   "detail": "(2885, 2988, 247)"
+  },
+  {
+   "id": "V5",
+   "desc": "v0.3 Gate B v1 revision phrases retained",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "id": "V6",
+   "desc": "superseded phrases and self-citations remain absent",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "id": "V7",
+   "desc": "three JPH self-citations cited in text and reference list",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V8",
+   "desc": "supplementary v0.3 relabels denominator-scope factor and fatal source",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V9",
+   "desc": "AI disclosure now in Methods and Declarations",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V10",
+   "desc": "references 2 and 15-16 carry both URLs / split CSSZ indicators",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V11",
+   "desc": "v0.4 Gate B v2 revision phrases present",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "id": "V12",
+   "desc": "no p-values remain in Introduction-Conclusions body",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V13",
+   "desc": "v0.4 superseded v0.3 phrases absent",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "id": "V14",
+   "desc": "Table 2 note qualifies DPP as upper-bound and removes p-values",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V15",
+   "desc": "supplementary v0.5 carries rounded-rate fatal-gap convention",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V16",
+   "desc": "v0.5 Data availability names the live public repository URL",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V17",
+   "desc": "v0.5 is v0.4 with the Data availability sentence changed only",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

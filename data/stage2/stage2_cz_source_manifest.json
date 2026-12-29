@@ -1,0 +1,85 @@
+{
+ "created_at": "2026-12-29T19:20:47",
+ "files": [
+  {
+   "file": "cz_2025_report.pdf",
+   "origin": "stage1 frozen copy (round027_czech/stage1/_cache)",
+   "is_copy_of_stage1": true,
+   "bytes": 5106502,
+   "sha256": "2ced2d0a92d0b53350fbb68ace1a7509bb456c75851578f6a6e417bfa10a4688"
+  },
+  {
+   "file": "cz_2024_report.docx",
+   "origin": "stage1 frozen copy (round027_czech/stage1/_cache)",
+   "is_copy_of_stage1": true,
+   "bytes": 252134,
+   "sha256": "6876fa215958ca9dfd1cf7379cdba4cf9eed4588091fb6979c451dee20428f7f"
+  },
+  {
+   "file": "cz_2024_report.pdf",
+   "origin": "https://csu.gov.cz/docs/107508/041bde57-2368-2444-6224-3c3845755ba7/26000424p2a.pdf?version=1.2",
+   "bytes": 232477,
+   "sha256": "17c117d54557455e066ceadd4f7d4ec6df5e50f86cac6e99d574341ef1955d43"
+  },
+  {
+   "file": "cz_2024_report_full.docx",
+   "origin": "https://csu.gov.cz/docs/107508/7e8f328a-cec4-245e-3097-72762669abb4/26000424p2.docx?version=1.2",
+   "bytes": 325595,
+   "sha256": "b7fd72a6cd69ecf8088ae64039c137fba2601568b6832df4c801c6c5e7f1c8b8"
+  },
+  {
+   "file": "suip_analyza_2024.pdf",
+   "origin": "https://suip.gov.cz/documents/20142/43692/Analyticka_+zprava_o_pracovni_urazovosti_v_CR_v_2024.pdf/ebaca11a-eb11-7a86-690b-8225c3b5bd4a?t=1763109992699",
+   "bytes": 552187,
+   "sha256": "debe5b604b597aaf8423e516803b74469bd31c300c583d323cd5a53ecf16b520"
+  },
+  {
+   "file": "suip_analyza_2025.pdf",
+   "origin": "https://suip.gov.cz/documents/20142/43692/Analyticka_+zprava_o_pracovni_urazovosti_v_CR_v_2025.pdf/880b6fca-1243-9e6a-627b-8ae8e46feacd?t=1784295500634",
+   "bytes": 687747,
+   "sha256": "dd9fe3e113a8b286964222ea74d02af54e48d02d773f277243ddfa3305c0faed"
+  },
+  {
+   "file": "cssz_ukazatele_2026.pdf",
+   "origin": "https://www.cssz.gov.cz/documents/20143/3286322/3%20Ukazatele%20z%C3%A1%C5%99%C3%AD%202026.pdf/a8211605-5c1c-d13c-c387-178b85a53c1c",
+   "bytes": 462436,
+   "sha256": "1af14f08cd505413d053e16d81c03112c08a8cf30cd324ec349906abaf465b27"
+  },
+  {
+   "file": "cssz_ukazatele_2024.pdf",
+   "origin": "https://www.cssz.cz/documents/20143/2706411/3%20Ukazatele%20z%c3%a1%c5%99%c3%ad%202024.pdf/fa0686a7-c771-d260-94a7-78a397eef17c",
+   "bytes": 344978,
+   "sha256": "58c0082e435d781023f340398fe7f23567fdd26b47f2759fac20a3052c1e04d8"
+  },
+  {
+   "file": "cssz_zprava_2024.pdf",
+   "origin": "https://www.cssz.cz/documents/20143/99593/Zpr%c3%a1va%20o%20%c4%8dinnosti%20%c4%8cSSZ%20za%20rok%202024.pdf/c782c63d-19e1-2854-38d3-55dea4505efe",
+   "bytes": 2547502,
+   "sha256": "b800e70408eab1ba1d19ad50e6f40c80a51eeedb534b80f51bfd08e174563e67"
+  },
+  {
+   "file": "mpsv_nem_analyza_2024.pdf",
+   "origin": "https://www.mpsv.cz/cms/documents/412fc2b2-76da-d818-7358-de3c0e467a1a/Anal%C3%BDza+v%C3%BDvoje+nemocensk%C3%A9ho+poji%C5%A1t%C4%9Bn%C3%AD+2024+%281%29.pdf?t=1738330062040",
+   "bytes": 1027098,
+   "sha256": "d8d415bfa5bbdd496c26b10e0574837f139de51cc981616a90c3af812e518cf5"
+  },
+  {
+   "file": "hsw_n2_01_CZ.json",
+   "origin": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_n2_01?lang=en&geo=CZ&sinceTimePeriod=2013&untilTimePeriod=2024",
+   "bytes": 128207,
+   "sha256": "2ec3d6fdcd7105eb05a0f3999741b4f20a76b7919785c379deb31d2554699661"
+  },
+  {
+   "file": "hsw_n2_02_CZ.json",
+   "origin": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_n2_02?lang=en&geo=CZ&sinceTimePeriod=2013&untilTimePeriod=2024",
+   "bytes": 37381,
+   "sha256": "008654a62c0e08e7c8f9028b130889a9ce47ae0e4cacad37c7e566311beb2799"
+  },
+  {
+   "file": "hsw_mi01_CZ.json",
+   "origin": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_mi01?lang=en&geo=CZ&sinceTimePeriod=2013&untilTimePeriod=2024",
+   "bytes": 35222,
+   "sha256": "7f22b4ae2ecad97c5ded001d268c83e64080a672db20cd19f17f78e276e513be"
+  }
+ ]
+}
