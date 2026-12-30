@@ -1,0 +1,24 @@
+{
+  "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-捷克工作事故统计测量审计\\退稿处理记录_R-06_20261230.md",
+  "bytes": 64064,
+  "sha256": "a8625a5de2c7bcb56a2a585fe6b1547cb28acbf054cc0fac2ccf561380cc9b4b",
+  "writing_check_rc": 0,
+  "writing_check_out": "字数: 35334\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n",
+  "gate_text_rc": 0,
+  "gate_text": {
+    "ok": true,
+    "target": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-捷克工作事故统计测量审计\\退稿处理记录_R-06_20261230.md",
+    "kind": "md",
+    "chars": 39782,
+    "fail": 0,
+    "warn": 1,
+    "findings": [
+      {
+        "level": "WARN",
+        "check": "T6",
+        "msg": "未完成标记出现 4 次（交出去之前必须清掉或写明理由）"
+      }
+    ],
+    "seed_claims": []
+  }
+}

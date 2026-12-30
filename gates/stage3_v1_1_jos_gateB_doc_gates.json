@@ -1,0 +1,349 @@
+{
+  "generated_at": "2026-12-31 00:29:50",
+  "documents": {
+    "gateB_v1_1_record": {
+      "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-捷克工作事故统计测量审计\\对抗自审_en_v1.1_JOS.md",
+      "writing_check_rc": 0,
+      "writing_check_out": "字数: 8069\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n",
+      "gate_text_rc": 0,
+      "gate_text": {
+        "ok": true,
+        "target": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-捷克工作事故统计测量审计\\对抗自审_en_v1.1_JOS.md",
+        "kind": "md",
+        "chars": 9381,
+        "fail": 0,
+        "warn": 0,
+        "findings": [],
+        "seed_claims": []
+      },
+      "gate_text_out": "{\n \"ok\": true,\n \"target\": \"C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-B-捷克工作事故统计测量审计\\\\对抗自审_en_v1.1_JOS.md\",\n \"kind\": \"md\",\n \"chars\": 9381,\n \"fail\": 0,\n \"warn\": 0,\n \"findings\": [],\n \"seed_claims\": []\n}\n",
+      "writing_gate_rc": 0,
+      "writing_gate": {
+        "level": "PASS",
+        "reason": "无阻断项、无警告项",
+        "ai_score": 52.8,
+        "ai_risk": "low",
+        "blocking": [],
+        "n_findings": 2
+      },
+      "writing_gate_out": "[\n  {\n    \"file\": \"C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-B-捷克工作事故统计测量审计\\\\对抗自审_en_v1.1_JOS.md\",\n    \"chars\": 9381,\n    \"level\": \"PASS\",\n    \"reason\": \"无阻断项、无警告项\",\n    \"ai\": {\n      \"available\": true,\n      \"ai_score\": 52.8,\n      \"risk\": \"low\",\n      \"paragraphs\": [\n        {\n          \"index\": 0,\n          \"score\": 49.7,\n          \"len\": 89\n        },\n        {\n          \"index\": 1,\n          \"score\": 11.0,\n          \"len\": 316\n        },\n        {\n          \"index\": 2,\n          \"score\": 12.0,\n          \"len\": 365\n        },\n        {\n          \"index\": 3,\n          \"score\": 6.5,\n          \"len\": 278\n        },\n        {\n          \"index\": 4,\n          \"score\": 3.0,\n          \"len\": 9\n        },\n        {\n          \"index\": 5,\n          \"score\": 11.0,\n          \"len\": 64\n        },\n        {\n          \"index\": 6,\n          \"score\": 19.5,\n          \"len\": 246\n        },\n        {\n          \"index\": 7,\n          \"score\": 19.5,\n          \"len\": 230\n        },\n        {\n          \"index\": 8,\n          \"score\": 19.5,\n          \"len\": 284\n        },\n        {\n          \"index\": 9,\n          \"score\": 22.2,\n          \"len\": 227\n        },\n        {\n          \"index\": 10,\n          \"score\": 21.0,\n          \"len\": 252\n        },\n        {\n          \"index\": 11,\n          \"score\": 28.5,\n          \"len\": 130\n        },\n        {\n          \"index\": 12,\n          \"score\": 8.5,\n          \"len\": 214\n        },\n        {\n          \"index\": 13,\n          \"score\": 35.9,\n          \"len\": 409\n        },\n        {\n          \"index\": 14,\n          \"score\": 12.3,\n          \"len\": 56\n        },\n        {\n          \"index\": 15,\n          \"score\": 3.7,\n          \"len\": 11\n        },\n        {\n          \"index\": 16,\n          \"score\": 23.0,\n          \"len\": 83\n        },\n        {\n          \"index\": 17,\n          \"score\": 27.0,\n          \"len\": 221\n        },\n        {\n          \"index\": 18,\n          \"score\": 24.5,\n          \"len\": 214\n        },\n        {\n          \"index\": 19,\n          \"score\": 25.5,\n          \"len\": 168\n        },\n        {\n          \"index\": 20,\n          \"score\": 27.0,\n          \"len\": 204\n        },\n        {\n          \"index\": 21,\n          \"score\": 7.7,\n          \"len\": 23\n        },\n        {\n          \"index\": 22,\n          \"score\": 6.0,\n          \"len\": 135\n        },\n        {\n          \"index\": 23,\n          \"score\": 52.2,\n          \"len\": 126\n        },\n        {\n          \"index\": 24,\n          \"score\": 6.0,\n          \"len\": 126\n        },\n        {\n          \"index\": 25,\n          \"score\": 11.0,\n          \"len\": 321\n        },\n        {\n          \"index\": 26,\n          \"score\": 4.7,\n          \"len\": 14\n        },\n        {\n          \"index\": 27,\n          \"score\": 7.3,\n          \"len\": 6\n        },\n        {\n          \"index\": 28,\n          \"score\": 49.7,\n          \"len\": 43\n        },\n        {\n          \"index\": 29,\n          \"score\": 5.3,\n          \"len\": 16\n        },\n        {\n          \"index\": 30,\n          \"score\": 8.3,\n          \"len\": 25\n        },\n        {\n          \"index\": 31,\n          \"score\": 12.0,\n          \"len\": 396\n        },\n        {\n          \"index\": 32,\n          \"score\": 4.5,\n          \"len\": 309\n        },\n        {\n          \"index\": 33,\n          \"score\": 5.7,\n          \"len\": 17\n        },\n        {\n          \"index\": 34,\n          \"score\": 8.3,\n          \"len\": 25\n        },\n        {\n          \"index\": 35,\n          \"score\": 16.0,\n          \"len\": 199\n        },\n        {\n          \"index\": 36,\n          \"score\": 38.6,\n          \"len\": 184\n        },\n        {\n          \"index\": 37,\n          \"score\": 7.5,\n          \"len\": 214\n        },\n        {\n          \"index\": 38,\n          \"score\": 23.7,\n          \"len\": 109\n        },\n        {\n          \"index\": 39,\n          \"score\": 24.0,\n          \"len\": 147\n        },\n        {\n          \"index\": 40,\n          \"score\": 24.8,\n          \"len\": 150\n        },\n        {\n          \"index\": 41,\n          \"score\": 25.5,\n          \"len\": 151\n        },\n        {\n          \"index\": 42,\n          \"score\": 24.0,\n          \"len\": 190\n        },\n        {\n          \"index\": 43,\n          \"score\": 7.5,\n          \"len\": 161\n        },\n        {\n          \"index\": 44,\n          \"score\": 18.2,\n          \"len\": 181\n        },\n        {\n          \"index\": 45,\n          \"score\": 27.1,\n          \"len\": 98\n        },\n        {\n          \"index\": 46,\n          \"score\": 11.0,\n          \"len\": 94\n        },\n        {\n          \"index\": 47,\n          \"score\": 24.4,\n          \"len\": 185\n        },\n        {\n          \"index\": 48,\n          \"score\": 24.0,\n          \"len\": 182\n        },\n        {\n          \"index\": 49,\n          \"score\": 14.5,\n          \"len\": 231\n        },\n        {\n          \"index\": 50,\n          \"score\": 3.7,\n          \"len\": 11\n        },\n        {\n          \"index\": 51,\n          \"score\": 16.0,\n          \"len\": 171\n        },\n        {\n          \"index\": 52,\n          \"score\": 17.7,\n          \"len\": 149\n        },\n        {\n          \"index\": 53,\n          \"score\": 12.5,\n          \"len\": 162\n        },\n        {\n          \"index\": 54,\n          \"score\": 10.0,\n          \"len\": 35\n        },\n        {\n          \"index\": 55,\n          \"score\": 2.3,\n          \"len\": 7\n        },\n        {\n          \"index\": 56,\n          \"score\": 7.5,\n          \"len\": 192\n        },\n        {\n          \"index\": 57,\n          \"score\": 23.0,\n          \"len\": 73\n        },\n        {\n          \"index\": 58,\n          \"score\": 16.0,\n          \"len\": 285\n        }\n      ]\n    },\n    \"findings\": [\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"五家 prompt 均为 v1.1 全文（逐行加 L### 行号前缀，330 行…\",\n        \"line\": 19,\n        \"paragraph\": 5,\n        \"offset\": 2953\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"新增 P2 15 条中 10 条采信（P2-1、P2-2、P2-4、P2-5、P…\",\n        \"line\": 75,\n        \"paragraph\": 18,\n        \"offset\": 8656\n      }\n    ],\n    \"suppressed\": []\n  }\n]\n"
+    },
+    "argument_chain_selfcheck": {
+      "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-捷克工作事故统计测量审计\\论证链自检.md",
+      "writing_check_rc": 0,
+      "writing_check_out": "字数: 13424\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n",
+      "gate_text_rc": 0,
+      "gate_text": {
+        "ok": true,
+        "target": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-捷克工作事故统计测量审计\\论证链自检.md",
+        "kind": "md",
+        "chars": 15247,
+        "fail": 0,
+        "warn": 0,
+        "findings": [],
+        "seed_claims": [
+          "- 随机种子/环境/代码仓库：Python 3.14，全为确定性计算，无随机种子。阶段 2 独立复核脚本 60 项检查 0 失败。外部基准脚本 build_external_benchmark_r06.py 26 项断言 0 失败。v1.1 数字对账脚本 check_numbers_en_v1_1_JOS.py 116 项断言 0 失败（报告 数字对账_en_v1.1_JOS_2026-12-30.md），复算 Table 1 99 格"
+        ]
+      },
+      "gate_text_out": "{\n \"ok\": true,\n \"target\": \"C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-B-捷克工作事故统计测量审计\\\\论证链自检.md\",\n \"kind\": \"md\",\n \"chars\": 15247,\n \"fail\": 0,\n \"warn\": 0,\n \"findings\": [],\n \"seed_claims\": [\n  \"- 随机种子/环境/代码仓库：Python 3.14，全为确定性计算，无随机种子。阶段 2 独立复核脚本 60 项检查 0 失败。外部基准脚本 build_external_benchmark_r06.py 26 项断言 0 失败。v1.1 数字对账脚本 check_numbers_en_v1_1_JOS.py 116 项断言 0 失败（报告 数字对账_en_v1.1_JOS_2026-12-30.md），复算 Table 1 99 格\"\n ]\n}\n",
+      "writing_gate_rc": 1,
+      "writing_gate": {
+        "level": "FAIL",
+        "reason": "存在 3 处阻断项（自黑免责 / 修改过程残留）",
+        "ai_score": 47.7,
+        "ai_risk": "low",
+        "blocking": [
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "本轮",
+            "offset": 6284,
+            "end": 6286,
+            "line": 31,
+            "paragraph": 9
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "本轮",
+            "offset": 8931,
+            "end": 8933,
+            "line": 54,
+            "paragraph": 17
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "投稿前",
+            "offset": 9178,
+            "end": 9181,
+            "line": 57,
+            "paragraph": 17
+          }
+        ],
+        "n_findings": 24
+      },
+      "writing_gate_out": "[\n  {\n    \"file\": \"C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-B-捷克工作事故统计测量审计\\\\论证链自检.md\",\n    \"chars\": 15247,\n    \"level\": \"FAIL\",\n    \"reason\": \"存在 3 处阻断项（自黑免责 / 修改过程残留）\",\n    \"ai\": {\n      \"available\": true,\n      \"ai_score\": 47.7,\n      \"risk\": \"low\",\n      \"paragraphs\": [\n        {\n          \"index\": 0,\n          \"score\": 49.7,\n          \"len\": 70\n        },\n        {\n          \"index\": 1,\n          \"score\": 19.5,\n          \"len\": 202\n        },\n        {\n          \"index\": 2,\n          \"score\": 21.0,\n          \"len\": 178\n        },\n        {\n          \"index\": 3,\n          \"score\": 24.0,\n          \"len\": 124\n        },\n        {\n          \"index\": 4,\n          \"score\": 11.0,\n          \"len\": 78\n        },\n        {\n          \"index\": 5,\n          \"score\": 25.9,\n          \"len\": 641\n        },\n        {\n          \"index\": 6,\n          \"score\": 2.7,\n          \"len\": 8\n        },\n        {\n          \"index\": 7,\n          \"score\": 19.5,\n          \"len\": 187\n        },\n        {\n          \"index\": 8,\n          \"score\": 3.7,\n          \"len\": 11\n        },\n        {\n          \"index\": 9,\n          \"score\": 11.0,\n          \"len\": 60\n        },\n        {\n          \"index\": 10,\n          \"score\": 17.0,\n          \"len\": 550\n        },\n        {\n          \"index\": 11,\n          \"score\": 3.5,\n          \"len\": 480\n        },\n        {\n          \"index\": 12,\n          \"score\": 8.0,\n          \"len\": 475\n        },\n        {\n          \"index\": 13,\n          \"score\": 5.0,\n          \"len\": 363\n        },\n        {\n          \"index\": 14,\n          \"score\": 6.5,\n          \"len\": 457\n        },\n        {\n          \"index\": 15,\n          \"score\": 8.0,\n          \"len\": 668\n        },\n        {\n          \"index\": 16,\n          \"score\": 6.0,\n          \"len\": 575\n        },\n        {\n          \"index\": 17,\n          \"score\": 6.5,\n          \"len\": 488\n        },\n        {\n          \"index\": 18,\n          \"score\": 3.7,\n          \"len\": 11\n        },\n        {\n          \"index\": 19,\n          \"score\": 37.9,\n          \"len\": 256\n        },\n        {\n          \"index\": 20,\n          \"score\": 15.5,\n          \"len\": 223\n        },\n        {\n          \"index\": 21,\n          \"score\": 4.0,\n          \"len\": 376\n        },\n        {\n          \"index\": 22,\n          \"score\": 3.3,\n          \"len\": 10\n        },\n        {\n          \"index\": 23,\n          \"score\": 22.5,\n          \"len\": 361\n        },\n        {\n          \"index\": 24,\n          \"score\": 13.3,\n          \"len\": 180\n        },\n        {\n          \"index\": 25,\n          \"score\": 3.0,\n          \"len\": 9\n        },\n        {\n          \"index\": 26,\n          \"score\": 5.0,\n          \"len\": 436\n        },\n        {\n          \"index\": 27,\n          \"score\": 12.8,\n          \"len\": 141\n        },\n        {\n          \"index\": 28,\n          \"score\": 9.5,\n          \"len\": 527\n        },\n        {\n          \"index\": 29,\n          \"score\": 3.7,\n          \"len\": 11\n        },\n        {\n          \"index\": 30,\n          \"score\": 9.0,\n          \"len\": 167\n        },\n        {\n          \"index\": 31,\n          \"score\": 6.5,\n          \"len\": 102\n        },\n        {\n          \"index\": 32,\n          \"score\": 6.0,\n          \"len\": 111\n        },\n        {\n          \"index\": 33,\n          \"score\": 9.5,\n          \"len\": 109\n        },\n        {\n          \"index\": 34,\n          \"score\": 6.5,\n          \"len\": 168\n        },\n        {\n          \"index\": 35,\n          \"score\": 7.7,\n          \"len\": 23\n        },\n        {\n          \"index\": 36,\n          \"score\": 25.5,\n          \"len\": 93\n        },\n        {\n          \"index\": 37,\n          \"score\": 31.0,\n          \"len\": 82\n        },\n        {\n          \"index\": 38,\n          \"score\": 11.0,\n          \"len\": 48\n        },\n        {\n          \"index\": 39,\n          \"score\": 13.7,\n          \"len\": 105\n        },\n        {\n          \"index\": 40,\n          \"score\": 25.0,\n          \"len\": 79\n        },\n        {\n          \"index\": 41,\n          \"score\": 11.0,\n          \"len\": 60\n        },\n        {\n          \"index\": 42,\n          \"score\": 2.3,\n          \"len\": 7\n        },\n        {\n          \"index\": 43,\n          \"score\": 9.0,\n          \"len\": 238\n        },\n        {\n          \"index\": 44,\n          \"score\": 5.0,\n          \"len\": 360\n        },\n        {\n          \"index\": 45,\n          \"score\": 5.3,\n          \"len\": 336\n        },\n        {\n          \"index\": 46,\n          \"score\": 3.0,\n          \"len\": 473\n        },\n        {\n          \"index\": 47,\n          \"score\": 5.8,\n          \"len\": 773\n        },\n        {\n          \"index\": 48,\n          \"score\": 2.5,\n          \"len\": 1123\n        },\n        {\n          \"index\": 49,\n          \"score\": 4.0,\n          \"len\": 597\n        },\n        {\n          \"index\": 50,\n          \"score\": 1.4,\n          \"len\": 538\n        },\n        {\n          \"index\": 51,\n          \"score\": 0.0,\n          \"len\": 561\n        },\n        {\n          \"index\": 52,\n          \"score\": 6.5,\n          \"len\": 845\n        }\n      ]\n    },\n    \"findings\": [\n      {\n        \"rule\": \"process_residue\",\n        \"label\": \"修改过程残留\",\n        \"severity\": \"block\",\n        \"advice\": \"正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。\",\n        \"match\": \"本轮\",\n        \"offset\": 6284,\n        \"end\": 6286,\n        \"line\": 31,\n        \"paragraph\": 9\n      },\n      {\n        \"rule\": \"process_residue\",\n        \"label\": \"修改过程残留\",\n        \"severity\": \"block\",\n        \"advice\": \"正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。\",\n        \"match\": \"本轮\",\n        \"offset\": 8931,\n        \"end\": 8933,\n        \"line\": 54,\n        \"paragraph\": 17\n      },\n      {\n        \"rule\": \"process_residue\",\n        \"label\": \"修改过程残留\",\n        \"severity\": \"block\",\n        \"advice\": \"正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。\",\n        \"match\": \"投稿前\",\n        \"offset\": 9178,\n        \"end\": 9181,\n        \"line\": 57,\n        \"paragraph\": 17\n      },\n      {\n        \"rule\": \"contrast_pattern\",\n        \"label\": \"不是X而是Y 对仗\",\n        \"severity\": \"advisory\",\n        \"advice\": \"整篇最多保留一次（概念澄清用）；其余改用具体数字、动作、场景。\",\n        \"match\": \"不是 X 而是\",\n        \"offset\": 9272,\n        \"end\": 9279,\n        \"line\": 58,\n        \"paragraph\": 17\n      },\n      {\n        \"rule\": \"limitation_marker\",\n        \"label\": \"局限性表述\",\n        \"severity\": \"advisory\",\n        \"advice\": \"局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。\",\n        \"match\": \"局限\",\n        \"offset\": 6792,\n        \"end\": 6794,\n        \"line\": 35,\n        \"paragraph\": 11\n      },\n      {\n        \"rule\": \"limitation_marker\",\n        \"label\": \"局限性表述\",\n        \"severity\": \"advisory\",\n        \"advice\": \"局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。\",\n        \"match\": \"局限\",\n        \"offset\": 8407,\n        \"end\": 8409,\n        \"line\": 47,\n        \"paragraph\": 15\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"首次对捷克 ČSÚ 与 SÚIP 2015-2025 年工作事故统计年度报告做跨…\",\n        \"line\": 12,\n        \"paragraph\": 5,\n        \"offset\": 1312\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"半年摊平为 5,244.3 千、835.5、+11.14% | Manuscri…\",\n        \"line\": 19,\n        \"paragraph\": 7,\n        \"offset\": 2271\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"五源为 ČSÚ 2024、ČSÚ 2025、SÚIP 2024、SÚIP 202…\",\n        \"line\": 20,\n        \"paragraph\": 7,\n        \"offset\": 2959\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"差幅扩大因短缺勤事故由 2015 年 710（1.53%）升至 2025 年 1…\",\n        \"line\": 21,\n        \"paragraph\": 7,\n        \"offset\": 3173\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"Eurostat lfsa_egan2 冻结提取 | LFS 口径为 15-74…\",\n        \"line\": 24,\n        \"paragraph\": 7,\n        \"offset\": 4954\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"趋势斜率窗口选择改变长期形状（2015-2025 -12.18，2015-201…\",\n        \"line\": 25,\n        \"paragraph\": 7,\n        \"offset\": 5267\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"v1.1 数字对账脚本 check_numbers_en_v1_1_JOS.py…\",\n        \"line\": 42,\n        \"paragraph\": 13,\n        \"offset\": 7796\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"所有优势陈述均带精确数值、恒等式、外部基准或区间：分母归因 -0.00254 与…\",\n        \"line\": 46,\n        \"paragraph\": 15,\n        \"offset\": 8236\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"率比区间含 1（L97、L139）、2022-2025 平坦（L91）、修订无说…\",\n        \"line\": 48,\n        \"paragraph\": 15,\n        \"offset\": 8510\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"Table 1 99 格、对数分解、DPP 上界与分摊、修订与 Clopper-…\",\n        \"line\": 64,\n        \"paragraph\": 19,\n        \"offset\": 9741\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"14 条 P2 采信并入 v1.1，含 Table 2 行名、Table 3 表…\",\n        \"line\": 67,\n        \"paragraph\": 19,\n        \"offset\": 11309\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"落实门 B v1 采信的全部 3 条 P1 与 14 条 P2：摘要源文件计数改…\",\n        \"line\": 68,\n        \"paragraph\": 19,\n        \"offset\": 11783\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"结构复核：摘要 138 词、关键词 6、正文 5,907 词（Introduct…\",\n        \"line\": 68,\n        \"paragraph\": 19,\n        \"offset\": 12408\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"Table 1 99 格、对数分解、DPP、修订、率口径、ESAW 三因子、外部…\",\n        \"line\": 69,\n        \"paragraph\": 19,\n        \"offset\": 12984\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"另按 2026-12-30 用户令（四），未投出英文 SCI(E) 稿作者改为 …\",\n        \"line\": 69,\n        \"paragraph\": 19,\n        \"offset\": 13177\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"依据 v1.1 稿（330 行、SHA-256 1749dcaa… 未改）更新 …\",\n        \"line\": 70,\n        \"paragraph\": 19,\n        \"offset\": 13455\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"结构复核：摘要 138 词、关键词 6、正文 5,907 词（790/435/1…\",\n        \"line\": 70,\n        \"paragraph\": 19,\n        \"offset\": 13659\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"下一步 v1.2 小修落实单一作者声明与采信 P2 并重跑 verify、数字对…\",\n        \"line\": 72,\n        \"paragraph\": 19,\n        \"offset\": 15137\n      }\n    ],\n    \"suppressed\": [\n      {\n        \"rule\": \"hedge\",\n        \"label\": \"对冲词密度\",\n        \"count\": 1,\n        \"per_1000\": 0.07,\n        \"reason\": \"未达密度门控（单次/低频不处理）\"\n      },\n      {\n        \"rule\": \"transitions\",\n        \"label\": \"过渡词密度\",\n        \"count\": 3,\n        \"per_1000\": 0.2,\n        \"reason\": \"未达密度门控\"\n      }\n    ]\n  }\n]\n"
+    },
+    "ai_use_record": {
+      "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-捷克工作事故统计测量审计\\AI使用记录.md",
+      "writing_check_rc": 0,
+      "writing_check_out": "字数: 9128\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n",
+      "gate_text_rc": 0,
+      "gate_text": {
+        "ok": true,
+        "target": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-捷克工作事故统计测量审计\\AI使用记录.md",
+        "kind": "md",
+        "chars": 10475,
+        "fail": 0,
+        "warn": 0,
+        "findings": [
+          {
+            "where": "markdown 表格内出现标题行",
+            "sample": "| 用途 | 工具/模型/版本 | 输入与产出 | 人工核验方式与结果 | 是否用于稿件 |\n|---|---|---|---|---|\n| 文献检索/阅读 | paper_search、paper_get、cite_verify、cite_batch、retraction_check、retraction_watch（阶段 1 与 2026-12-30 R-06 第②步） | 阶段 1 在 Op"
+          }
+        ],
+        "seed_claims": []
+      },
+      "gate_text_out": "{\n \"ok\": true,\n \"target\": \"C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-B-捷克工作事故统计测量审计\\\\AI使用记录.md\",\n \"kind\": \"md\",\n \"chars\": 10475,\n \"fail\": 0,\n \"warn\": 0,\n \"findings\": [\n  {\n   \"where\": \"markdown 表格内出现标题行\",\n   \"sample\": \"| 用途 | 工具/模型/版本 | 输入与产出 | 人工核验方式与结果 | 是否用于稿件 |\\n|---|---|---|---|---|\\n| 文献检索/阅读 | paper_search、paper_get、cite_verify、cite_batch、retraction_check、retraction_watch（阶段 1 与 2026-12-30 R-06 第②步） | 阶段 1 在 Op\"\n  }\n ],\n \"seed_claims\": []\n}\n",
+      "writing_gate_rc": 1,
+      "writing_gate": {
+        "level": "FAIL",
+        "reason": "存在 13 处阻断项（自黑免责 / 修改过程残留）",
+        "ai_score": 50.1,
+        "ai_risk": "low",
+        "blocking": [
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "本轮",
+            "offset": 2147,
+            "end": 2149,
+            "line": 11,
+            "paragraph": 3
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "本轮",
+            "offset": 2253,
+            "end": 2255,
+            "line": 11,
+            "paragraph": 3
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "本轮",
+            "offset": 2336,
+            "end": 2338,
+            "line": 11,
+            "paragraph": 3
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "投稿前",
+            "offset": 3885,
+            "end": 3888,
+            "line": 14,
+            "paragraph": 3
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "投稿前",
+            "offset": 6343,
+            "end": 6346,
+            "line": 19,
+            "paragraph": 3
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "投稿前",
+            "offset": 7086,
+            "end": 7089,
+            "line": 20,
+            "paragraph": 3
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "投稿前",
+            "offset": 7639,
+            "end": 7642,
+            "line": 22,
+            "paragraph": 3
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "投稿前",
+            "offset": 8230,
+            "end": 8233,
+            "line": 27,
+            "paragraph": 5
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "投稿前",
+            "offset": 8244,
+            "end": 8247,
+            "line": 27,
+            "paragraph": 5
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "投稿前",
+            "offset": 8758,
+            "end": 8761,
+            "line": 28,
+            "paragraph": 5
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "投稿前",
+            "offset": 9116,
+            "end": 9119,
+            "line": 29,
+            "paragraph": 5
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "投稿前",
+            "offset": 9553,
+            "end": 9556,
+            "line": 30,
+            "paragraph": 5
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "投稿前",
+            "offset": 9941,
+            "end": 9944,
+            "line": 31,
+            "paragraph": 5
+          }
+        ],
+        "n_findings": 20
+      },
+      "writing_gate_out": "[\n  {\n    \"file\": \"C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-B-捷克工作事故统计测量审计\\\\AI使用记录.md\",\n    \"chars\": 10475,\n    \"level\": \"FAIL\",\n    \"reason\": \"存在 13 处阻断项（自黑免责 / 修改过程残留）\",\n    \"ai\": {\n      \"available\": true,\n      \"ai_score\": 50.1,\n      \"risk\": \"low\",\n      \"paragraphs\": [\n        {\n          \"index\": 0,\n          \"score\": 49.7,\n          \"len\": 71\n        },\n        {\n          \"index\": 1,\n          \"score\": 16.0,\n          \"len\": 115\n        },\n        {\n          \"index\": 2,\n          \"score\": 11.0,\n          \"len\": 49\n        },\n        {\n          \"index\": 3,\n          \"score\": 25.7,\n          \"len\": 777\n        },\n        {\n          \"index\": 4,\n          \"score\": 10.9,\n          \"len\": 46\n        },\n        {\n          \"index\": 5,\n          \"score\": 22.4,\n          \"len\": 524\n        },\n        {\n          \"index\": 6,\n          \"score\": 15.4,\n          \"len\": 396\n        },\n        {\n          \"index\": 7,\n          \"score\": 9.5,\n          \"len\": 752\n        },\n        {\n          \"index\": 8,\n          \"score\": 6.5,\n          \"len\": 451\n        },\n        {\n          \"index\": 9,\n          \"score\": 2.5,\n          \"len\": 342\n        },\n        {\n          \"index\": 10,\n          \"score\": 9.5,\n          \"len\": 346\n        },\n        {\n          \"index\": 11,\n          \"score\": 24.2,\n          \"len\": 389\n        },\n        {\n          \"index\": 12,\n          \"score\": 2.5,\n          \"len\": 470\n        },\n        {\n          \"index\": 13,\n          \"score\": 10.4,\n          \"len\": 574\n        },\n        {\n          \"index\": 14,\n          \"score\": 6.0,\n          \"len\": 453\n        },\n        {\n          \"index\": 15,\n          \"score\": 3.5,\n          \"len\": 559\n        },\n        {\n          \"index\": 16,\n          \"score\": 6.5,\n          \"len\": 742\n        },\n        {\n          \"index\": 17,\n          \"score\": 5.0,\n          \"len\": 323\n        },\n        {\n          \"index\": 18,\n          \"score\": 11.0,\n          \"len\": 237\n        },\n        {\n          \"index\": 19,\n          \"score\": 2.3,\n          \"len\": 7\n        },\n        {\n          \"index\": 20,\n          \"score\": 9.0,\n          \"len\": 441\n        },\n        {\n          \"index\": 21,\n          \"score\": 29.9,\n          \"len\": 297\n        },\n        {\n          \"index\": 22,\n          \"score\": 1.0,\n          \"len\": 355\n        },\n        {\n          \"index\": 23,\n          \"score\": 7.5,\n          \"len\": 478\n        },\n        {\n          \"index\": 24,\n          \"score\": 21.0,\n          \"len\": 315\n        },\n        {\n          \"index\": 25,\n          \"score\": 24.2,\n          \"len\": 387\n        },\n        {\n          \"index\": 26,\n          \"score\": 25.5,\n          \"len\": 526\n        }\n      ]\n    },\n    \"findings\": [\n      {\n        \"rule\": \"process_residue\",\n        \"label\": \"修改过程残留\",\n        \"severity\": \"block\",\n        \"advice\": \"正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。\",\n        \"match\": \"本轮\",\n        \"offset\": 2147,\n        \"end\": 2149,\n        \"line\": 11,\n        \"paragraph\": 3\n      },\n      {\n        \"rule\": \"process_residue\",\n        \"label\": \"修改过程残留\",\n        \"severity\": \"block\",\n        \"advice\": \"正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。\",\n        \"match\": \"本轮\",\n        \"offset\": 2253,\n        \"end\": 2255,\n        \"line\": 11,\n        \"paragraph\": 3\n      },\n      {\n        \"rule\": \"process_residue\",\n        \"label\": \"修改过程残留\",\n        \"severity\": \"block\",\n        \"advice\": \"正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。\",\n        \"match\": \"本轮\",\n        \"offset\": 2336,\n        \"end\": 2338,\n        \"line\": 11,\n        \"paragraph\": 3\n      },\n      {\n        \"rule\": \"process_residue\",\n        \"label\": \"修改过程残留\",\n        \"severity\": \"block\",\n        \"advice\": \"正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。\",\n        \"match\": \"投稿前\",\n        \"offset\": 3885,\n        \"end\": 3888,\n        \"line\": 14,\n        \"paragraph\": 3\n      },\n      {\n        \"rule\": \"process_residue\",\n        \"label\": \"修改过程残留\",\n        \"severity\": \"block\",\n        \"advice\": \"正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。\",\n        \"match\": \"投稿前\",\n        \"offset\": 6343,\n        \"end\": 6346,\n        \"line\": 19,\n        \"paragraph\": 3\n      },\n      {\n        \"rule\": \"process_residue\",\n        \"label\": \"修改过程残留\",\n        \"severity\": \"block\",\n        \"advice\": \"正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。\",\n        \"match\": \"投稿前\",\n        \"offset\": 7086,\n        \"end\": 7089,\n        \"line\": 20,\n        \"paragraph\": 3\n      },\n      {\n        \"rule\": \"process_residue\",\n        \"label\": \"修改过程残留\",\n        \"severity\": \"block\",\n        \"advice\": \"正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。\",\n        \"match\": \"投稿前\",\n        \"offset\": 7639,\n        \"end\": 7642,\n        \"line\": 22,\n        \"paragraph\": 3\n      },\n      {\n        \"rule\": \"process_residue\",\n        \"label\": \"修改过程残留\",\n        \"severity\": \"block\",\n        \"advice\": \"正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。\",\n        \"match\": \"投稿前\",\n        \"offset\": 8230,\n        \"end\": 8233,\n        \"line\": 27,\n        \"paragraph\": 5\n      },\n      {\n        \"rule\": \"process_residue\",\n        \"label\": \"修改过程残留\",\n        \"severity\": \"block\",\n        \"advice\": \"正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。\",\n        \"match\": \"投稿前\",\n        \"offset\": 8244,\n        \"end\": 8247,\n        \"line\": 27,\n        \"paragraph\": 5\n      },\n      {\n        \"rule\": \"process_residue\",\n        \"label\": \"修改过程残留\",\n        \"severity\": \"block\",\n        \"advice\": \"正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。\",\n        \"match\": \"投稿前\",\n        \"offset\": 8758,\n        \"end\": 8761,\n        \"line\": 28,\n        \"paragraph\": 5\n      },\n      {\n        \"rule\": \"process_residue\",\n        \"label\": \"修改过程残留\",\n        \"severity\": \"block\",\n        \"advice\": \"正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。\",\n        \"match\": \"投稿前\",\n        \"offset\": 9116,\n        \"end\": 9119,\n        \"line\": 29,\n        \"paragraph\": 5\n      },\n      {\n        \"rule\": \"process_residue\",\n        \"label\": \"修改过程残留\",\n        \"severity\": \"block\",\n        \"advice\": \"正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。\",\n        \"match\": \"投稿前\",\n        \"offset\": 9553,\n        \"end\": 9556,\n        \"line\": 30,\n        \"paragraph\": 5\n      },\n      {\n        \"rule\": \"process_residue\",\n        \"label\": \"修改过程残留\",\n        \"severity\": \"block\",\n        \"advice\": \"正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。\",\n        \"match\": \"投稿前\",\n        \"offset\": 9941,\n        \"end\": 9944,\n        \"line\": 31,\n        \"paragraph\": 5\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"R-06 第②步核验 JOS 5 条本刊自引（Ballerini 2025、Sm…\",\n        \"line\": 9,\n        \"paragraph\": 3,\n        \"offset\": 1261\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"第 2 轮 check_numbers_en_v1_JOS.py 对 v1 稿做…\",\n        \"line\": 11,\n        \"paragraph\": 3,\n        \"offset\": 2418\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"2026-12-30 JOS v1 按 JOS 官方统计方法刊定位重写题名、摘要…\",\n        \"line\": 13,\n        \"paragraph\": 3,\n        \"offset\": 3299\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"writing_check 通过（10,621 字，破折号 0 分号 0），ga…\",\n        \"line\": 15,\n        \"paragraph\": 3,\n        \"offset\": 4181\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"writing_check 通过（11,306 字，破折号 0 分号 0），ga…\",\n        \"line\": 16,\n        \"paragraph\": 3,\n        \"offset\": 4647\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"阶段 6 投稿前须完成作者通读确认并在投稿前检查记录写明，门 B v1.1 复评…\",\n        \"line\": 27,\n        \"paragraph\": 5,\n        \"offset\": 8225\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"另按 2026-12-30 用户令（四），未投出英文 SCI(E) 稿作者为 C…\",\n        \"line\": 29,\n        \"paragraph\": 5,\n        \"offset\": 9122\n      }\n    ],\n    \"suppressed\": []\n  }\n]\n"
+    },
+    "retreat_record_r06": {
+      "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-捷克工作事故统计测量审计\\退稿处理记录_R-06_20261230.md",
+      "writing_check_rc": 0,
+      "writing_check_out": "字数: 25783\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n",
+      "gate_text_rc": 0,
+      "gate_text": {
+        "ok": true,
+        "target": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-捷克工作事故统计测量审计\\退稿处理记录_R-06_20261230.md",
+        "kind": "md",
+        "chars": 28955,
+        "fail": 0,
+        "warn": 1,
+        "findings": [
+          {
+            "level": "WARN",
+            "check": "T6",
+            "msg": "未完成标记出现 2 次（交出去之前必须清掉或写明理由）"
+          }
+        ],
+        "seed_claims": []
+      },
+      "gate_text_out": "{\n \"ok\": true,\n \"target\": \"C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-B-捷克工作事故统计测量审计\\\\退稿处理记录_R-06_20261230.md\",\n \"kind\": \"md\",\n \"chars\": 28955,\n \"fail\": 0,\n \"warn\": 1,\n \"findings\": [\n  {\n   \"level\": \"WARN\",\n   \"check\": \"T6\",\n   \"msg\": \"未完成标记出现 2 次（交出去之前必须清掉或写明理由）\"\n  }\n ],\n \"seed_claims\": []\n}\n",
+      "writing_gate_rc": 1,
+      "writing_gate": {
+        "level": "FAIL",
+        "reason": "存在 4 处阻断项（自黑免责 / 修改过程残留）",
+        "ai_score": 51.5,
+        "ai_risk": "low",
+        "blocking": [
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "投稿前",
+            "offset": 9484,
+            "end": 9487,
+            "line": 58,
+            "paragraph": 16
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "本轮",
+            "offset": 9953,
+            "end": 9955,
+            "line": 59,
+            "paragraph": 16
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "投稿前",
+            "offset": 9956,
+            "end": 9959,
+            "line": 59,
+            "paragraph": 16
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "本轮",
+            "offset": 17397,
+            "end": 17399,
+            "line": 90,
+            "paragraph": 22
+          }
+        ],
+        "n_findings": 28
+      },
+      "writing_gate_out": "[\n  {\n    \"file\": \"C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-B-捷克工作事故统计测量审计\\\\退稿处理记录_R-06_20261230.md\",\n    \"chars\": 28955,\n    \"level\": \"FAIL\",\n    \"reason\": \"存在 4 处阻断项（自黑免责 / 修改过程残留）\",\n    \"ai\": {\n      \"available\": true,\n      \"ai_score\": 51.5,\n      \"risk\": \"low\",\n      \"paragraphs\": [\n        {\n          \"index\": 0,\n          \"score\": 10.0,\n          \"len\": 46\n        },\n        {\n          \"index\": 1,\n          \"score\": 9.7,\n          \"len\": 29\n        },\n        {\n          \"index\": 2,\n          \"score\": 25.5,\n          \"len\": 87\n        },\n        {\n          \"index\": 3,\n          \"score\": 27.0,\n          \"len\": 120\n        },\n        {\n          \"index\": 4,\n          \"score\": 17.5,\n          \"len\": 188\n        },\n        {\n          \"index\": 5,\n          \"score\": 10.0,\n          \"len\": 32\n        },\n        {\n          \"index\": 6,\n          \"score\": 19.0,\n          \"len\": 268\n        },\n        {\n          \"index\": 7,\n          \"score\": 12.0,\n          \"len\": 324\n        },\n        {\n          \"index\": 8,\n          \"score\": 21.6,\n          \"len\": 295\n        },\n        {\n          \"index\": 9,\n          \"score\": 9.8,\n          \"len\": 81\n        },\n        {\n          \"index\": 10,\n          \"score\": 4.0,\n          \"len\": 12\n        },\n        {\n          \"index\": 11,\n          \"score\": 19.0,\n          \"len\": 263\n        },\n        {\n          \"index\": 12,\n          \"score\": 23.0,\n          \"len\": 96\n        },\n        {\n          \"index\": 13,\n          \"score\": 6.0,\n          \"len\": 115\n        },\n        {\n          \"index\": 14,\n          \"score\": 6.0,\n          \"len\": 18\n        },\n        {\n          \"index\": 15,\n          \"score\": 12.5,\n          \"len\": 194\n        },\n        {\n          \"index\": 16,\n          \"score\": 27.5,\n          \"len\": 188\n        },\n        {\n          \"index\": 17,\n          \"score\": 12.3,\n          \"len\": 67\n        },\n        {\n          \"index\": 18,\n          \"score\": 16.0,\n          \"len\": 97\n        },\n        {\n          \"index\": 19,\n          \"score\": 19.0,\n          \"len\": 103\n        },\n        {\n          \"index\": 20,\n          \"score\": 5.3,\n          \"len\": 16\n        },\n        {\n          \"index\": 21,\n          \"score\": 16.0,\n          \"len\": 82\n        },\n        {\n          \"index\": 22,\n          \"score\": 11.0,\n          \"len\": 67\n        },\n        {\n          \"index\": 23,\n          \"score\": 2.7,\n          \"len\": 8\n        },\n        {\n          \"index\": 24,\n          \"score\": 17.5,\n          \"len\": 140\n        },\n        {\n          \"index\": 25,\n          \"score\": 16.0,\n          \"len\": 109\n        },\n        {\n          \"index\": 26,\n          \"score\": 6.0,\n          \"len\": 150\n        },\n        {\n          \"index\": 27,\n          \"score\": 19.5,\n          \"len\": 101\n        },\n        {\n          \"index\": 28,\n          \"score\": 10.0,\n          \"len\": 32\n        },\n        {\n          \"index\": 29,\n          \"score\": 21.8,\n          \"len\": 847\n        },\n        {\n          \"index\": 30,\n          \"score\": 9.2,\n          \"len\": 322\n        },\n        {\n          \"index\": 31,\n          \"score\": 20.5,\n          \"len\": 479\n        },\n        {\n          \"index\": 32,\n          \"score\": 19.5,\n          \"len\": 483\n        },\n        {\n          \"index\": 33,\n          \"score\": 3.5,\n          \"len\": 346\n        },\n        {\n          \"index\": 34,\n          \"score\": 19.0,\n          \"len\": 366\n        },\n        {\n          \"index\": 35,\n          \"score\": 16.5,\n          \"len\": 75\n        },\n        {\n          \"index\": 36,\n          \"score\": 2.5,\n          \"len\": 522\n        },\n        {\n          \"index\": 37,\n          \"score\": 10.0,\n          \"len\": 76\n        },\n        {\n          \"index\": 38,\n          \"score\": 25.5,\n          \"len\": 87\n        },\n        {\n          \"index\": 39,\n          \"score\": 0.0,\n          \"len\": 865\n        },\n        {\n          \"index\": 40,\n          \"score\": 13.3,\n          \"len\": 1085\n        },\n        {\n          \"index\": 41,\n          \"score\": 7.9,\n          \"len\": 553\n        },\n        {\n          \"index\": 42,\n          \"score\": 13.4,\n          \"len\": 505\n        },\n        {\n          \"index\": 43,\n          \"score\": 9.0,\n          \"len\": 365\n        },\n        {\n          \"index\": 44,\n          \"score\": 10.0,\n          \"len\": 34\n        },\n        {\n          \"index\": 45,\n          \"score\": 25.5,\n          \"len\": 87\n        },\n        {\n          \"index\": 46,\n          \"score\": 31.0,\n          \"len\": 367\n        },\n        {\n          \"index\": 47,\n          \"score\": 7.5,\n          \"len\": 267\n        },\n        {\n          \"index\": 48,\n          \"score\": 16.0,\n          \"len\": 195\n        },\n        {\n          \"index\": 49,\n          \"score\": 16.0,\n          \"len\": 245\n        },\n        {\n          \"index\": 50,\n          \"score\": 8.9,\n          \"len\": 1171\n        },\n        {\n          \"index\": 51,\n          \"score\": 16.0,\n          \"len\": 155\n        },\n        {\n          \"index\": 52,\n          \"score\": 4.0,\n          \"len\": 308\n        },\n        {\n          \"index\": 53,\n          \"score\": 6.5,\n          \"len\": 220\n        },\n        {\n          \"index\": 54,\n          \"score\": 10.0,\n          \"len\": 50\n        },\n        {\n          \"index\": 55,\n          \"score\": 25.5,\n          \"len\": 87\n        },\n        {\n          \"index\": 56,\n          \"score\": 32.5,\n          \"len\": 316\n        },\n        {\n          \"index\": 57,\n          \"score\": 10.0,\n          \"len\": 291\n        },\n        {\n          \"index\": 58,\n          \"score\": 14.0,\n          \"len\": 175\n        },\n        {\n          \"index\": 59,\n          \"score\": 16.0,\n          \"len\": 260\n        },\n        {\n          \"index\": 60,\n          \"score\": 5.0,\n          \"len\": 225\n        },\n        {\n          \"index\": 61,\n          \"score\": 6.5,\n          \"len\": 191\n        },\n        {\n          \"index\": 62,\n          \"score\": 11.0,\n          \"len\": 68\n        },\n        {\n          \"index\": 63,\n          \"score\": 25.5,\n          \"len\": 87\n        },\n        {\n          \"index\": 64,\n          \"score\": 1.5,\n          \"len\": 795\n        },\n        {\n          \"index\": 65,\n          \"score\": 6.9,\n          \"len\": 594\n        },\n        {\n          \"index\": 66,\n          \"score\": 5.0,\n          \"len\": 619\n        },\n        {\n          \"index\": 67,\n          \"score\": 5.0,\n          \"len\": 453\n        },\n        {\n          \"index\": 68,\n          \"score\": 10.5,\n          \"len\": 243\n        },\n        {\n          \"index\": 69,\n          \"score\": 11.0,\n          \"len\": 52\n        },\n        {\n          \"index\": 70,\n          \"score\": 25.5,\n          \"len\": 87\n        },\n        {\n          \"index\": 71,\n          \"score\": 1.5,\n          \"len\": 591\n        },\n        {\n          \"index\": 72,\n          \"score\": 21.0,\n          \"len\": 519\n        },\n        {\n          \"index\": 73,\n          \"score\": 16.0,\n          \"len\": 197\n        },\n        {\n          \"index\": 74,\n          \"score\": 14.5,\n          \"len\": 403\n        },\n        {\n          \"index\": 75,\n          \"score\": 2.5,\n          \"len\": 555\n        },\n        {\n          \"index\": 76,\n          \"score\": 2.5,\n          \"len\": 379\n        },\n        {\n          \"index\": 77,\n          \"score\": 7.5,\n          \"len\": 304\n        },\n        {\n          \"index\": 78,\n          \"score\": 10.0,\n          \"len\": 53\n        },\n        {\n          \"index\": 79,\n          \"score\": 25.5,\n          \"len\": 87\n        },\n        {\n          \"index\": 80,\n          \"score\": 30.0,\n          \"len\": 326\n        },\n        {\n          \"index\": 81,\n          \"score\": 10.0,\n          \"len\": 264\n        },\n        {\n          \"index\": 82,\n          \"score\": 3.5,\n          \"len\": 441\n        },\n        {\n          \"index\": 83,\n          \"score\": 19.0,\n          \"len\": 263\n        },\n        {\n          \"index\": 84,\n          \"score\": 6.0,\n          \"len\": 249\n        },\n        {\n          \"index\": 85,\n          \"score\": 6.5,\n          \"len\": 264\n        },\n        {\n          \"index\": 86,\n          \"score\": 12.5,\n          \"len\": 57\n        },\n        {\n          \"index\": 87,\n          \"score\": 25.5,\n          \"len\": 87\n        },\n        {\n          \"index\": 88,\n          \"score\": 16.0,\n          \"len\": 142\n        },\n        {\n          \"index\": 89,\n          \"score\": 32.3,\n          \"len\": 310\n        },\n        {\n          \"index\": 90,\n          \"score\": 23.7,\n          \"len\": 186\n        },\n        {\n          \"index\": 91,\n          \"score\": 17.5,\n          \"len\": 284\n        },\n        {\n          \"index\": 92,\n          \"score\": 16.0,\n          \"len\": 86\n        },\n        {\n          \"index\": 93,\n          \"score\": 16.0,\n          \"len\": 190\n        },\n        {\n          \"index\": 94,\n          \"score\": 12.5,\n          \"len\": 306\n        },\n        {\n          \"index\": 95,\n          \"score\": 16.3,\n          \"len\": 212\n        },\n        {\n          \"index\": 96,\n          \"score\": 19.0,\n          \"len\": 248\n        },\n        {\n          \"index\": 97,\n          \"score\": 33.1,\n          \"len\": 251\n        },\n        {\n          \"index\": 98,\n          \"score\": 12.5,\n          \"len\": 280\n        },\n        {\n          \"index\": 99,\n          \"score\": 10.0,\n          \"len\": 50\n        },\n        {\n          \"index\": 100,\n          \"score\": 25.5,\n          \"len\": 87\n        },\n        {\n          \"index\": 101,\n          \"score\": 40.7,\n          \"len\": 709\n        },\n        {\n          \"index\": 102,\n          \"score\": 40.5,\n          \"len\": 712\n        },\n        {\n          \"index\": 103,\n          \"score\": 17.5,\n          \"len\": 158\n        },\n        {\n          \"index\": 104,\n          \"score\": 2.5,\n          \"len\": 384\n        },\n        {\n          \"index\": 105,\n          \"score\": 4.0,\n          \"len\": 526\n        },\n        {\n          \"index\": 106,\n          \"score\": 6.0,\n          \"len\": 387\n        },\n        {\n          \"index\": 107,\n          \"score\": 5.5,\n          \"len\": 324\n        }\n      ]\n    },\n    \"findings\": [\n      {\n        \"rule\": \"process_residue\",\n        \"label\": \"修改过程残留\",\n        \"severity\": \"block\",\n        \"advice\": \"正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。\",\n        \"match\": \"投稿前\",\n        \"offset\": 9484,\n        \"end\": 9487,\n        \"line\": 58,\n        \"paragraph\": 16\n      },\n      {\n        \"rule\": \"process_residue\",\n        \"label\": \"修改过程残留\",\n        \"severity\": \"block\",\n        \"advice\": \"正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。\",\n        \"match\": \"本轮\",\n        \"offset\": 9953,\n        \"end\": 9955,\n        \"line\": 59,\n        \"paragraph\": 16\n      },\n      {\n        \"rule\": \"process_residue\",\n        \"label\": \"修改过程残留\",\n        \"severity\": \"block\",\n        \"advice\": \"正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。\",\n        \"match\": \"投稿前\",\n        \"offset\": 9956,\n        \"end\": 9959,\n        \"line\": 59,\n        \"paragraph\": 16\n      },\n      {\n        \"rule\": \"process_residue\",\n        \"label\": \"修改过程残留\",\n        \"severity\": \"block\",\n        \"advice\": \"正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。\",\n        \"match\": \"本轮\",\n        \"offset\": 17397,\n        \"end\": 17399,\n        \"line\": 90,\n        \"paragraph\": 22\n      },\n      {\n        \"rule\": \"limitation_marker\",\n        \"label\": \"局限性表述\",\n        \"severity\": \"advisory\",\n        \"advice\": \"局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。\",\n        \"match\": \"Limitation\",\n        \"offset\": 14506,\n        \"end\": 14516,\n        \"line\": 80,\n        \"paragraph\": 20\n      },\n      {\n        \"rule\": \"limitation_marker\",\n        \"label\": \"局限性表述\",\n        \"severity\": \"advisory\",\n        \"advice\": \"局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。\",\n        \"match\": \"Limitation\",\n        \"offset\": 22331,\n        \"end\": 22341,\n        \"line\": 110,\n        \"paragraph\": 26\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"2026-12-30 22:03 复核，锁文件 updated 2026-12-…\",\n        \"line\": 17,\n        \"paragraph\": 6,\n        \"offset\": 1660\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"备选 Journal of Applied Statistics（Taylor …\",\n        \"line\": 44,\n        \"paragraph\": 14,\n        \"offset\": 3680\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"保底 Medicine (Baltimore)（Wolters Kluwer，I…\",\n        \"line\": 44,\n        \"paragraph\": 14,\n        \"offset\": 3912\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"目标刊推荐 writing_check 通过（破折号 0，分号 0，省略号 0，…\",\n        \"line\": 51,\n        \"paragraph\": 14,\n        \"offset\": 6488\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"未改 Manuscript_draft_v0.6.md（SHA-256 9fc5…\",\n        \"line\": 51,\n        \"paragraph\": 14,\n        \"offset\": 6596\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"正文 5,758 词（Introduction 790、Data and def…\",\n        \"line\": 56,\n        \"paragraph\": 16,\n        \"offset\": 7333\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"7 节结构，方法 3.1-3.7 把 A1-A8 升级为 P1-P8 八项可迁移…\",\n        \"line\": 56,\n        \"paragraph\": 16,\n        \"offset\": 7490\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"Chicago 作者年份制，24 条参考文献含 5 条 JOS 本刊自引（Bal…\",\n        \"line\": 56,\n        \"paragraph\": 16,\n        \"offset\": 7592\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"关键结果：EU-27 ESAW 非致死标准化率 2023 为 1,499.97、…\",\n        \"line\": 57,\n        \"paragraph\": 16,\n        \"offset\": 8310\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"LFS A+C-N 就业 2023 为 3,703.8 千、2024 为 3,7…\",\n        \"line\": 57,\n        \"paragraph\": 16,\n        \"offset\": 8621\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"下一步：v1 数字对账、STROBE v1、黑白 600 dpi 图件重出、门 …\",\n        \"line\": 60,\n        \"paragraph\": 16,\n        \"offset\": 10214\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"分组：输入冻结与哈希 10 项、结构与期刊硬项 10 项、面板与 Table 1…\",\n        \"line\": 66,\n        \"paragraph\": 18,\n        \"offset\": 10896\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"DPP 958,918、上界分母 5,723.7（+20.13%）、率 765.…\",\n        \"line\": 69,\n        \"paragraph\": 18,\n        \"offset\": 11731\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"修订 120 格 2 格、2023 年死亡 78 至 77、男性 74 至 73…\",\n        \"line\": 69,\n        \"paragraph\": 18,\n        \"offset\": 11873\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"均值 904 复算 903.82、差 24.71 与 2.66% 与 2.73%…\",\n        \"line\": 69,\n        \"paragraph\": 18,\n        \"offset\": 12016\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"2023 与 2024 三因子 0.6144 与 1.3583 与 0.9096…\",\n        \"line\": 69,\n        \"paragraph\": 18,\n        \"offset\": 12122\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"从两套 Eurostat 原始提取按维度索引重新解析 7 国 3 年非致死与致死…\",\n        \"line\": 69,\n        \"paragraph\": 18,\n        \"offset\": 12283\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"全图只用黑、深灰、中灰、浅灰、淡灰、白六档灰阶，所有色值 R=G=B，分类填充用…\",\n        \"line\": 87,\n        \"paragraph\": 22,\n        \"offset\": 15595\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"30 页，6 个表对象（Table 1 加 Table 2 的 Panel A …\",\n        \"line\": 88,\n        \"paragraph\": 22,\n        \"offset\": 16317\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"四家独立调用互不引用，prompt 含 JOS 期刊背景与 scope 原文、指…\",\n        \"line\": 96,\n        \"paragraph\": 24,\n        \"offset\": 18514\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"五家独立调用互不引用，prompt 含 JOS 期刊背景与 scope 原文、指…\",\n        \"line\": 132,\n        \"paragraph\": 30,\n        \"offset\": 26320\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"下一步 v1.2 小修落实 P1-1 单一作者声明与采信 P2，重跑 verif…\",\n        \"line\": 138,\n        \"paragraph\": 30,\n        \"offset\": 28833\n      }\n    ],\n    \"suppressed\": []\n  }\n]\n"
+    }
+  }
+}

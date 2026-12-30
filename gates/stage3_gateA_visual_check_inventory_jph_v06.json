@@ -1,0 +1,158 @@
+{
+  "generated": "2026-12-29 22:17:25",
+  "gate": "A",
+  "scope": "JPH v0.6 proof set (manuscript v0.6 + STROBE v6 + Supplementary Tables S1-S6 v06 + Cover Letter + Title Page), 110 dpi",
+  "docs": {
+    "manuscript": {
+      "pdf": "Manuscript_v0.6_JPH_门A校样.pdf",
+      "pdf_bytes": 480873,
+      "pdf_sha256": "2745d1baf5ce266d278fc72823589d12a1235505e8e01ff6494bb60bd006ba35",
+      "pages": 11,
+      "rendered": 11,
+      "inspected": 11,
+      "missing": 0,
+      "sheets": [
+        {
+          "sheet": "manuscript_sheet01.png",
+          "pages": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "bytes": 1464401
+        },
+        {
+          "sheet": "manuscript_sheet02.png",
+          "pages": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "bytes": 1346780
+        },
+        {
+          "sheet": "manuscript_sheet03.png",
+          "pages": [
+            9,
+            10,
+            11
+          ],
+          "bytes": 537653
+        }
+      ],
+      "rendered_png_sha256": {
+        "1": "98cc5ccabe674e0e7196c90fb6a638f6608dbf8fe378e2d7e98c83b67265f720",
+        "2": "198d1aa3dcb7124cfea8fd80df1b01e6a60c20adbc5abd82df04a3482e19f216",
+        "3": "91a507d56abe2b1595d8134f4934419de499fa6f48428e8ba59d6411f97a30e8",
+        "4": "1f0565eecd18f4bc8bd0afb8443e71fcc4da0469265d7111061a23d4fa0f3e32",
+        "5": "a2304eb53565f008bd38d489ca696b62d848d0d69071b4362fde29f00f06ba51",
+        "6": "43396ae665a947f322d9dba582e1235eb0418a9ae1a67783359003e5cda6f9ba",
+        "7": "f050fb44d7c08252b56d56804a0a225360df21bdd3ca7ab31b163b7151dde5d9",
+        "8": "a8368bd30605c026d51a526ed8025df35d0dae737d92a4e8d7803d55f1c39b2e",
+        "9": "3b91dfed9b1a970bfdcdeb6ea60de58a49df2e46350fc5a6b5f715dee198739c",
+        "10": "05a596e2d1a32f325446e31b0e5a5ca2193d1898bf8b775320ccc29f8c5f01cf",
+        "11": "02ad9123d833bae415919d1b853227618261813e93f70e9ba110b9a5bdd09ea1"
+      }
+    },
+    "strobe": {
+      "pdf": "STROBE_v6_JPH_门A校样.pdf",
+      "pdf_bytes": 141056,
+      "pdf_sha256": "765d5001a288acae6a14a89f1fe4e2e6b62acf00f356a64c0d7e7e44a25b3aa1",
+      "pages": 2,
+      "rendered": 2,
+      "inspected": 2,
+      "missing": 0,
+      "sheets": [
+        {
+          "sheet": "strobe_sheet01.png",
+          "pages": [
+            1,
+            2
+          ],
+          "bytes": 533725
+        }
+      ],
+      "rendered_png_sha256": {
+        "1": "b6937ea16d96bded976bebf1a84a7cccb98f5b6d9420feb9a7900cef0c3c3a49",
+        "2": "c36b7e18e5619048d052685cd22860d3d0f400696f995d6af173df98bf17f6d9"
+      }
+    },
+    "supp": {
+      "pdf": "Supplementary_Tables_S1_S6_JPH_v06_门A校样.pdf",
+      "pdf_bytes": 241500,
+      "pdf_sha256": "cc543cd3628185a7acf4a304411b1158e8b480f6ae2c22ddce750a83faa093d1",
+      "pages": 3,
+      "rendered": 3,
+      "inspected": 3,
+      "missing": 0,
+      "sheets": [
+        {
+          "sheet": "supp_sheet01.png",
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "bytes": 678677
+        }
+      ],
+      "rendered_png_sha256": {
+        "1": "5a1d0fc926014fa2e911f6558e8b4aa77c9920a1b9e96037a7084f3cfe680f05",
+        "2": "d773aea0f614c551b2912f08593ba2fd461a75cebddb3dd502ca4fca1021a48a",
+        "3": "614a43a92e2c3a07f8ad0a026822a5ae613573fdc8eeb05177d8c5102abba685"
+      }
+    },
+    "cover": {
+      "pdf": "Cover_Letter_JPH_v0.6.pdf",
+      "pdf_bytes": 104971,
+      "pdf_sha256": "f8b609a284a2aaf1d5241ae6c301a7655aa7a66e47bdb1f9e4a40edc7c99fc4d",
+      "pages": 2,
+      "rendered": 2,
+      "inspected": 2,
+      "missing": 0,
+      "sheets": [
+        {
+          "sheet": "cover_sheet01.png",
+          "pages": [
+            1,
+            2
+          ],
+          "bytes": 592680
+        }
+      ],
+      "rendered_png_sha256": {
+        "1": "7aad8cd12df03095fbf7a2db428d29efa5a1db3f9a9fe5adfaf9800fde57b6a6",
+        "2": "ae72e11601dc2af09f7c3ea333f391d2adddc0a732f57d4965d51b80d3bb237a"
+      }
+    },
+    "title": {
+      "pdf": "Title_Page_JPH_v0.6.pdf",
+      "pdf_bytes": 94709,
+      "pdf_sha256": "bd9476c4984a03c05cf14928d5d9a08aa23ea3f7401c7ba9cb1c39b2cee698c8",
+      "pages": 1,
+      "rendered": 1,
+      "inspected": 1,
+      "missing": 0,
+      "sheets": [
+        {
+          "sheet": "title_sheet01.png",
+          "pages": [
+            1
+          ],
+          "bytes": 316799
+        }
+      ],
+      "rendered_png_sha256": {
+        "1": "f16de04047665987a8a4cb788ca396e38137506d7595fda3c12e031eedd6b210"
+      }
+    }
+  },
+  "declared": 19,
+  "rendered": 19,
+  "inspected": 19,
+  "missing": 0,
+  "all_pass": true,
+  "visual_findings": []
+}

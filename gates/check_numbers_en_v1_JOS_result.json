@@ -1,0 +1,671 @@
+{
+ "generated_at": "2026-12-30 22:43:17",
+ "manuscript": {
+  "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-捷克工作事故统计测量审计\\Manuscript_en_v1_JOS.md",
+  "bytes": 56579,
+  "lines": 330,
+  "sha256": "b440a0026a66395c7900ecca373ca8d6c0dc0a22c7a62e749e87c6339ea040c6",
+  "abstract_words": 139,
+  "keywords": 6,
+  "main_text_words": 5758,
+  "section_words": {
+   "Abstract": 153,
+   "1": 790,
+   "2": 418,
+   "3": 1140,
+   "4": 2122,
+   "5": 1109,
+   "6": 179,
+   "7": 157,
+   "References": 906,
+   "Tables": 1307
+  },
+  "references": 24,
+  "jos_selfcites": 5,
+  "tables": 3,
+  "figures": 2
+ },
+ "inputs": {
+  "v06": {
+   "bytes": 34789,
+   "sha256": "9fc52290903e2a079e1ab1a14dbb74079d4a61ef3b0788911d8cff15d9fb9254"
+  },
+  "stage2_results": {
+   "bytes": 21303,
+   "sha256": "f7eecfbd4ef80c20a063a9c33ace128747021168edcf858aff508fadd06f4654"
+  },
+  "external_benchmark": {
+   "bytes": 9708,
+   "sha256": "ba01e6ca353db7c0d35978f2952c41a24226f4a2037c441aea3e4a5b13c42652"
+  },
+  "benchmark_esaw": {
+   "bytes": 5851,
+   "sha256": "6e2f9517110716cf78fe27674188d09632581c9f4caabdbab319e58b7697d503"
+  },
+  "benchmark_lfs": {
+   "bytes": 5177,
+   "sha256": "0ae88dc41e7f73f47896fc52f5e4ac3a875c75a8263c5b3c74231d57018d80a7"
+  },
+  "supplementary": {
+   "bytes": 16082,
+   "sha256": "cf096577e808e367b90ea76a94c42757cd15cf1caf1e9882938dd4b0de074779"
+  }
+ },
+ "checks_total": 102,
+ "checks_failed": 0,
+ "all_pass": true,
+ "checks": [
+  {
+   "id": "I1",
+   "desc": "Manuscript_en_v1_JOS.md frozen: 56,579 bytes, 330 lines, SHA-256 b440a002...",
+   "ok": true,
+   "detail": "(56579, 330, 'b440a0026a66')"
+  },
+  {
+   "id": "I2",
+   "desc": "Manuscript_draft_v0.6.md unchanged: 34,789 bytes, SHA-256 9fc52290...",
+   "ok": true,
+   "detail": "9fc52290903e"
+  },
+  {
+   "id": "I3",
+   "desc": "stage2_cz_results.json unchanged: 21,303 bytes, SHA-256 f7eecfbd...",
+   "ok": true,
+   "detail": "f7eecfbd4ef8"
+  },
+  {
+   "id": "I4",
+   "desc": "external_benchmark_r06.json unchanged: 9,708 bytes, SHA-256 ba01e6ca..., 26 checks 0 failed",
+   "ok": true,
+   "detail": "ba01e6ca353d"
+  },
+  {
+   "id": "I5",
+   "desc": "benchmark_esaw_mi01_eu27_neighbours.json frozen: 5,851 bytes, SHA-256 6e2f9517...",
+   "ok": true,
+   "detail": "6e2f95171107"
+  },
+  {
+   "id": "I6",
+   "desc": "benchmark_lfs_employment_CZ_2023_2024.json frozen: 5,177 bytes, SHA-256 0ae88dc4...",
+   "ok": true,
+   "detail": "0ae88dc41e7f"
+  },
+  {
+   "id": "I7",
+   "desc": "Supplementary_Tables_S1_S7_JOS_v1.md present: 16,082 bytes",
+   "ok": true,
+   "detail": "16082"
+  },
+  {
+   "id": "I8",
+   "desc": "five frozen stage-2 CSVs present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "I9",
+   "desc": "v1 manuscript cites 13 frozen official files and two frozen Eurostat extracts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "I10",
+   "desc": "v0.6 and v1 differ (v1 is a new JOS version, not a copy)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S1",
+   "desc": "abstract single paragraph, 139 words (<=150), no citations",
+   "ok": true,
+   "detail": "139"
+  },
+  {
+   "id": "S2",
+   "desc": "keywords = 6",
+   "ok": true,
+   "detail": "['official statistics', 'statistical quality', 'measurement error', 'register-based statistics', 'data revision', 'work accidents']"
+  },
+  {
+   "id": "S3",
+   "desc": "main text body 5,758 words within 5,000-6,500",
+   "ok": true,
+   "detail": "5758"
+  },
+  {
+   "id": "S4",
+   "desc": "section word counts Introduction 790, Data 418, Methods 1,140, Results 2,122, Discussion 1,109, Conclusions 179",
+   "ok": true,
+   "detail": "{'Abstract': 153, '1': 790, '2': 418, '3': 1140, '4': 2122, '5': 1109, '6': 179, '7': 157, 'References': 906, 'Tables': 1307}"
+  },
+  {
+   "id": "S5",
+   "desc": "seven numbered sections, P1-P8 framework named",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S6",
+   "desc": "24 references and 5 JOS self-citations",
+   "ok": true,
+   "detail": "(24, 5)"
+  },
+  {
+   "id": "S7",
+   "desc": "3 tables and 2 figure legends",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S8",
+   "desc": "Chicago author-year style, no numeric bracket citations or footnotes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S9",
+   "desc": "double-anonymous main text: no author identity tokens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S10",
+   "desc": "Figure 1 and Figure 2 legends match the figures folder files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P1",
+   "desc": "main panel 11 rows 2015-2025 in order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P2",
+   "desc": "panel closure: men + women = all for accidents, gt3 and fatal, 11 years",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P3",
+   "desc": "short = all - gt3 for all 11 years",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P4",
+   "desc": "all three published rates recompute from counts and insured persons for 11 years",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P5",
+   "desc": "Table 1 has 11 data rows and 9 columns",
+   "ok": true,
+   "detail": "11"
+  },
+  {
+   "id": "P6",
+   "desc": "Table 1 all 99 cells match the frozen panel CSV",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P7",
+   "desc": "Table 1 2023 fatal is revised value 77 and fatal rates 2.91 / 1.62 / 1.47 / 1.85",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E1",
+   "desc": "2015-2025 accidents 46,331 to 43,704 (-5.67%)",
+   "ok": true,
+   "detail": "-5.67"
+  },
+  {
+   "id": "E2",
+   "desc": "2015-2025 insured 4,507.0 to 4,706.8 (+4.43%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E3",
+   "desc": "2015-2025 all rate 1,027.98 to 928.53 (-9.67%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E4",
+   "desc": "2015-2025 more-than-3-day 45,621 to 42,541 (-6.75%), fatal 131 to 87 (-33.59%), severe 1,311 to 783 (-40.27%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E5",
+   "desc": "fatal rate 2.91 to 1.85 per 100,000",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E6",
+   "desc": "2024-2025 accidents 43,815 to 43,704 (-111; -0.25%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E7",
+   "desc": "2024-2025 insured 4,764.8 to 4,706.8 (-58.0; -1.22%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E8",
+   "desc": "2024-2025 all rate 919.56 to 928.53 (+8.97; +0.98%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E9",
+   "desc": "2024-2025 fatal 70 to 87 (+24.29%), severe 746 to 783 (+4.96%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E10",
+   "desc": "2024-2025 fatal rate 1.47 to 1.85 (+25.82% from exact counts)",
+   "ok": true,
+   "detail": "25.817"
+  },
+  {
+   "id": "D1",
+   "desc": "accident ratio 0.9975, insured ratio 0.9878, rate ratio 1.0098",
+   "ok": true,
+   "detail": "(0.99747, 0.98783, 1.00976)"
+  },
+  {
+   "id": "D2",
+   "desc": "log numerator -0.00254, denominator +0.01225, net +0.00971",
+   "ok": true,
+   "detail": "(-0.002537, 0.012247, 0.009711)"
+  },
+  {
+   "id": "D3",
+   "desc": "counterfactual 917.2 (0.25% below 2024) and 930.9",
+   "ok": true,
+   "detail": "(917.23, 930.89, -0.254)"
+  },
+  {
+   "id": "D4",
+   "desc": "rate ratio 1.0098 95% interval 0.9965 to 1.0232",
+   "ok": true,
+   "detail": "(0.99647, 1.02323)"
+  },
+  {
+   "id": "D5",
+   "desc": "stage2 decomp JSON equals recomputation",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K1",
+   "desc": "registered employees 4,670,825 to 5,629,743 (+958,918; +20.5%)",
+   "ok": true,
+   "detail": "20.53"
+  },
+  {
+   "id": "K2",
+   "desc": "average insured employees 4,667.9 (2023) and 4,669.4 (2024)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K3",
+   "desc": "uncleaned denominator 5,723.7 thousand (+20.13%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K4",
+   "desc": "upper-bound 2024 rate 765.5 and 2024-2025 change +21.30%",
+   "ok": true,
+   "detail": "(765.5, 21.297)"
+  },
+  {
+   "id": "K5",
+   "desc": "prorated denominator 5,244.3 (+10.06%), rate 835.5, change +11.14%",
+   "ok": true,
+   "detail": "(5244.26, 835.49, 11.137)"
+  },
+  {
+   "id": "K6",
+   "desc": "Sep 2025: 5,025,381 registered, 4,438,074 insured, 587,307 DPP without insurance (11.69%)",
+   "ok": true,
+   "detail": "11.687"
+  },
+  {
+   "id": "R1",
+   "desc": "10 overlap years, 120 cells, 2 revised cells (both 2023 fatal)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R2",
+   "desc": "2023 fatal 78 to 77, male 74 to 73, female 4 unchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R3",
+   "desc": "SÚIP reports both 77 (74+3); ČSÚ 2024 and Eurostat 2023 release still 78",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R4",
+   "desc": "2023 fatal rate 1.64 to 1.62 (exact 1.6363 to 1.6153, -1.28%)",
+   "ok": true,
+   "detail": "(1.6363, 1.6153, -1.282)"
+  },
+  {
+   "id": "R5",
+   "desc": "revision proportion 2/120 = 1.67%, Clopper-Pearson 0.20% to 5.89%",
+   "ok": true,
+   "detail": "(1.667, np.float64(0.202), np.float64(5.891))"
+  },
+  {
+   "id": "R6",
+   "desc": "one-case revision of 2024 fatal (69) -> 2025 increase 26.09%; 70 agreed in five sources",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T1",
+   "desc": "stage2 report_904_check = 903.82",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T1b",
+   "desc": "903.82 recomputes from precise insured 4,706,794",
+   "ok": true,
+   "detail": "903.821"
+  },
+  {
+   "id": "T1c",
+   "desc": "24.71 gap and 2.66% / 2.73% relative gaps",
+   "ok": true,
+   "detail": "(2.661, 2.734)"
+  },
+  {
+   "id": "T2",
+   "desc": "short absences 710 (1.53%) -> 1,059 (2.42%) -> 1,163 (2.66%), +63.80% and +9.82%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T3",
+   "desc": "more-than-3-day accidents fell 0.50% in 2024-2025",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "desc": "20 NACE sections sum to 42,541, women 15,086; six size classes sum to 42,541",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T5",
+   "desc": "manufacturing 14,558 (34.22%), trade 5,161 (12.13%), transport 4,178 (9.82%), health 3,380 (7.95%), construction 3,065 (7.20%), top3 56.2%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T6",
+   "desc": "sector rates 2,378 / 2,171 / 1,745 / 1,450 / 1,304 high and 71 / 95 / 161 low, 33.5-fold",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T7",
+   "desc": "size shares 12,761 (30.00%), 11,167 (26.25%), 7,733 (18.18%), 6,094 (14.33%), 4,526 (10.64%), 260 (0.61%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T8",
+   "desc": "women 41.91% in largest class, 11.15% self-employed; sex rates men 1,225.84 to 1,222.17 (-0.30%), women 623.73 to 645.54 (+3.50%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T9",
+   "desc": "women's accidents +2.35%, men's -1.62%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "W1",
+   "desc": "2023 ESAW 676.8, national gt3 891.56, all 912.04; 24.09% below, ratio 0.7591",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "W2",
+   "desc": "2023 factors: numerator 0.6144, denominator-scope 1.3583, standardisation 0.9096; product 0.7591",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "W3",
+   "desc": "implied ESAW employed 2023 = 26,113 / 744.09 x 100,000 = 3,509,387",
+   "ok": true,
+   "detail": "3509387.3"
+  },
+  {
+   "id": "W4",
+   "desc": "numerator splits 0.8415 (35,762/42,500) and 0.7302 (26,113/35,762)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "W5",
+   "desc": "2024 ratio 0.7464 (-25.36%), 669.81 vs 897.33, factors 0.5856, 1.3788, 0.9244",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "W6",
+   "desc": "ESAW total vs SÚIP 2023: 35,762 vs 35,763; 2024 equal 35,874",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "W7",
+   "desc": "SÚIP vs national: 16.10% below in 2024 (35,874 vs 42,756), 15.20% in 2025 (36,076 vs 42,541)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "W8",
+   "desc": "ESAW NACE sections: 31,714 / 35,762 and 30,746 / 35,874; unallocated 4,048 and 5,128 (+26.68%); non-A+C-N 9,649 and 10,835",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "W9",
+   "desc": "2015-2024: ESAW 968.02 to 669.81 (-30.81%), national gt3 1,012.23 to 897.33 (-11.35%), gap -4.37% to -25.36%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "W10",
+   "desc": "fatal ESAW 2.04 (2023) and 2.14 (2024) vs national 1.62 and 1.47: +25.93% and +45.58% on rounded rates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B1",
+   "desc": "raw Eurostat values match Table 3 Panel A (EU-27, CZ, AT, DE, HU, PL, SK; 2015/2023/2024 non-fatal and fatal)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B2",
+   "desc": "CZ vs EU-27 non-fatal: 0.5315 and -46.85% (2015), 0.4512 and -54.88% (2023), 0.4575 and -54.25% (2024)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B3",
+   "desc": "EU-27 fell 19.61% and Czech ESAW fell 30.81% over 2015-2024",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B4",
+   "desc": "2024 comparator ordering: CZ 669.81 > HU 660.20 > SK 449.79 > PL 440.58; < DE 1,582.32 and AT 1,456.66",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B5",
+   "desc": "cross-measure: -40.56% (2023) and -38.71% (2024); understatement 14.32 and 15.54 pp",
+   "ok": true,
+   "detail": "(-40.561, -38.711, 14.318, 15.54)"
+  },
+  {
+   "id": "B6",
+   "desc": "fatal: 3.42 vs 2.65 (+29.06%, 2015), 2.04 vs 2.09 (-2.39%, 2023), 2.14 vs 2.10 (+1.90%, 2024)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B7",
+   "desc": "fatal 2015-2024 change -37.43% (CZ) and -20.75% (EU-27); national vs EU-27 ESAW -22.49% (2023) and -30.00% (2024)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B8",
+   "desc": "LFS A+C-N 3,703.8 (2023) and 3,751.2 (2024); total 5,042.0 and 5,171.0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B9",
+   "desc": "implied ESAW denominator 3,509,387 / 3,455,657, 5.25% / 7.88% below LFS",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B10",
+   "desc": "LFS-based denominator factors 1.2870 / 1.2702; partial products 0.7193 / 0.6876; gaps -28.07% / -31.24%",
+   "ok": true,
+   "detail": "(1.287, 1.2702)"
+  },
+  {
+   "id": "B11",
+   "desc": "residual factors 1.0554 / 1.0855 (5.54% / 8.55%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V1",
+   "desc": "full-period slope -12.18 (p=0.0034, R2=0.634, n=11)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V2",
+   "desc": "2015-2019 slope -23.31 (p=0.0252, n=5); 2022-2025 -2.55 (p=0.7224, n=4)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V3",
+   "desc": "excluding windows: -12.19 (excl 2020-2021), -12.31 (excl 2022), -12.16 (excl 2020-2022)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V4",
+   "desc": "definition: -10.71% vs -9.67% (2015-2025), +0.72% vs +0.98% (2024-2025), share 98.47% to 97.34%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V5",
+   "desc": "employees-only 938.34 to 947.61 (+0.99%); self-employed 2.01% of insured and 0.61% of gt3",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V6",
+   "desc": "short absences 710 to 1,163 (+9.82% in 2024-2025); one-case revision +24.29% to +26.09%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V7",
+   "desc": "Poisson intervals recompute: fatal 1.15-1.86 (2024), 1.48-2.28 (2025), 1.27-2.02 (2023 revised)",
+   "ok": true,
+   "detail": "(np.float64(1.15), np.float64(1.86), np.float64(1.48), np.float64(2.28), np.float64(1.27), np.float64(2.02))"
+  },
+  {
+   "id": "V8",
+   "desc": "all-accident rate intervals 911.0-928.2 (2024) and 919.8-937.3 (2025)",
+   "ok": true,
+   "detail": "(np.float64(910.97), np.float64(928.21), np.float64(919.84), np.float64(937.28))"
+  },
+  {
+   "id": "V9",
+   "desc": "fatal rate ratio 1.26 (0.92-1.72) and fatal count ratio 1.24 (0.91-1.70)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V10",
+   "desc": "all-accident rate ratio 1.0098 (0.9965-1.0232), change -0.35% to +2.32%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V11",
+   "desc": "benchmark JSON uncertainty section equals recomputation",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M1",
+   "desc": "all key v1 numeric tokens appear in the manuscript",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "id": "M2",
+   "desc": "all abstract numbers appear in the body",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "id": "M3",
+   "desc": "old JPH markers and superseded values absent",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M4",
+   "desc": "Table 2 Panel A/B and Table 3 cells carry the checked values",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M5",
+   "desc": "new-rule files exist in stage-3 directory and name v1",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

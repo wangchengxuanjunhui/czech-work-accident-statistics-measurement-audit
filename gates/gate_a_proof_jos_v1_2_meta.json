@@ -1,0 +1,237 @@
+{
+  "generated": "2026-12-31 01:01:54",
+  "journal": "Journal of Official Statistics (SAGE)",
+  "article_type": "Original article (double-anonymized main manuscript)",
+  "source": {
+    "file": "Manuscript_en_v1.2_JOS.md",
+    "sha256": "7665d52d069b5856d73e9a20b6633d79aed3a26ab5ae7a028adf658d1f78e97d",
+    "bytes": 58214,
+    "lines": 330
+  },
+  "figures": [
+    {
+      "file": "Figure1_Czech_rates_denominator_decomposition_bw.png",
+      "sha256": "4d8fa410453c85ac11570dae80e836c161f8e6ee188cb017d6aa6caebd0c24d5",
+      "bytes": 445126
+    },
+    {
+      "file": "Figure2_Czech_ESAW_gap_factors_bw.png",
+      "sha256": "2dd3b294b899da6c41e10fc964b66bce9713ac9d28b53eb339055db12e5e4226",
+      "bytes": 372053
+    }
+  ],
+  "outputs": {
+    "docx": {
+      "file": "GateA_proof_Manuscript_en_v1.2_JOS.docx",
+      "sha256": "31c0ca3e82940c2425b17a5c811411986bd72645511e7ad0e952b6fd56cda715",
+      "bytes": 817033
+    },
+    "pdf": {
+      "file": "GateA_proof_Manuscript_en_v1.2_JOS.pdf",
+      "sha256": "4cccec4afb88705845f30b328f1c9b586274f1751e00daf250edca74802858e0",
+      "bytes": 632644
+    }
+  },
+  "word_pages": 31,
+  "word_words": 8186,
+  "pdf_pages": 31,
+  "line_numbers": {
+    "count": 679,
+    "min": 2,
+    "max": 680,
+    "continuous": true
+  },
+  "build": {
+    "tables": 6,
+    "figures": 2,
+    "headings": [
+      "Abstract",
+      "1. Introduction",
+      "2. Data, definitions and production chain",
+      "3. Audit framework and methods",
+      "4. Results",
+      "5. Discussion",
+      "6. Conclusions",
+      "7. Declarations",
+      "Tables",
+      "References"
+    ],
+    "table_font_pt": {
+      "Table 1": 8.0,
+      "Table 2": 8.0,
+      "Table 3": 8.0,
+      "Table 4": 8.0,
+      "Table 5": 8.0,
+      "Table 6": 8.0
+    }
+  },
+  "format": {
+    "page": "A4",
+    "margins_cm": 2.54,
+    "font": "Times New Roman",
+    "body_pt": 12,
+    "body_line_spacing": 2.0,
+    "caption_pt": 9.5,
+    "caption_line_spacing": 1.15,
+    "figure_width_cm": 10.0,
+    "line_numbers": "continuous, left margin",
+    "footer": "Page X of Y"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "chars": 1926,
+      "head": "Page 1 of 31 Auditing the quality of official work accident statistics: denominators, 2 definitional breaks, revisions a"
+    },
+    {
+      "page": 2,
+      "chars": 2215,
+      "head": "Page 2 of 31 published rate can be read as a change in risk even when it reflects a contracting denominator, 26 a defini"
+    },
+    {
+      "page": 3,
+      "chars": 2279,
+      "head": "Page 3 of 31 Union, Slovakia and the Czech Republic (Hollá et al. 2023) and analysed the effects of 51 sickness-insuranc"
+    },
+    {
+      "page": 4,
+      "chars": 2070,
+      "head": "Page 4 of 31 2025 increase in the Czech all-accident rate to the denominator through a log decomposition 76 and two coun"
+    },
+    {
+      "page": 5,
+      "chars": 1986,
+      "head": "Page 5 of 31 insurance register. The ESAW datasets contain a total non-fatal count, an A+C-N non-fatal 100 count and sta"
+    },
+    {
+      "page": 6,
+      "chars": 1786,
+      "head": "Page 6 of 31 and denominators and checks adjacent-year changes; P2 decomposes annual rate changes into 124 numerator and"
+    },
+    {
+      "page": 7,
+      "chars": 1904,
+      "head": "Page 7 of 31 3.3 Denominator-break scenario analysis 146 When a definitional break affects the denominator, P3 expresses"
+    },
+    {
+      "page": 8,
+      "chars": 1971,
+      "head": "Page 8 of 31 3.5 Decomposition of the national-ESAW ratio 170 Let R_E denote the ESAW standardised non-fatal rate, R_N t"
+    },
+    {
+      "page": 9,
+      "chars": 1927,
+      "head": "Page 9 of 31 Poisson variables and the denominators as fixed. For a count n the exact interval is [0.5 × 194 χ²_{0.025}("
+    },
+    {
+      "page": 10,
+      "chars": 2034,
+      "head": "Page 10 of 31 4. Results 216 4.1 The 2015-2025 series and the 2024-2025 divergence 217 Between 2015 and 2025 the publish"
+    },
+    {
+      "page": 11,
+      "chars": 2019,
+      "head": "Page 11 of 31 increase is an arithmetic consequence of the denominator contraction. Treating the two 240 annual counts a"
+    },
+    {
+      "page": 12,
+      "chars": 2107,
+      "head": "Page 12 of 31 male fatal accidents from 74 to 73, while female fatal accidents stayed at 4 (Supplementary 264 Table S6)."
+    },
+    {
+      "page": 13,
+      "chars": 2252,
+      "head": "Page 13 of 31 In 2025 the 20 CZ-NACE sections summed exactly to the published 42,541 more-than-3-day 288 accidents (wome"
+    },
+    {
+      "page": 14,
+      "chars": 2149,
+      "head": "Page 14 of 31 Cross-source checks place the ESAW total within one case of the SÚIP total in 2023 (35,762 313 against 35,"
+    },
+    {
+      "page": 15,
+      "chars": 2174,
+      "head": "Page 15 of 31 was above Hungary (660.20), Slovakia (449.79) and Poland (440.58), and below Germany 337 (1,582.32) and Au"
+    },
+    {
+      "page": 16,
+      "chars": 2197,
+      "head": "Page 16 of 31 ESAW denominator and LFS employment. The direction and order of magnitude of the 362 denominator-scope fac"
+    },
+    {
+      "page": 17,
+      "chars": 2042,
+      "head": "Page 17 of 31 administrative totals; they describe variability of small counts rather than sampling error of 387 the ser"
+    },
+    {
+      "page": 18,
+      "chars": 2319,
+      "head": "Page 18 of 31 national fatal rate. External Eurostat benchmarks place the Czech ESAW non-fatal rate 54.88% 411 below the"
+    },
+    {
+      "page": 19,
+      "chars": 2197,
+      "head": "Page 19 of 31 as measures with different scopes, because the SÚIP total is 15% to 16% below the sickness- 436 insurance-"
+    },
+    {
+      "page": 20,
+      "chars": 2200,
+      "head": "Page 20 of 31 5.4 Limitations 461 The audit used published aggregate tables only, did not use individual or firm records"
+    },
+    {
+      "page": 21,
+      "chars": 1993,
+      "head": "Page 21 of 31 exclude a simultaneous change in true incidence. The national-ESAW ratio factorises into 486 numerator sco"
+    },
+    {
+      "page": 22,
+      "chars": 1462,
+      "head": "Page 22 of 31 Tables 510 Table 1. Work accidents, insured persons and rates in the Czech Republic, 2015-2025 511 Year Al"
+    },
+    {
+      "page": 23,
+      "chars": 1739,
+      "head": "Page 23 of 31 Table 2. Decomposition of the 2024-2025 all-accident rate change and sensitivity checks 519 Panel A. Decom"
+    },
+    {
+      "page": 24,
+      "chars": 2615,
+      "head": "Page 24 of 31 Table 3. External official benchmarks: Eurostat ESAW standardised incidence rates 531 and Labour Force Sur"
+    },
+    {
+      "page": 25,
+      "chars": 1713,
+      "head": "Page 25 of 31 Figure legends 549 550 Figure 1. Czech work accident rates, insured persons and the 2024-2025 decompositio"
+    },
+    {
+      "page": 26,
+      "chars": 1450,
+      "head": "Page 26 of 31 566 Figure 2. Czech national rates and ESAW standardised measures, 2015-2024. (A) ESAW standardised non-fa"
+    },
+    {
+      "page": 27,
+      "chars": 1304,
+      "head": "Page 27 of 31 References 581 Balk, B. M. 2025. \"Martini Indices, Fisher Indices, and Consistency-in-Aggregation.\" 582 Jo"
+    },
+    {
+      "page": 28,
+      "chars": 1655,
+      "head": "Page 28 of 31 Český statistický úřad and Státní úřad inspekce práce. 2025. Pracovní neschopnost pro 600 nemoc a úraz v Č"
+    },
+    {
+      "page": 29,
+      "chars": 1574,
+      "head": "Page 29 of 31 Eurostat. 2026d. \"Accidents at work statistics.\" Statistics Explained, accessed December 29, 624 2026. htt"
+    },
+    {
+      "page": 30,
+      "chars": 1662,
+      "head": "Page 30 of 31 Koštuříková, I. 2016. \"The Effect of Changes in Sickness Insurance on Incapacity for Work 646 in Selected "
+    },
+    {
+      "page": 31,
+      "chars": 941,
+      "head": "Page 31 of 31 Státní úřad inspekce práce. 2025. Analytická zpráva o pracovní úrazovosti v České republice 669 v roce 202"
+    }
+  ]
+}

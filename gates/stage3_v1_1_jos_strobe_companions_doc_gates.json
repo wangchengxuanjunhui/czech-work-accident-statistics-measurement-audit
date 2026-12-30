@@ -1,0 +1,19 @@
+{
+  "note": "本文件于 2026-12-31 00:58 被误用 run_r06_v1_1_strobe_companions_gates.py 覆盖，原始 v1.1 轮次记录未保留。v1.1 轮次两件 writing_check 通过、gate_text FAIL 0 / WARN 0 的结论见 退稿处理记录_R-06_20261230.md 第十二节与 退稿处理车道进度.md 2026-12-30 23:31 条目（论证链自检.md 23,093 字节、SHA-256 540e6c7a…，AI使用记录.md 12,204 字节、SHA-256 9ed9de06…）。当前轮次门禁见 stage3_v1_2_jos_strobe_companions_doc_gates.json。",
+  "superseded": true,
+  "recorded_v1_1_companions": {
+    "self_check": {
+      "bytes": 23093,
+      "sha256_prefix": "540e6c7a"
+    },
+    "ai_record": {
+      "bytes": 12204,
+      "sha256_prefix": "9ed9de06"
+    },
+    "writing_check": "passed",
+    "gate_text": {
+      "fail": 0,
+      "warn": 0
+    }
+  }
+}

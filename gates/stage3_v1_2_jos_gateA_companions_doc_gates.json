@@ -1,0 +1,1105 @@
+{
+  "generated_at": "2026-12-31 01:03:27",
+  "documents": {
+    "self_check": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-捷克工作事故统计测量审计\\论证链自检.md",
+      "bytes": 32445,
+      "sha256": "e150e86324176583cc2e40ebdbe159562595b27a5762e6a1351f3d2434c567a1",
+      "writing_check_rc": 0,
+      "writing_check_out": "字数: 17234\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过",
+      "writing_check_chars": 17234,
+      "gate_text_rc": 0,
+      "gate_text": {
+        "ok": true,
+        "fail": 0,
+        "warn": 0,
+        "findings": []
+      },
+      "writing_gate_rc": 1,
+      "writing_gate": {
+        "level": "FAIL",
+        "ai": {
+          "available": true,
+          "ai_score": 48.2,
+          "risk": "low",
+          "paragraphs": [
+            {
+              "index": 0,
+              "score": 49.7,
+              "len": 75
+            },
+            {
+              "index": 1,
+              "score": 19.5,
+              "len": 202
+            },
+            {
+              "index": 2,
+              "score": 21.0,
+              "len": 178
+            },
+            {
+              "index": 3,
+              "score": 24.0,
+              "len": 124
+            },
+            {
+              "index": 4,
+              "score": 11.0,
+              "len": 78
+            },
+            {
+              "index": 5,
+              "score": 29.2,
+              "len": 786
+            },
+            {
+              "index": 6,
+              "score": 2.7,
+              "len": 8
+            },
+            {
+              "index": 7,
+              "score": 19.5,
+              "len": 187
+            },
+            {
+              "index": 8,
+              "score": 3.7,
+              "len": 11
+            },
+            {
+              "index": 9,
+              "score": 11.0,
+              "len": 60
+            },
+            {
+              "index": 10,
+              "score": 17.0,
+              "len": 550
+            },
+            {
+              "index": 11,
+              "score": 3.5,
+              "len": 480
+            },
+            {
+              "index": 12,
+              "score": 8.0,
+              "len": 475
+            },
+            {
+              "index": 13,
+              "score": 5.0,
+              "len": 363
+            },
+            {
+              "index": 14,
+              "score": 6.5,
+              "len": 457
+            },
+            {
+              "index": 15,
+              "score": 8.0,
+              "len": 668
+            },
+            {
+              "index": 16,
+              "score": 6.0,
+              "len": 575
+            },
+            {
+              "index": 17,
+              "score": 6.5,
+              "len": 488
+            },
+            {
+              "index": 18,
+              "score": 3.7,
+              "len": 11
+            },
+            {
+              "index": 19,
+              "score": 37.9,
+              "len": 256
+            },
+            {
+              "index": 20,
+              "score": 15.5,
+              "len": 223
+            },
+            {
+              "index": 21,
+              "score": 4.0,
+              "len": 376
+            },
+            {
+              "index": 22,
+              "score": 3.3,
+              "len": 10
+            },
+            {
+              "index": 23,
+              "score": 22.5,
+              "len": 361
+            },
+            {
+              "index": 24,
+              "score": 13.3,
+              "len": 180
+            },
+            {
+              "index": 25,
+              "score": 3.0,
+              "len": 9
+            },
+            {
+              "index": 26,
+              "score": 5.0,
+              "len": 436
+            },
+            {
+              "index": 27,
+              "score": 12.8,
+              "len": 141
+            },
+            {
+              "index": 28,
+              "score": 9.5,
+              "len": 527
+            },
+            {
+              "index": 29,
+              "score": 3.7,
+              "len": 11
+            },
+            {
+              "index": 30,
+              "score": 9.0,
+              "len": 167
+            },
+            {
+              "index": 31,
+              "score": 6.5,
+              "len": 102
+            },
+            {
+              "index": 32,
+              "score": 6.0,
+              "len": 111
+            },
+            {
+              "index": 33,
+              "score": 9.5,
+              "len": 109
+            },
+            {
+              "index": 34,
+              "score": 6.5,
+              "len": 168
+            },
+            {
+              "index": 35,
+              "score": 7.7,
+              "len": 23
+            },
+            {
+              "index": 36,
+              "score": 25.5,
+              "len": 93
+            },
+            {
+              "index": 37,
+              "score": 31.0,
+              "len": 82
+            },
+            {
+              "index": 38,
+              "score": 11.0,
+              "len": 48
+            },
+            {
+              "index": 39,
+              "score": 13.7,
+              "len": 105
+            },
+            {
+              "index": 40,
+              "score": 25.0,
+              "len": 79
+            },
+            {
+              "index": 41,
+              "score": 11.0,
+              "len": 60
+            },
+            {
+              "index": 42,
+              "score": 2.3,
+              "len": 7
+            },
+            {
+              "index": 43,
+              "score": 9.0,
+              "len": 238
+            },
+            {
+              "index": 44,
+              "score": 5.0,
+              "len": 360
+            },
+            {
+              "index": 45,
+              "score": 5.3,
+              "len": 336
+            },
+            {
+              "index": 46,
+              "score": 3.0,
+              "len": 473
+            },
+            {
+              "index": 47,
+              "score": 5.8,
+              "len": 773
+            },
+            {
+              "index": 48,
+              "score": 2.5,
+              "len": 1123
+            },
+            {
+              "index": 49,
+              "score": 4.0,
+              "len": 597
+            },
+            {
+              "index": 50,
+              "score": 1.4,
+              "len": 538
+            },
+            {
+              "index": 51,
+              "score": 0.0,
+              "len": 561
+            },
+            {
+              "index": 52,
+              "score": 6.5,
+              "len": 845
+            },
+            {
+              "index": 53,
+              "score": 25.8,
+              "len": 1699
+            },
+            {
+              "index": 54,
+              "score": 4.5,
+              "len": 1097
+            },
+            {
+              "index": 55,
+              "score": 0.6,
+              "len": 834
+            },
+            {
+              "index": 56,
+              "score": 3.0,
+              "len": 596
+            }
+          ]
+        },
+        "blocking": null,
+        "warnings": null,
+        "findings": [
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "本轮",
+            "offset": 6434,
+            "end": 6436,
+            "line": 31,
+            "paragraph": 9
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "本轮",
+            "offset": 9081,
+            "end": 9083,
+            "line": 54,
+            "paragraph": 17
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "投稿前",
+            "offset": 9328,
+            "end": 9331,
+            "line": 57,
+            "paragraph": 17
+          },
+          {
+            "rule": "contrast_pattern",
+            "label": "不是X而是Y 对仗",
+            "severity": "advisory",
+            "advice": "整篇最多保留一次（概念澄清用）；其余改用具体数字、动作、场景。",
+            "match": "不是 X 而是",
+            "offset": 9422,
+            "end": 9429,
+            "line": 58,
+            "paragraph": 17
+          },
+          {
+            "rule": "limitation_marker",
+            "label": "局限性表述",
+            "severity": "advisory",
+            "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
+            "match": "局限",
+            "offset": 6942,
+            "end": 6944,
+            "line": 35,
+            "paragraph": 11
+          },
+          {
+            "rule": "limitation_marker",
+            "label": "局限性表述",
+            "severity": "advisory",
+            "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
+            "match": "局限",
+            "offset": 8557,
+            "end": 8559,
+            "line": 47,
+            "paragraph": 15
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "首次对捷克 ČSÚ 与 SÚIP 2015-2025 年工作事故统计年度报告做跨…",
+            "line": 12,
+            "paragraph": 5,
+            "offset": 1462
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "半年摊平为 5,244.3 千、835.5、+11.14% | Manuscri…",
+            "line": 19,
+            "paragraph": 7,
+            "offset": 2421
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "五源为 ČSÚ 2024、ČSÚ 2025、SÚIP 2024、SÚIP 202…",
+            "line": 20,
+            "paragraph": 7,
+            "offset": 3109
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "差幅扩大因短缺勤事故由 2015 年 710（1.53%）升至 2025 年 1…",
+            "line": 21,
+            "paragraph": 7,
+            "offset": 3323
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "Eurostat lfsa_egan2 冻结提取 | LFS 口径为 15-74…",
+            "line": 24,
+            "paragraph": 7,
+            "offset": 5104
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "趋势斜率窗口选择改变长期形状（2015-2025 -12.18，2015-201…",
+            "line": 25,
+            "paragraph": 7,
+            "offset": 5417
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "v1.1 数字对账脚本 check_numbers_en_v1_1_JOS.py…",
+            "line": 42,
+            "paragraph": 13,
+            "offset": 7946
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "所有优势陈述均带精确数值、恒等式、外部基准或区间：分母归因 -0.00254 与…",
+            "line": 46,
+            "paragraph": 15,
+            "offset": 8386
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "率比区间含 1（L97、L139）、2022-2025 平坦（L91）、修订无说…",
+            "line": 48,
+            "paragraph": 15,
+            "offset": 8660
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "Table 1 99 格、对数分解、DPP 上界与分摊、修订与 Clopper-…",
+            "line": 64,
+            "paragraph": 19,
+            "offset": 9891
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "14 条 P2 采信并入 v1.1，含 Table 2 行名、Table 3 表…",
+            "line": 67,
+            "paragraph": 19,
+            "offset": 11459
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "落实门 B v1 采信的全部 3 条 P1 与 14 条 P2：摘要源文件计数改…",
+            "line": 68,
+            "paragraph": 19,
+            "offset": 11933
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "结构复核：摘要 138 词、关键词 6、正文 5,907 词（Introduct…",
+            "line": 68,
+            "paragraph": 19,
+            "offset": 12558
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "Table 1 99 格、对数分解、DPP、修订、率口径、ESAW 三因子、外部…",
+            "line": 69,
+            "paragraph": 19,
+            "offset": 13134
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "另按 2026-12-30 用户令（四），未投出英文 SCI(E) 稿作者改为 …",
+            "line": 69,
+            "paragraph": 19,
+            "offset": 13327
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "依据 v1.1 稿（330 行、SHA-256 1749dcaa… 未改）更新 …",
+            "line": 70,
+            "paragraph": 19,
+            "offset": 13605
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "结构复核：摘要 138 词、关键词 6、正文 5,907 词（790/435/1…",
+            "line": 70,
+            "paragraph": 19,
+            "offset": 13809
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "下一步 v1.2 小修落实单一作者声明与采信 P2 并重跑 verify、数字对…",
+            "line": 72,
+            "paragraph": 19,
+            "offset": 15287
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "落实门 B v1.1 复评 P1-1 单一作者声明（L177 AI use di…",
+            "line": 73,
+            "paragraph": 19,
+            "offset": 15625
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "结构复核：摘要 139 词、关键词 6、正文 5,983 词（Introduct…",
+            "line": 73,
+            "paragraph": 19,
+            "offset": 16465
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "未改 v1.1 稿（1749dcaa… 未改）、v1 基线 b440a002…、…",
+            "line": 73,
+            "paragraph": 19,
+            "offset": 16866
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "下一步 v1.2 数字对账、STROBE v1.2、门 A v1.2 逐页校样与…",
+            "line": 73,
+            "paragraph": 19,
+            "offset": 16993
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "127 项覆盖输入冻结与结构（摘要 139 词、正文 5,983 词、24 条文…",
+            "line": 74,
+            "paragraph": 19,
+            "offset": 17454
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "下一关 STROBE v1.2、门 A v1.2 逐页校样与目检、门 B v1.…",
+            "line": 74,
+            "paragraph": 19,
+            "offset": 18101
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "依据 v1.2 稿（330 行、58,214 字节、SHA-256 7665d5…",
+            "line": 75,
+            "paragraph": 19,
+            "offset": 18385
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "v1.2 更新：摘要 139 词、关键词 6、正文 5,983 词（790/43…",
+            "line": 75,
+            "paragraph": 19,
+            "offset": 18527
+          }
+        ],
+        "advisory_count": 32
+      }
+    },
+    "ai_record": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-捷克工作事故统计测量审计\\AI使用记录.md",
+      "bytes": 22018,
+      "sha256": "f84bc5aaf5e5720d24f8204ee175da1f608118d813d5239238ff5098cfae1333",
+      "writing_check_rc": 0,
+      "writing_check_out": "字数: 12203\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过",
+      "writing_check_chars": 12203,
+      "gate_text_rc": 0,
+      "gate_text": {
+        "ok": true,
+        "fail": 0,
+        "warn": 0,
+        "findings": [
+          {
+            "where": "markdown 表格内出现标题行",
+            "sample": "| 用途 | 工具/模型/版本 | 输入与产出 | 人工核验方式与结果 | 是否用于稿件 |\n|---|---|---|---|---|\n| 文献检索/阅读 | paper_search、paper_get、cite_verify、cite_batch、retraction_check、retraction_watch（阶段 1 与 2026-12-30 R-06 第②步） | 阶段 1 在 Op"
+          }
+        ]
+      },
+      "writing_gate_rc": 1,
+      "writing_gate": {
+        "level": "FAIL",
+        "ai": {
+          "available": true,
+          "ai_score": 49.7,
+          "risk": "low",
+          "paragraphs": [
+            {
+              "index": 0,
+              "score": 49.7,
+              "len": 76
+            },
+            {
+              "index": 1,
+              "score": 50.7,
+              "len": 152
+            },
+            {
+              "index": 2,
+              "score": 11.0,
+              "len": 49
+            },
+            {
+              "index": 3,
+              "score": 29.5,
+              "len": 1061
+            },
+            {
+              "index": 4,
+              "score": 10.9,
+              "len": 46
+            },
+            {
+              "index": 5,
+              "score": 22.4,
+              "len": 524
+            },
+            {
+              "index": 6,
+              "score": 15.4,
+              "len": 396
+            },
+            {
+              "index": 7,
+              "score": 9.5,
+              "len": 752
+            },
+            {
+              "index": 8,
+              "score": 6.5,
+              "len": 451
+            },
+            {
+              "index": 9,
+              "score": 2.5,
+              "len": 342
+            },
+            {
+              "index": 10,
+              "score": 9.5,
+              "len": 346
+            },
+            {
+              "index": 11,
+              "score": 24.2,
+              "len": 389
+            },
+            {
+              "index": 12,
+              "score": 2.5,
+              "len": 470
+            },
+            {
+              "index": 13,
+              "score": 4.0,
+              "len": 476
+            },
+            {
+              "index": 14,
+              "score": 10.4,
+              "len": 574
+            },
+            {
+              "index": 15,
+              "score": 11.6,
+              "len": 585
+            },
+            {
+              "index": 16,
+              "score": 6.0,
+              "len": 453
+            },
+            {
+              "index": 17,
+              "score": 3.5,
+              "len": 559
+            },
+            {
+              "index": 18,
+              "score": 6.5,
+              "len": 742
+            },
+            {
+              "index": 19,
+              "score": 5.0,
+              "len": 323
+            },
+            {
+              "index": 20,
+              "score": 11.0,
+              "len": 237
+            },
+            {
+              "index": 21,
+              "score": 2.3,
+              "len": 7
+            },
+            {
+              "index": 22,
+              "score": 10.4,
+              "len": 452
+            },
+            {
+              "index": 23,
+              "score": 29.9,
+              "len": 297
+            },
+            {
+              "index": 24,
+              "score": 1.0,
+              "len": 355
+            },
+            {
+              "index": 25,
+              "score": 7.5,
+              "len": 478
+            },
+            {
+              "index": 26,
+              "score": 21.0,
+              "len": 315
+            },
+            {
+              "index": 27,
+              "score": 24.2,
+              "len": 387
+            },
+            {
+              "index": 28,
+              "score": 25.5,
+              "len": 526
+            },
+            {
+              "index": 29,
+              "score": 18.1,
+              "len": 757
+            },
+            {
+              "index": 30,
+              "score": 6.0,
+              "len": 492
+            },
+            {
+              "index": 31,
+              "score": 19.5,
+              "len": 396
+            },
+            {
+              "index": 32,
+              "score": 3.0,
+              "len": 464
+            }
+          ]
+        },
+        "blocking": null,
+        "warnings": null,
+        "findings": [
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "本轮",
+            "offset": 2473,
+            "end": 2475,
+            "line": 11,
+            "paragraph": 3
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "本轮",
+            "offset": 2579,
+            "end": 2581,
+            "line": 11,
+            "paragraph": 3
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "本轮",
+            "offset": 2662,
+            "end": 2664,
+            "line": 11,
+            "paragraph": 3
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "投稿前",
+            "offset": 4211,
+            "end": 4214,
+            "line": 14,
+            "paragraph": 3
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "投稿前",
+            "offset": 7732,
+            "end": 7735,
+            "line": 21,
+            "paragraph": 3
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "投稿前",
+            "offset": 8475,
+            "end": 8478,
+            "line": 22,
+            "paragraph": 3
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "投稿前",
+            "offset": 9028,
+            "end": 9031,
+            "line": 24,
+            "paragraph": 3
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "投稿前",
+            "offset": 9630,
+            "end": 9633,
+            "line": 29,
+            "paragraph": 5
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "投稿前",
+            "offset": 9644,
+            "end": 9647,
+            "line": 29,
+            "paragraph": 5
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "投稿前",
+            "offset": 10158,
+            "end": 10161,
+            "line": 30,
+            "paragraph": 5
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "投稿前",
+            "offset": 10516,
+            "end": 10519,
+            "line": 31,
+            "paragraph": 5
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "投稿前",
+            "offset": 10953,
+            "end": 10956,
+            "line": 32,
+            "paragraph": 5
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "投稿前",
+            "offset": 11341,
+            "end": 11344,
+            "line": 33,
+            "paragraph": 5
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "投稿前",
+            "offset": 13059,
+            "end": 13062,
+            "line": 36,
+            "paragraph": 5
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "投稿前",
+            "offset": 13456,
+            "end": 13459,
+            "line": 37,
+            "paragraph": 5
+          },
+          {
+            "rule": "process_residue",
+            "label": "修改过程残留",
+            "severity": "block",
+            "advice": "正文/投稿信删除修改痕迹；rebuttal 回复信中使用 'the revised manuscript/as requested' 属正常，按文件用途豁免。",
+            "match": "投稿前",
+            "offset": 13921,
+            "end": 13924,
+            "line": 38,
+            "paragraph": 5
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "R-06 第②步核验 JOS 5 条本刊自引（Ballerini 2025、Sm…",
+            "line": 9,
+            "paragraph": 3,
+            "offset": 1587
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "第 2 轮 check_numbers_en_v1_JOS.py 对 v1 稿做…",
+            "line": 11,
+            "paragraph": 3,
+            "offset": 2744
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "2026-12-30 JOS v1 按 JOS 官方统计方法刊定位重写题名、摘要…",
+            "line": 13,
+            "paragraph": 3,
+            "offset": 3625
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "writing_check 通过（10,621 字，破折号 0 分号 0），ga…",
+            "line": 15,
+            "paragraph": 3,
+            "offset": 4507
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "writing_check 通过（11,306 字，破折号 0 分号 0），ga…",
+            "line": 16,
+            "paragraph": 3,
+            "offset": 4973
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "writing_check 通过（11,575 字，破折号 0 分号 0），ga…",
+            "line": 17,
+            "paragraph": 3,
+            "offset": 5450
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "阶段 6 投稿前须完成作者通读确认并在投稿前检查记录写明，门 B v1.1 复评…",
+            "line": 29,
+            "paragraph": 5,
+            "offset": 9625
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "另按 2026-12-30 用户令（四），未投出英文 SCI(E) 稿作者为 C…",
+            "line": 31,
+            "paragraph": 5,
+            "offset": 10522
+          }
+        ],
+        "advisory_count": 24
+      }
+    }
+  },
+  "all_pass": true
+}

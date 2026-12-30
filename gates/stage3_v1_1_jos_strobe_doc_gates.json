@@ -1,0 +1,284 @@
+{
+  "generated_at": "2026-12-30 23:30:58",
+  "documents": {
+    "strobe_checklist_v1_1_jos": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-捷克工作事故统计测量审计\\STROBE_checklist_en_v1.1_JOS.md",
+      "bytes": 13371,
+      "sha256": "e223de0c7e1e72871ea203ec5464c83b7c403c8a8daf79beca27b58eec627337",
+      "writing_check_rc": 0,
+      "writing_check_out": "字数: 11306\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过",
+      "gate_text_rc": 0,
+      "gate_text": {
+        "ok": true,
+        "fail": 0,
+        "warn": 0,
+        "findings": []
+      },
+      "writing_gate_rc": 0,
+      "writing_gate": {
+        "level": "PASS",
+        "ai": {
+          "available": true,
+          "ai_score": 54.8,
+          "risk": "low",
+          "paragraphs": [
+            {
+              "index": 0,
+              "score": 50.7,
+              "len": 130
+            },
+            {
+              "index": 1,
+              "score": 8.0,
+              "len": 297
+            },
+            {
+              "index": 2,
+              "score": 8.0,
+              "len": 748
+            },
+            {
+              "index": 3,
+              "score": 23.0,
+              "len": 88
+            },
+            {
+              "index": 4,
+              "score": 9.0,
+              "len": 521
+            },
+            {
+              "index": 5,
+              "score": 19.0,
+              "len": 487
+            },
+            {
+              "index": 6,
+              "score": 19.0,
+              "len": 370
+            },
+            {
+              "index": 7,
+              "score": 19.0,
+              "len": 286
+            },
+            {
+              "index": 8,
+              "score": 19.0,
+              "len": 227
+            },
+            {
+              "index": 9,
+              "score": 19.0,
+              "len": 338
+            },
+            {
+              "index": 10,
+              "score": 19.0,
+              "len": 372
+            },
+            {
+              "index": 11,
+              "score": 19.0,
+              "len": 553
+            },
+            {
+              "index": 12,
+              "score": 9.0,
+              "len": 391
+            },
+            {
+              "index": 13,
+              "score": 19.0,
+              "len": 328
+            },
+            {
+              "index": 14,
+              "score": 19.0,
+              "len": 380
+            },
+            {
+              "index": 15,
+              "score": 24.0,
+              "len": 191
+            },
+            {
+              "index": 16,
+              "score": 9.0,
+              "len": 356
+            },
+            {
+              "index": 17,
+              "score": 9.0,
+              "len": 354
+            },
+            {
+              "index": 18,
+              "score": 19.0,
+              "len": 225
+            },
+            {
+              "index": 19,
+              "score": 19.0,
+              "len": 291
+            },
+            {
+              "index": 20,
+              "score": 19.0,
+              "len": 297
+            },
+            {
+              "index": 21,
+              "score": 19.0,
+              "len": 310
+            },
+            {
+              "index": 22,
+              "score": 19.0,
+              "len": 323
+            },
+            {
+              "index": 23,
+              "score": 25.1,
+              "len": 271
+            },
+            {
+              "index": 24,
+              "score": 25.1,
+              "len": 226
+            },
+            {
+              "index": 25,
+              "score": 19.0,
+              "len": 278
+            },
+            {
+              "index": 26,
+              "score": 19.0,
+              "len": 313
+            },
+            {
+              "index": 27,
+              "score": 15.0,
+              "len": 212
+            },
+            {
+              "index": 28,
+              "score": 19.0,
+              "len": 272
+            },
+            {
+              "index": 29,
+              "score": 9.0,
+              "len": 245
+            },
+            {
+              "index": 30,
+              "score": 19.5,
+              "len": 309
+            },
+            {
+              "index": 31,
+              "score": 9.0,
+              "len": 260
+            },
+            {
+              "index": 32,
+              "score": 9.0,
+              "len": 347
+            },
+            {
+              "index": 33,
+              "score": 24.0,
+              "len": 165
+            },
+            {
+              "index": 34,
+              "score": 19.0,
+              "len": 451
+            },
+            {
+              "index": 35,
+              "score": 19.5,
+              "len": 398
+            },
+            {
+              "index": 36,
+              "score": 19.0,
+              "len": 377
+            },
+            {
+              "index": 37,
+              "score": 24.0,
+              "len": 187
+            },
+            {
+              "index": 38,
+              "score": 9.0,
+              "len": 1129
+            }
+          ]
+        },
+        "blocking": null,
+        "warnings": null,
+        "findings": [
+          {
+            "rule": "limitation_marker",
+            "label": "局限性表述",
+            "severity": "advisory",
+            "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
+            "match": "limitation",
+            "offset": 10835,
+            "end": 10845,
+            "line": 39,
+            "paragraph": 4
+          },
+          {
+            "rule": "limitation_marker",
+            "label": "局限性表述",
+            "severity": "advisory",
+            "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
+            "match": "Limitation",
+            "offset": 10968,
+            "end": 10978,
+            "line": 39,
+            "paragraph": 4
+          },
+          {
+            "rule": "limitation_marker",
+            "label": "局限性表述",
+            "severity": "advisory",
+            "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
+            "match": "limitation",
+            "offset": 11353,
+            "end": 11363,
+            "line": 40,
+            "paragraph": 4
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "Reference: von Elm E, Altman DG, Egger M…",
+            "line": 3,
+            "paragraph": 2,
+            "offset": 132
+          },
+          {
+            "rule": "long_sentence",
+            "label": "超长句",
+            "severity": "advisory",
+            "advice": "拆成 2-3 个短句，主谓宾显性化。",
+            "match": "Note on the aggregate-table analogue of …",
+            "line": 44,
+            "paragraph": 5,
+            "offset": 12238
+          }
+        ],
+        "advisory_count": 5
+      }
+    }
+  },
+  "all_pass": true
+}

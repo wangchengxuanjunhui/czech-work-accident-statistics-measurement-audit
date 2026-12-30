@@ -1,0 +1,170 @@
+{
+ "deepseek": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro",
+  "ok": true,
+  "enable_thinking": null,
+  "finish": "stop",
+  "elapsed_sec": 269.0,
+  "requested_at": "2026-12-30T23:39:38",
+  "usage": {
+   "prompt_tokens": 28416,
+   "completion_tokens": 19807,
+   "total_tokens": 48223,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 17618,
+    "safety_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 28416
+  },
+  "error": null,
+  "text_chars": 7776,
+  "text_file": "gateB_en_v1_1_JOS_deepseek_text.txt",
+  "text_bytes": 7897,
+  "text_sha256": "617b1cb4e999f7156d75ef3cfa68212bca29979b0630a447be0f44fce3c388b2",
+  "prompt_file": "gateB_en_v1_1_JOS_prompt_deepseek.txt",
+  "prompt_bytes": 94321,
+  "prompt_sha256": "ea9514d5828e19d190e530a162865770454913c2aafe3ba5cb0e187328c719c1",
+  "raw_file": "gateB_en_v1_1_JOS_deepseek_raw.json",
+  "raw_bytes": 8645,
+  "raw_sha256": "78785bda0f29cb34ca1d92082a27e642e96fc6ad383d9dc71877d160e19ea531",
+  "text_lines": 61
+ },
+ "glm": {
+  "provider": "siliconflow",
+  "model": "zai-org/GLM-5.3",
+  "ok": true,
+  "enable_thinking": null,
+  "finish": "stop",
+  "elapsed_sec": 373.3,
+  "requested_at": "2026-12-30T23:39:38",
+  "usage": {
+   "prompt_tokens": 29571,
+   "completion_tokens": 61038,
+   "total_tokens": 90609,
+   "completion_tokens_details": {
+    "reasoning_tokens": 57794
+   },
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 29571
+  },
+  "error": null,
+  "text_chars": 10692,
+  "text_file": "gateB_en_v1_1_JOS_glm_text.txt",
+  "text_bytes": 10853,
+  "text_sha256": "780431406deeb68598463749c5599da7bb4b72b99f77cb3ac83f3e6580919d6b",
+  "prompt_file": "gateB_en_v1_1_JOS_prompt_glm.txt",
+  "prompt_bytes": 94376,
+  "prompt_sha256": "4af2b166d5db3563a9e3c8d67f932640712b7931df2de1fac02d6575bad05967",
+  "raw_file": "gateB_en_v1_1_JOS_glm_raw.json",
+  "raw_bytes": 11661,
+  "raw_sha256": "8840f6205445e5fb81468a8918e6fee4f297f91e9d8e6c16f66430baa10f778e",
+  "text_lines": 63
+ },
+ "kimi": {
+  "provider": "siliconflow",
+  "model": "Pro/moonshotai/Kimi-K2.6",
+  "ok": true,
+  "enable_thinking": false,
+  "finish": "stop",
+  "elapsed_sec": 188.4,
+  "requested_at": "2026-12-31T00:21:55",
+  "usage": {
+   "prompt_tokens": 28537,
+   "completion_tokens": 3667,
+   "total_tokens": 32204,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 28537
+  },
+  "error": null,
+  "text_chars": 11789,
+  "text_file": "gateB_en_v1_1_JOS_kimi_text.txt",
+  "text_bytes": 12006,
+  "text_sha256": "ad8fa47d134bb107a4adad685173b771ed86c0f6d3aca4ccc737ee99962b41b2",
+  "prompt_file": "gateB_en_v1_1_JOS_prompt_kimi.txt",
+  "prompt_bytes": 94577,
+  "prompt_sha256": "16a4974ac102fb20bf005702b6f2d290c08ea6ce4d902ba6cbf41f503ce1d33d",
+  "raw_file": "gateB_en_v1_1_JOS_kimi_nothink_raw.json",
+  "raw_bytes": 12917,
+  "raw_sha256": "c8ca5bf92b0815e79d06fd28b777378931a00f0a62677fef3357453cf09df811",
+  "text_lines": 143
+ },
+ "qwen": {
+  "provider": "siliconflow",
+  "model": "Qwen/Qwen3.6-35B-A3B",
+  "ok": true,
+  "enable_thinking": null,
+  "finish": "stop",
+  "elapsed_sec": 103.6,
+  "requested_at": "2026-12-30T23:39:38",
+  "usage": {
+   "prompt_tokens": 34683,
+   "completion_tokens": 7778,
+   "total_tokens": 42461,
+   "completion_tokens_details": {
+    "reasoning_tokens": 6020
+   },
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 34683
+  },
+  "error": null,
+  "text_chars": 6406,
+  "text_file": "gateB_en_v1_1_JOS_qwen_text.txt",
+  "text_bytes": 6476,
+  "text_sha256": "67c99afdf569fe354b39a3d27c520da9fc0185109e935c9486c91c664756c561",
+  "prompt_file": "gateB_en_v1_1_JOS_prompt_qwen.txt",
+  "prompt_bytes": 94460,
+  "prompt_sha256": "8eba8859b793a932ab6120497ef0ed70a247aa435f744c2706003c6453410364",
+  "raw_file": "gateB_en_v1_1_JOS_qwen_raw.json",
+  "raw_bytes": 7175,
+  "raw_sha256": "6676d099934270e241c89f9065a3adbbddab60beb16e31f6d1b693451b2b36a7",
+  "text_lines": 36
+ },
+ "ling": {
+  "provider": "siliconflow",
+  "model": "inclusionAI/Ling-flash-2.0",
+  "ok": true,
+  "enable_thinking": null,
+  "finish": "stop",
+  "elapsed_sec": 48.8,
+  "requested_at": "2026-12-30T23:39:38",
+  "usage": {
+   "prompt_tokens": 34918,
+   "completion_tokens": 2195,
+   "total_tokens": 37113,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 34918
+  },
+  "error": null,
+  "text_chars": 6359,
+  "text_file": "gateB_en_v1_1_JOS_ling_text.txt",
+  "text_bytes": 6473,
+  "text_sha256": "dbe7e2ac8b94e9efa05918028ae971ecab6e556ebc0eebd48613d3fd0581d9be",
+  "prompt_file": "gateB_en_v1_1_JOS_prompt_ling.txt",
+  "prompt_bytes": 94563,
+  "prompt_sha256": "26d5dc5d6a20e0725af03127c51e1d0323ed07969047f908f010a9958abdba9c",
+  "raw_file": "gateB_en_v1_1_JOS_ling_raw.json",
+  "raw_bytes": 7188,
+  "raw_sha256": "686a2a4159b182cedb6ae101414420f7196435dd6576693aa5949012fe197075",
+  "text_lines": 82
+ }
+}

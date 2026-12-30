@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-12-31 00:59:07",
+  "documents": {
+    "self_check": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-捷克工作事故统计测量审计\\论证链自检.md",
+      "bytes": 31489,
+      "sha256": "35cfd75c5b0e8e8479f0fe25770b4213eabe8d25dbc9424393902d09dc08955f",
+      "writing_check_rc": 0,
+      "writing_check_out": "字数: 16720\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过",
+      "writing_check_chars": 16720,
+      "gate_text_rc": 0,
+      "gate_text": {
+        "ok": true,
+        "fail": 0,
+        "warn": 0,
+        "findings": []
+      }
+    },
+    "ai_record": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-捷克工作事故统计测量审计\\AI使用记录.md",
+      "bytes": 20280,
+      "sha256": "4ff72afadf343d74bf5c9d0acae8c7b3373ffc03f7e039d3ae1be8ec4fca2573",
+      "writing_check_rc": 0,
+      "writing_check_out": "字数: 11231\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过",
+      "writing_check_chars": 11231,
+      "gate_text_rc": 0,
+      "gate_text": {
+        "ok": true,
+        "fail": 0,
+        "warn": 0,
+        "findings": [
+          {
+            "where": "markdown 表格内出现标题行",
+            "sample": "| 用途 | 工具/模型/版本 | 输入与产出 | 人工核验方式与结果 | 是否用于稿件 |\n|---|---|---|---|---|\n| 文献检索/阅读 | paper_search、paper_get、cite_verify、cite_batch、retraction_check、retraction_watch（阶段 1 与 2026-12-30 R-06 第②步） | 阶段 1 在 Op"
+          }
+        ]
+      }
+    }
+  },
+  "all_pass": true
+}

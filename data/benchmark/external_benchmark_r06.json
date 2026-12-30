@@ -1,0 +1,379 @@
+{
+ "generated_at": "2026-12-30",
+ "files": {
+  "bench_esaw": {
+   "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round027_czech\\stage3\\retreat_r06\\benchmark_esaw_mi01_eu27_neighbours.json",
+   "bytes": 5851,
+   "sha256": "6e2f9517110716cf78fe27674188d09632581c9f4caabdbab319e58b7697d503"
+  },
+  "bench_lfs": {
+   "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round027_czech\\stage3\\retreat_r06\\benchmark_lfs_employment_CZ_2023_2024.json",
+   "bytes": 5177,
+   "sha256": "0ae88dc41e7f73f47896fc52f5e4ac3a875c75a8263c5b3c74231d57018d80a7"
+  },
+  "esaw_cz_cache": {
+   "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round027_czech\\stage2\\_cache\\hsw_mi01_CZ.json",
+   "bytes": 35222,
+   "sha256": "7f22b4ae2ecad97c5ded001d268c83e64080a672db20cd19f17f78e276e513be"
+  },
+  "stage2_results": {
+   "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-捷克工作事故统计测量审计\\stage2_cz_results.json",
+   "bytes": 21303,
+   "sha256": "f7eecfbd4ef80c20a063a9c33ace128747021168edcf858aff508fadd06f4654"
+  }
+ },
+ "checks": [
+  {
+   "name": "bench CZ D_GE4 2015 == frozen",
+   "ok": true,
+   "detail": "(968.02, 968.02)"
+  },
+  {
+   "name": "bench CZ D_GE4 2016 == frozen",
+   "ok": true,
+   "detail": "(934.55, 934.55)"
+  },
+  {
+   "name": "bench CZ D_GE4 2017 == frozen",
+   "ok": true,
+   "detail": "(902.6, 902.6)"
+  },
+  {
+   "name": "bench CZ D_GE4 2018 == frozen",
+   "ok": true,
+   "detail": "(961.71, 961.71)"
+  },
+  {
+   "name": "bench CZ D_GE4 2019 == frozen",
+   "ok": true,
+   "detail": "(875, 875)"
+  },
+  {
+   "name": "bench CZ D_GE4 2020 == frozen",
+   "ok": true,
+   "detail": "(719.81, 719.81)"
+  },
+  {
+   "name": "bench CZ D_GE4 2021 == frozen",
+   "ok": true,
+   "detail": "(807.56, 807.56)"
+  },
+  {
+   "name": "bench CZ D_GE4 2022 == frozen",
+   "ok": true,
+   "detail": "(762.92, 762.92)"
+  },
+  {
+   "name": "bench CZ D_GE4 2023 == frozen",
+   "ok": true,
+   "detail": "(676.8, 676.8)"
+  },
+  {
+   "name": "bench CZ D_GE4 2024 == frozen",
+   "ok": true,
+   "detail": "(669.81, 669.81)"
+  },
+  {
+   "name": "bench CZ FAT 2015 == frozen",
+   "ok": true,
+   "detail": "(3.42, 3.42)"
+  },
+  {
+   "name": "bench CZ FAT 2016 == frozen",
+   "ok": true,
+   "detail": "(2.18, 2.18)"
+  },
+  {
+   "name": "bench CZ FAT 2017 == frozen",
+   "ok": true,
+   "detail": "(2.09, 2.09)"
+  },
+  {
+   "name": "bench CZ FAT 2018 == frozen",
+   "ok": true,
+   "detail": "(2.82, 2.82)"
+  },
+  {
+   "name": "bench CZ FAT 2019 == frozen",
+   "ok": true,
+   "detail": "(1.86, 1.86)"
+  },
+  {
+   "name": "bench CZ FAT 2020 == frozen",
+   "ok": true,
+   "detail": "(2.52, 2.52)"
+  },
+  {
+   "name": "bench CZ FAT 2021 == frozen",
+   "ok": true,
+   "detail": "(2.02, 2.02)"
+  },
+  {
+   "name": "bench CZ FAT 2022 == frozen",
+   "ok": true,
+   "detail": "(2.15, 2.15)"
+  },
+  {
+   "name": "bench CZ FAT 2023 == frozen",
+   "ok": true,
+   "detail": "(2.04, 2.04)"
+  },
+  {
+   "name": "bench CZ FAT 2024 == frozen",
+   "ok": true,
+   "detail": "(2.14, 2.14)"
+  },
+  {
+   "name": "CZ ESAW 2023 == 676.8",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "CZ ESAW 2024 == 669.81",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "LFS all 13 sections present 2023",
+   "ok": true,
+   "detail": "[138.6, 1277.7, 52.5, 59.8, 391.8, 549.4, 312.7, 161.8, 189.1, 127.1, 44.8, 280.0, 118.5]"
+  },
+  {
+   "name": "LFS all 13 sections present 2024",
+   "ok": true,
+   "detail": "[145.6, 1274.4, 59.3, 61.0, 413.5, 567.9, 308.5, 167.4, 197.0, 131.6, 41.9, 265.6, 117.5]"
+  },
+  {
+   "name": "LFS A+C-N 2023 == 3703.8",
+   "ok": true,
+   "detail": "{'2023': 3703.8, '2024': 3751.2000000000003}"
+  },
+  {
+   "name": "LFS A+C-N 2024 == 3751.2",
+   "ok": true,
+   "detail": "{'2023': 3703.8, '2024': 3751.2000000000003}"
+  }
+ ],
+ "n_checks": 26,
+ "n_failed": 0,
+ "benchmark": {
+  "source_extract": "Eurostat hsw_mi01 (RT_SINC, A_C-N, total age/sex, D_GE4 and FAT), 2015-2024, EU27_2020 and CZ DE AT PL SK HU; extracted 2026-12-30",
+  "non_fatal_standardised": {
+   "EU27_2020": {
+    "2015": 1821.24,
+    "2023": 1499.97,
+    "2024": 1464.1
+   },
+   "CZ": {
+    "2015": 968.02,
+    "2023": 676.8,
+    "2024": 669.81
+   },
+   "DE": {
+    "2015": 2100.73,
+    "2023": 1620.1,
+    "2024": 1582.32
+   },
+   "AT": {
+    "2015": 1761.87,
+    "2023": 1481.4,
+    "2024": 1456.66
+   },
+   "PL": {
+    "2015": 638.29,
+    "2023": 435.73,
+    "2024": 440.58
+   },
+   "SK": {
+    "2015": 532.11,
+    "2023": 424.82,
+    "2024": 449.79
+   },
+   "HU": {
+    "2015": 578.14,
+    "2023": 623.32,
+    "2024": 660.2
+   }
+  },
+  "fatal_standardised": {
+   "EU27_2020": {
+    "2015": 2.65,
+    "2023": 2.09,
+    "2024": 2.1
+   },
+   "CZ": {
+    "2015": 3.42,
+    "2023": 2.04,
+    "2024": 2.14
+   },
+   "DE": {
+    "2015": 1.26,
+    "2023": 0.91,
+    "2024": 0.82
+   },
+   "AT": {
+    "2015": 4.17,
+    "2023": 2.53,
+    "2024": 2.3
+   },
+   "PL": {
+    "2015": 2.66,
+    "2023": 1.28,
+    "2024": 2.17
+   },
+   "SK": {
+    "2015": 3.58,
+    "2023": 1.44,
+    "2024": 1.25
+   },
+   "HU": {
+    "2015": 2.85,
+    "2023": 1.86,
+    "2024": 2.38
+   }
+  },
+  "cz_vs_eu27_nonfatal": {
+   "2015_ratio": 0.5315169884254684,
+   "2015_gap_pct": -46.848301157453164,
+   "2023_ratio": 0.4512090241804836,
+   "2023_gap_pct": -54.87909758195164,
+   "2024_ratio": 0.457489242538078,
+   "2024_gap_pct": -54.2510757461922,
+   "eu27_change_2015_2024_pct": -19.609716456919468,
+   "cz_esaw_change_2015_2024_pct": -30.806181690460942
+  },
+  "naive_cross_measure": {
+   "2023_nat_gt3_over_eu27_esaw": 0.594385221037754,
+   "2023_native_gap_pct": -40.561477896224595,
+   "2024_nat_gt3_over_eu27_esaw": 0.612888463902739,
+   "2024_native_gap_pct": -38.711153609726104,
+   "2023_understatement_pp": 14.317619685727045,
+   "2024_understatement_pp": 15.539922136466096
+  },
+  "fatal_cz_vs_eu27": {
+   "2015_ratio": 1.290566037735849,
+   "2015_gap_pct": 29.0566037735849,
+   "2023_ratio": 0.9760765550239235,
+   "2023_gap_pct": -2.392344497607646,
+   "2024_ratio": 1.019047619047619,
+   "2024_gap_pct": 1.904761904761898,
+   "eu27_fatal_change_2015_2024_pct": -20.75471698113207,
+   "cz_esaw_fatal_change_2015_2024_pct": -37.42690058479532,
+   "national_fatal_vs_eu27_esaw_2023_gap_pct": -22.488038277511947,
+   "national_fatal_vs_eu27_esaw_2024_gap_pct": -30.000000000000004
+  },
+  "lfs_denominator_check": {
+   "2023": {
+    "lfs_acn_ths": 3703.8,
+    "lfs_acn_persons": 3703800,
+    "lfs_total_ths": 5042.0,
+    "implied_esaw_employed": 3509387.3,
+    "implied_over_lfs": 0.9475099357416706,
+    "implied_shortfall_vs_lfs_pct": -5.2490064258329365,
+    "den_factor_implied": 1.3583,
+    "den_factor_lfs": 1.287029537232032,
+    "partial_product_lfs": 0.7192670620055077,
+    "partial_gap_lfs_pct": -28.073293799449228,
+    "residual_ratio": 1.0553799000380018,
+    "residual_pct_of_actual": 5.537990003800175
+   },
+   "2024": {
+    "lfs_acn_ths": 3751.2,
+    "lfs_acn_persons": 3751200,
+    "lfs_total_ths": 5171.0,
+    "implied_esaw_employed": 3455657.1,
+    "implied_over_lfs": 0.9212137715930901,
+    "implied_shortfall_vs_lfs_pct": -7.878622840690985,
+    "den_factor_implied": 1.3788,
+    "den_factor_lfs": 1.2702068671358497,
+    "partial_product_lfs": 0.6875993559053103,
+    "partial_gap_lfs_pct": -31.24006440946897,
+    "residual_ratio": 1.0855158510398417,
+    "residual_pct_of_actual": 8.551585103984172
+   }
+  },
+  "uncertainty": {
+   "all_2024": {
+    "count": 43815,
+    "insured_k": 4764.8,
+    "rate": 919.5559100067159,
+    "ci_low": 910.9655739476189,
+    "ci_high": 928.2070877483204,
+    "count_ci": [
+     43405.68766745614,
+     44227.21131703197
+    ]
+   },
+   "all_2025": {
+    "count": 43704,
+    "insured_k": 4706.8,
+    "rate": 928.5289368573129,
+    "ci_low": 919.8437934575759,
+    "ci_high": 937.2756717931625,
+    "count_ci": [
+     43295.20767046118,
+     44115.69131996057
+    ]
+   },
+   "fatal_2024": {
+    "count": 70,
+    "insured_k": 4764.8,
+    "rate": 1.46910678307589,
+    "ci_low": 1.1452408098544637,
+    "ci_high": 1.8561280396247262,
+    "count_ci": [
+     54.568434107945485,
+     88.44078883203895
+    ]
+   },
+   "fatal_2025": {
+    "count": 87,
+    "insured_k": 4706.8,
+    "rate": 1.8483895640350132,
+    "ci_low": 1.4804842682038688,
+    "ci_high": 2.279981698447434,
+    "count_ci": [
+     69.6834335358197,
+     107.31417858252382
+    ]
+   },
+   "fatal_2023_revised": {
+    "count": 77,
+    "insured_k": 4766.9,
+    "rate": 1.6153055444838367,
+    "ci_low": 1.2747738751483462,
+    "ci_high": 2.0188547798385303,
+    "count_ci": [
+     60.76719585444652,
+     96.2367885001229
+    ]
+   },
+   "rate_ratio_all_2024_2025": {
+    "ratio": 1.009758000305312,
+    "ci_low": 0.9964666083252036,
+    "ci_high": 1.0232266798124612
+   },
+   "rate_ratio_all_change_pct_ci": [
+    -0.3533391674796382,
+    2.322667981246118
+   ],
+   "fatal_count_ratio_2024_2025": {
+    "ratio": 1.2428571428571429,
+    "ci_low": 0.9073003754006813,
+    "ci_high": 1.702516519811704
+   },
+   "fatal_rate_ratio_2024_2025": {
+    "ratio": 1.258172370673433,
+    "ci_low": 0.9184806723695856,
+    "ci_high": 1.723495944930485
+   },
+   "revision_rate_2_of_120": {
+    "point": 0.016666666666666666,
+    "ci_low": 0.0020248223376930826,
+    "ci_high": 0.05890921946702682,
+    "ci_low_pct": 0.20248223376930827,
+    "ci_high_pct": 5.890921946702682
+   }
+  }
+ }
+}

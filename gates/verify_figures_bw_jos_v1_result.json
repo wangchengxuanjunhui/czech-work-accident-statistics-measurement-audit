@@ -1,0 +1,933 @@
+{
+  "generated_at": "2026-12-30 22:51:57",
+  "checks_total": 154,
+  "checks_passed": 154,
+  "checks_failed": 0,
+  "all_pass": true,
+  "checks": [
+    {
+      "id": "Figure1_exists",
+      "desc": "Figure1 PNG and TIFF exist",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure1_manifest_png",
+      "desc": "Figure1 manifest PNG hash and bytes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure1_manifest_tif",
+      "desc": "Figure1 manifest TIFF hash and bytes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure1_dims",
+      "desc": "Figure1 dimensions 4016x6360",
+      "ok": true,
+      "detail": "((4016, 6360), (4016, 6360))"
+    },
+    {
+      "id": "Figure1_mode_L",
+      "desc": "Figure1 PNG and TIFF are single-channel greyscale (mode L)",
+      "ok": true,
+      "detail": "('L', 'L')"
+    },
+    {
+      "id": "Figure1_dpi",
+      "desc": "Figure1 600 dpi",
+      "ok": true,
+      "detail": "((599.999, 599.999), (600.0, 600.0))"
+    },
+    {
+      "id": "Figure1_lzw",
+      "desc": "Figure1 TIFF LZW compression",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "id": "Figure1_pixels_equal",
+      "desc": "Figure1 PNG and TIFF pixels identical",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure1_rgb_equal",
+      "desc": "Figure1 R=G=B on every pixel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure1_levels",
+      "desc": "Figure1 more than 32 distinct grey levels",
+      "ok": true,
+      "detail": "256"
+    },
+    {
+      "id": "Figure1_dark_ink",
+      "desc": "Figure1 has dark ink (>=0.5% pixels below 40)",
+      "ok": true,
+      "detail": "1595883"
+    },
+    {
+      "id": "Figure1_light_ground",
+      "desc": "Figure1 has white paper ground (>=50% pixels above 240)",
+      "ok": true,
+      "detail": "21388291"
+    },
+    {
+      "id": "Figure1_mid_grey_pattern",
+      "desc": "Figure1 has mid-grey pattern/fill pixels (>=1% pixels 100-200)",
+      "ok": true,
+      "detail": "1628815"
+    },
+    {
+      "id": "Figure1_source_exists",
+      "desc": "Figure1 source CSV exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure1_source_rows",
+      "desc": "Figure1 source CSV rows 52",
+      "ok": true,
+      "detail": "52"
+    },
+    {
+      "id": "Figure1_source_hash",
+      "desc": "Figure1 source CSV hash",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure1_source_identical_old",
+      "desc": "Figure1 source CSV byte-identical to the earlier colour figure source",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure2_exists",
+      "desc": "Figure2 PNG and TIFF exist",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure2_manifest_png",
+      "desc": "Figure2 manifest PNG hash and bytes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure2_manifest_tif",
+      "desc": "Figure2 manifest TIFF hash and bytes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure2_dims",
+      "desc": "Figure2 dimensions 4016x5520",
+      "ok": true,
+      "detail": "((4016, 5520), (4016, 5520))"
+    },
+    {
+      "id": "Figure2_mode_L",
+      "desc": "Figure2 PNG and TIFF are single-channel greyscale (mode L)",
+      "ok": true,
+      "detail": "('L', 'L')"
+    },
+    {
+      "id": "Figure2_dpi",
+      "desc": "Figure2 600 dpi",
+      "ok": true,
+      "detail": "((599.999, 599.999), (600.0, 600.0))"
+    },
+    {
+      "id": "Figure2_lzw",
+      "desc": "Figure2 TIFF LZW compression",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "id": "Figure2_pixels_equal",
+      "desc": "Figure2 PNG and TIFF pixels identical",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure2_rgb_equal",
+      "desc": "Figure2 R=G=B on every pixel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure2_levels",
+      "desc": "Figure2 more than 32 distinct grey levels",
+      "ok": true,
+      "detail": "256"
+    },
+    {
+      "id": "Figure2_dark_ink",
+      "desc": "Figure2 has dark ink (>=0.5% pixels below 40)",
+      "ok": true,
+      "detail": "614165"
+    },
+    {
+      "id": "Figure2_light_ground",
+      "desc": "Figure2 has white paper ground (>=50% pixels above 240)",
+      "ok": true,
+      "detail": "19559150"
+    },
+    {
+      "id": "Figure2_mid_grey_pattern",
+      "desc": "Figure2 has mid-grey pattern/fill pixels (>=1% pixels 100-200)",
+      "ok": true,
+      "detail": "340095"
+    },
+    {
+      "id": "Figure2_source_exists",
+      "desc": "Figure2 source CSV exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure2_source_rows",
+      "desc": "Figure2 source CSV rows 70",
+      "ok": true,
+      "detail": "70"
+    },
+    {
+      "id": "Figure2_source_hash",
+      "desc": "Figure2 source CSV hash",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure2_source_identical_old",
+      "desc": "Figure2 source CSV byte-identical to the earlier colour figure source",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "PANEL_cz_main_panel_2015_2025.csv",
+      "desc": "source file hash cz_main_panel_2015_2025.csv",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "PANEL_cz_esaw_comparison_2015_2024.csv",
+      "desc": "source file hash cz_esaw_comparison_2015_2024.csv",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "PANEL_stage2_cz_results.json",
+      "desc": "source file hash stage2_cz_results.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_('A', '2015', 'rate_all_per100k')",
+      "desc": "Figure 1 value ('A', '2015', 'rate_all_per100k')",
+      "ok": true,
+      "detail": "1027.98"
+    },
+    {
+      "id": "F1_('A', '2016', 'rate_all_per100k')",
+      "desc": "Figure 1 value ('A', '2016', 'rate_all_per100k')",
+      "ok": true,
+      "detail": "1036.44"
+    },
+    {
+      "id": "F1_('A', '2020', 'rate_all_per100k')",
+      "desc": "Figure 1 value ('A', '2020', 'rate_all_per100k')",
+      "ok": true,
+      "detail": "881.76"
+    },
+    {
+      "id": "F1_('A', '2024', 'rate_all_per100k')",
+      "desc": "Figure 1 value ('A', '2024', 'rate_all_per100k')",
+      "ok": true,
+      "detail": "919.56"
+    },
+    {
+      "id": "F1_('A', '2025', 'rate_all_per100k')",
+      "desc": "Figure 1 value ('A', '2025', 'rate_all_per100k')",
+      "ok": true,
+      "detail": "928.53"
+    },
+    {
+      "id": "F1_('A', '2015', 'rate_gt3_per100k')",
+      "desc": "Figure 1 value ('A', '2015', 'rate_gt3_per100k')",
+      "ok": true,
+      "detail": "1012.23"
+    },
+    {
+      "id": "F1_('A', '2025', 'rate_gt3_per100k')",
+      "desc": "Figure 1 value ('A', '2025', 'rate_gt3_per100k')",
+      "ok": true,
+      "detail": "903.82"
+    },
+    {
+      "id": "F1_('B', '2015', 'insured_total_k')",
+      "desc": "Figure 1 value ('B', '2015', 'insured_total_k')",
+      "ok": true,
+      "detail": "4507.0"
+    },
+    {
+      "id": "F1_('B', '2024', 'insured_total_k')",
+      "desc": "Figure 1 value ('B', '2024', 'insured_total_k')",
+      "ok": true,
+      "detail": "4764.8"
+    },
+    {
+      "id": "F1_('B', '2025', 'insured_total_k')",
+      "desc": "Figure 1 value ('B', '2025', 'insured_total_k')",
+      "ok": true,
+      "detail": "4706.8"
+    },
+    {
+      "id": "F1_('C', '2024-2025', 'log_accident_effect')",
+      "desc": "Figure 1 value ('C', '2024-2025', 'log_accident_effect')",
+      "ok": true,
+      "detail": "-0.00254"
+    },
+    {
+      "id": "F1_('C', '2024-2025', 'log_insured_effect')",
+      "desc": "Figure 1 value ('C', '2024-2025', 'log_insured_effect')",
+      "ok": true,
+      "detail": "0.01225"
+    },
+    {
+      "id": "F1_('C', '2024-2025', 'log_net_effect')",
+      "desc": "Figure 1 value ('C', '2024-2025', 'log_net_effect')",
+      "ok": true,
+      "detail": "0.00971"
+    },
+    {
+      "id": "F1_('C', '2025', 'counterfactual_rate_insured_2024')",
+      "desc": "Figure 1 value ('C', '2025', 'counterfactual_rate_insured_2024')",
+      "ok": true,
+      "detail": "917.2"
+    },
+    {
+      "id": "F1_('C', '2025', 'counterfactual_rate_accidents_2024')",
+      "desc": "Figure 1 value ('C', '2025', 'counterfactual_rate_accidents_2024')",
+      "ok": true,
+      "detail": "930.9"
+    },
+    {
+      "id": "F1_('D', '2024', 'insured_2024_published_k')",
+      "desc": "Figure 1 value ('D', '2024', 'insured_2024_published_k')",
+      "ok": true,
+      "detail": "4764.8"
+    },
+    {
+      "id": "F1_('D', '2024', 'insured_2024_if_dpp_included_k')",
+      "desc": "Figure 1 value ('D', '2024', 'insured_2024_if_dpp_included_k')",
+      "ok": true,
+      "detail": "5723.7"
+    },
+    {
+      "id": "F1_('D', '2024', 'dpp_inflation_pct')",
+      "desc": "Figure 1 value ('D', '2024', 'dpp_inflation_pct')",
+      "ok": true,
+      "detail": "20.13"
+    },
+    {
+      "id": "F1_('D', '2024', 'rate_2024_published')",
+      "desc": "Figure 1 value ('D', '2024', 'rate_2024_published')",
+      "ok": true,
+      "detail": "919.56"
+    },
+    {
+      "id": "F1_('D', '2024', 'rate_2024_if_dpp_included')",
+      "desc": "Figure 1 value ('D', '2024', 'rate_2024_if_dpp_included')",
+      "ok": true,
+      "detail": "765.5"
+    },
+    {
+      "id": "F1_('D', '2025', 'rate_2025_published')",
+      "desc": "Figure 1 value ('D', '2025', 'rate_2025_published')",
+      "ok": true,
+      "detail": "928.53"
+    },
+    {
+      "id": "F1_('D', '2024-2025', 'rate_change_published_pct')",
+      "desc": "Figure 1 value ('D', '2024-2025', 'rate_change_published_pct')",
+      "ok": true,
+      "detail": "0.98"
+    },
+    {
+      "id": "F1_('D', '2024-2025', 'rate_change_if_dpp_included_pct')",
+      "desc": "Figure 1 value ('D', '2024-2025', 'rate_change_if_dpp_included_pct')",
+      "ok": true,
+      "detail": "21.3"
+    },
+    {
+      "id": "F1_52_rows",
+      "desc": "Figure 1 source has 52 rows = 22 A + 11 B + 10 C + 9 D",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_('A', '2015', 'domestic_gt3_rate')",
+      "desc": "Figure 2 value ('A', '2015', 'domestic_gt3_rate')",
+      "ok": true,
+      "detail": "1012.23"
+    },
+    {
+      "id": "F2_('A', '2015', 'esaw_sinc_rate')",
+      "desc": "Figure 2 value ('A', '2015', 'esaw_sinc_rate')",
+      "ok": true,
+      "detail": "968.02"
+    },
+    {
+      "id": "F2_('A', '2024', 'domestic_gt3_rate')",
+      "desc": "Figure 2 value ('A', '2024', 'domestic_gt3_rate')",
+      "ok": true,
+      "detail": "897.33"
+    },
+    {
+      "id": "F2_('A', '2024', 'esaw_sinc_rate')",
+      "desc": "Figure 2 value ('A', '2024', 'esaw_sinc_rate')",
+      "ok": true,
+      "detail": "669.81"
+    },
+    {
+      "id": "F2_('A', '2024', 'ratio_esaw_to_gt3')",
+      "desc": "Figure 2 value ('A', '2024', 'ratio_esaw_to_gt3')",
+      "ok": true,
+      "detail": "0.7464"
+    },
+    {
+      "id": "F2_('B', '2023', 'num_factor')",
+      "desc": "Figure 2 value ('B', '2023', 'num_factor')",
+      "ok": true,
+      "detail": "0.6144"
+    },
+    {
+      "id": "F2_('B', '2023', 'den_factor')",
+      "desc": "Figure 2 value ('B', '2023', 'den_factor')",
+      "ok": true,
+      "detail": "1.3583"
+    },
+    {
+      "id": "F2_('B', '2023', 'std_factor')",
+      "desc": "Figure 2 value ('B', '2023', 'std_factor')",
+      "ok": true,
+      "detail": "0.9096"
+    },
+    {
+      "id": "F2_('B', '2023', 'ratio_product')",
+      "desc": "Figure 2 value ('B', '2023', 'ratio_product')",
+      "ok": true,
+      "detail": "0.7591"
+    },
+    {
+      "id": "F2_('B', '2024', 'num_factor')",
+      "desc": "Figure 2 value ('B', '2024', 'num_factor')",
+      "ok": true,
+      "detail": "0.5856"
+    },
+    {
+      "id": "F2_('B', '2024', 'den_factor')",
+      "desc": "Figure 2 value ('B', '2024', 'den_factor')",
+      "ok": true,
+      "detail": "1.3788"
+    },
+    {
+      "id": "F2_('B', '2024', 'std_factor')",
+      "desc": "Figure 2 value ('B', '2024', 'std_factor')",
+      "ok": true,
+      "detail": "0.9244"
+    },
+    {
+      "id": "F2_('B', '2024', 'ratio_product')",
+      "desc": "Figure 2 value ('B', '2024', 'ratio_product')",
+      "ok": true,
+      "detail": "0.7464"
+    },
+    {
+      "id": "F2_('B', '2023', 'gap_pct_vs_gt3')",
+      "desc": "Figure 2 value ('B', '2023', 'gap_pct_vs_gt3')",
+      "ok": true,
+      "detail": "-24.09"
+    },
+    {
+      "id": "F2_('B', '2024', 'gap_pct_vs_gt3')",
+      "desc": "Figure 2 value ('B', '2024', 'gap_pct_vs_gt3')",
+      "ok": true,
+      "detail": "-25.36"
+    },
+    {
+      "id": "F2_('C', '2023', 'domestic_fatal_rate')",
+      "desc": "Figure 2 value ('C', '2023', 'domestic_fatal_rate')",
+      "ok": true,
+      "detail": "1.62"
+    },
+    {
+      "id": "F2_('C', '2023', 'esaw_fatal_sinc')",
+      "desc": "Figure 2 value ('C', '2023', 'esaw_fatal_sinc')",
+      "ok": true,
+      "detail": "2.04"
+    },
+    {
+      "id": "F2_('C', '2023', 'fatal_gap_pct')",
+      "desc": "Figure 2 value ('C', '2023', 'fatal_gap_pct')",
+      "ok": true,
+      "detail": "25.93"
+    },
+    {
+      "id": "F2_('C', '2024', 'domestic_fatal_rate')",
+      "desc": "Figure 2 value ('C', '2024', 'domestic_fatal_rate')",
+      "ok": true,
+      "detail": "1.47"
+    },
+    {
+      "id": "F2_('C', '2024', 'esaw_fatal_sinc')",
+      "desc": "Figure 2 value ('C', '2024', 'esaw_fatal_sinc')",
+      "ok": true,
+      "detail": "2.14"
+    },
+    {
+      "id": "F2_('C', '2024', 'fatal_gap_pct')",
+      "desc": "Figure 2 value ('C', '2024', 'fatal_gap_pct')",
+      "ok": true,
+      "detail": "45.58"
+    },
+    {
+      "id": "F2_('C', '2015', 'domestic_fatal_rate')",
+      "desc": "Figure 2 value ('C', '2015', 'domestic_fatal_rate')",
+      "ok": true,
+      "detail": "2.91"
+    },
+    {
+      "id": "F2_('C', '2015', 'esaw_fatal_sinc')",
+      "desc": "Figure 2 value ('C', '2015', 'esaw_fatal_sinc')",
+      "ok": true,
+      "detail": "3.42"
+    },
+    {
+      "id": "F2_('C', '2015', 'fatal_gap_pct')",
+      "desc": "Figure 2 value ('C', '2015', 'fatal_gap_pct')",
+      "ok": true,
+      "detail": "17.53"
+    },
+    {
+      "id": "F2_70_rows",
+      "desc": "Figure 2 source has 70 rows = 30 A + 10 B + 30 C",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CROSS_A_2015",
+      "desc": "Figure 1A rate 2015 matches main panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CROSS_A_2016",
+      "desc": "Figure 1A rate 2016 matches main panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CROSS_A_2017",
+      "desc": "Figure 1A rate 2017 matches main panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CROSS_A_2018",
+      "desc": "Figure 1A rate 2018 matches main panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CROSS_A_2019",
+      "desc": "Figure 1A rate 2019 matches main panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CROSS_A_2020",
+      "desc": "Figure 1A rate 2020 matches main panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CROSS_A_2021",
+      "desc": "Figure 1A rate 2021 matches main panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CROSS_A_2022",
+      "desc": "Figure 1A rate 2022 matches main panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CROSS_A_2023",
+      "desc": "Figure 1A rate 2023 matches main panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CROSS_A_2024",
+      "desc": "Figure 1A rate 2024 matches main panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CROSS_A_2025",
+      "desc": "Figure 1A rate 2025 matches main panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CROSS_ESAW_2015",
+      "desc": "Figure 2A ESAW 2015 matches ESAW panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CROSS_ESAW_2016",
+      "desc": "Figure 2A ESAW 2016 matches ESAW panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CROSS_ESAW_2017",
+      "desc": "Figure 2A ESAW 2017 matches ESAW panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CROSS_ESAW_2018",
+      "desc": "Figure 2A ESAW 2018 matches ESAW panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CROSS_ESAW_2019",
+      "desc": "Figure 2A ESAW 2019 matches ESAW panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CROSS_ESAW_2020",
+      "desc": "Figure 2A ESAW 2020 matches ESAW panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CROSS_ESAW_2021",
+      "desc": "Figure 2A ESAW 2021 matches ESAW panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CROSS_ESAW_2022",
+      "desc": "Figure 2A ESAW 2022 matches ESAW panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CROSS_ESAW_2023",
+      "desc": "Figure 2A ESAW 2023 matches ESAW panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CROSS_ESAW_2024",
+      "desc": "Figure 2A ESAW 2024 matches ESAW panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "SCRIPT_hex_present",
+      "desc": "generator defines at least 5 greyscale hex colours",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "id": "SCRIPT_all_hex_grey",
+      "desc": "every hex colour in the generator has R=G=B",
+      "ok": true,
+      "detail": "['#000000', '#1A1A1A', '#3F3F3F', '#595959', '#7F7F7F', '#BFBFBF', '#E6E6E6', '#FFFFFF']"
+    },
+    {
+      "id": "SCRIPT_hatch_patterns",
+      "desc": "generator uses distinct hatch patterns /// and ...",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "SCRIPT_dashed_lines",
+      "desc": "generator uses dashed line styles (0, (4, 2))",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "SCRIPT_manifest_hash",
+      "desc": "manifest script hash matches",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_two",
+      "desc": "two figure captions present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_no_colour_words",
+      "desc": "captions contain no colour words (JOS 6.2)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "CAP_1,027.98",
+      "desc": "caption token 1,027.98",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_1,036.44",
+      "desc": "caption token 1,036.44",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_881.76",
+      "desc": "caption token 881.76",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_919.56",
+      "desc": "caption token 919.56",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_928.53",
+      "desc": "caption token 928.53",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_4,507.0",
+      "desc": "caption token 4,507.0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_4,766.9",
+      "desc": "caption token 4,766.9",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_4,764.8",
+      "desc": "caption token 4,764.8",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_4,706.8",
+      "desc": "caption token 4,706.8",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_-1.22%",
+      "desc": "caption token -1.22%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_-0.00254",
+      "desc": "caption token -0.00254",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_+0.01225",
+      "desc": "caption token +0.01225",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_+0.00971",
+      "desc": "caption token +0.00971",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_917.2",
+      "desc": "caption token 917.2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_930.9",
+      "desc": "caption token 930.9",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_958,918",
+      "desc": "caption token 958,918",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_5,723.7",
+      "desc": "caption token 5,723.7",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_+20.13%",
+      "desc": "caption token +20.13%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_765.5",
+      "desc": "caption token 765.5",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_+21.30%",
+      "desc": "caption token +21.30%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_-4.37%",
+      "desc": "caption token -4.37%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_-25.36%",
+      "desc": "caption token -25.36%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_0.6144",
+      "desc": "caption token 0.6144",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_0.5856",
+      "desc": "caption token 0.5856",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_1.3583",
+      "desc": "caption token 1.3583",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_1.3788",
+      "desc": "caption token 1.3788",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_0.9096",
+      "desc": "caption token 0.9096",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_0.9244",
+      "desc": "caption token 0.9244",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_0.7591",
+      "desc": "caption token 0.7591",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_0.7464",
+      "desc": "caption token 0.7464",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_25.93%",
+      "desc": "caption token 25.93%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_45.58%",
+      "desc": "caption token 45.58%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_17.53%",
+      "desc": "caption token 17.53%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_script",
+      "desc": "caption file derived from manuscript v1 legends",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_no_placeholder",
+      "desc": "caption has no TODO or TBD",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_no_chinese",
+      "desc": "caption has no Chinese characters",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_manuscript_hash",
+      "desc": "manifest records v1 manuscript hash and it matches current file",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_manifest_hash",
+      "desc": "manifest captures caption hash",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "OLD_UNCHANGED_Figure1_",
+      "desc": "earlier colour figure Figure1_Czech_rates_denominator_decomposition.png unchanged",
+      "ok": true,
+      "detail": "d140d47266befe290fc9266ebc6177ffe6959ee87dc73ad2de6a794f879b73ab"
+    },
+    {
+      "id": "OLD_UNCHANGED_Figure2_",
+      "desc": "earlier colour figure Figure2_Czech_ESAW_gap_factors.png unchanged",
+      "ok": true,
+      "detail": "5c2f7be556df8e6d61bfeea5c4e0111207ed2bb54e60f6d380547f16043ad0ea"
+    }
+  ]
+}

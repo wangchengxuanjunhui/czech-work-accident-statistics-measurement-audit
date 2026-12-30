@@ -1,0 +1,242 @@
+{
+  "generated": "2026-12-30 23:34:34",
+  "journal": "Journal of Official Statistics (SAGE)",
+  "article_type": "Original article (double-anonymized main manuscript)",
+  "source": {
+    "file": "Manuscript_en_v1.1_JOS.md",
+    "sha256": "1749dcaabd847d8e7b5941779211b79dc54a114a76f6a57a983fafa4962ecc51",
+    "bytes": 57837,
+    "lines": 330
+  },
+  "figures": [
+    {
+      "file": "Figure1_Czech_rates_denominator_decomposition_bw.png",
+      "sha256": "4d8fa410453c85ac11570dae80e836c161f8e6ee188cb017d6aa6caebd0c24d5",
+      "bytes": 445126
+    },
+    {
+      "file": "Figure2_Czech_ESAW_gap_factors_bw.png",
+      "sha256": "2dd3b294b899da6c41e10fc964b66bce9713ac9d28b53eb339055db12e5e4226",
+      "bytes": 372053
+    }
+  ],
+  "outputs": {
+    "docx": {
+      "file": "GateA_proof_Manuscript_en_v1.1_JOS.docx",
+      "sha256": "80e29669fb2e2e099e795346d4fe7a4d1abbe408f5b152186858cb2732313b98",
+      "bytes": 816984
+    },
+    "pdf": {
+      "file": "GateA_proof_Manuscript_en_v1.1_JOS.pdf",
+      "sha256": "3d2b6b5757329c12be70ef995c7133fcfcd0c5dc592952fbdea8dae2612fbe3c",
+      "bytes": 633335
+    }
+  },
+  "word_pages": 32,
+  "word_words": 8113,
+  "pdf_pages": 32,
+  "line_numbers": {
+    "count": 676,
+    "min": 2,
+    "max": 677,
+    "continuous": true
+  },
+  "build": {
+    "tables": 6,
+    "figures": 2,
+    "headings": [
+      "Abstract",
+      "1. Introduction",
+      "2. Data, definitions and production chain",
+      "3. Audit framework and methods",
+      "4. Results",
+      "5. Discussion",
+      "6. Conclusions",
+      "7. Declarations",
+      "Tables",
+      "References"
+    ],
+    "table_font_pt": {
+      "Table 1": 8.0,
+      "Table 2": 8.0,
+      "Table 3": 8.0,
+      "Table 4": 8.0,
+      "Table 5": 8.0,
+      "Table 6": 8.0
+    }
+  },
+  "format": {
+    "page": "A4",
+    "margins_cm": 2.54,
+    "font": "Times New Roman",
+    "body_pt": 12,
+    "body_line_spacing": 2.0,
+    "caption_pt": 9.5,
+    "caption_line_spacing": 1.15,
+    "figure_width_cm": 10.0,
+    "line_numbers": "continuous, left margin",
+    "footer": "Page X of Y"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "chars": 1918,
+      "head": "Page 1 of 32 Auditing the quality of official work accident statistics: denominators, 2 definitional breaks, revisions a"
+    },
+    {
+      "page": 2,
+      "chars": 2215,
+      "head": "Page 2 of 32 published rate can be read as a change in risk even when it reflects a contracting denominator, 26 a defini"
+    },
+    {
+      "page": 3,
+      "chars": 2279,
+      "head": "Page 3 of 32 Union, Slovakia and the Czech Republic (Hollá et al. 2023) and analysed the effects of 51 sickness-insuranc"
+    },
+    {
+      "page": 4,
+      "chars": 2070,
+      "head": "Page 4 of 32 2025 increase in the Czech all-accident rate to the denominator through a log decomposition 76 and two coun"
+    },
+    {
+      "page": 5,
+      "chars": 1986,
+      "head": "Page 5 of 32 insurance register. The ESAW datasets contain a total non-fatal count, an A+C-N non-fatal 100 count and sta"
+    },
+    {
+      "page": 6,
+      "chars": 1786,
+      "head": "Page 6 of 32 and denominators and checks adjacent-year changes; P2 decomposes annual rate changes into 124 numerator and"
+    },
+    {
+      "page": 7,
+      "chars": 1816,
+      "head": "Page 7 of 32 3.3 Denominator-break scenario analysis 146 When a definitional break affects the denominator, P3 expresses"
+    },
+    {
+      "page": 8,
+      "chars": 1971,
+      "head": "Page 8 of 32 3.5 Decomposition of the national-ESAW ratio 169 Let R_E denote the ESAW standardised non-fatal rate, R_N t"
+    },
+    {
+      "page": 9,
+      "chars": 1919,
+      "head": "Page 9 of 32 Poisson variables and the denominators as fixed. For a count n the exact interval is [0.5 × 193 χ²_{0.025}("
+    },
+    {
+      "page": 10,
+      "chars": 2034,
+      "head": "Page 10 of 32 4. Results 215 4.1 The 2015-2025 series and the 2024-2025 divergence 216 Between 2015 and 2025 the publish"
+    },
+    {
+      "page": 11,
+      "chars": 2019,
+      "head": "Page 11 of 32 increase is an arithmetic consequence of the denominator contraction. Treating the two 239 annual counts a"
+    },
+    {
+      "page": 12,
+      "chars": 2148,
+      "head": "Page 12 of 32 male fatal accidents from 74 to 73, while female fatal accidents stayed at 4 (Supplementary 263 Table S6)."
+    },
+    {
+      "page": 13,
+      "chars": 2265,
+      "head": "Page 13 of 32 retail trade 5,161 (12.13%), transport and storage 4,178 (9.82%), health and social work 287 3,380 (7.95%)"
+    },
+    {
+      "page": 14,
+      "chars": 2050,
+      "head": "Page 14 of 32 national more-than-3-day count in 2024 (35,874 against 42,756) and 15.20% below in 2025 312 (36,076 agains"
+    },
+    {
+      "page": 15,
+      "chars": 2108,
+      "head": "Page 15 of 32 The choice of measure changes the apparent external position. Comparing the Czech national 336 more-than-3"
+    },
+    {
+      "page": 16,
+      "chars": 2157,
+      "head": "Page 16 of 32 4.8 Uncertainty and sensitivity analyses 360 Table 2, Panel B, and Supplementary Tables S1-S7 summarise th"
+    },
+    {
+      "page": 17,
+      "chars": 2106,
+      "head": "Page 17 of 32 5. Discussion 385 5.1 Main findings 386 Four findings answer the questions posed in Section 1. First, the "
+    },
+    {
+      "page": 18,
+      "chars": 2247,
+      "head": "Page 18 of 32 measure comparison of the national rate with the EU-27 ESAW rate understates the like-for- 409 like gap by"
+    },
+    {
+      "page": 19,
+      "chars": 2021,
+      "head": "Page 19 of 32 The audit framework transfers to other producers of official statistics that publish aggregate 433 tables "
+    },
+    {
+      "page": 20,
+      "chars": 2200,
+      "head": "Page 20 of 32 5.4 Limitations 456 The audit used published aggregate tables only, did not use individual or firm records"
+    },
+    {
+      "page": 21,
+      "chars": 1824,
+      "head": "Page 21 of 32 exclude a simultaneous change in true incidence. The national-ESAW ratio factorises into 481 numerator sco"
+    },
+    {
+      "page": 22,
+      "chars": 238,
+      "head": "Page 22 of 32 Author contributions The first author designed the audit, extracted and checked the data, 504 performed th"
+    },
+    {
+      "page": 23,
+      "chars": 1455,
+      "head": "Page 23 of 32 Tables 507 Table 1. Work accidents, insured persons and rates in the Czech Republic, 2015-2025 508 Year Al"
+    },
+    {
+      "page": 24,
+      "chars": 1739,
+      "head": "Page 24 of 32 Table 2. Decomposition of the 2024-2025 all-accident rate change and sensitivity checks 516 Panel A. Decom"
+    },
+    {
+      "page": 25,
+      "chars": 2614,
+      "head": "Page 25 of 32 Table 3. External official benchmarks: Eurostat ESAW standardised incidence rates 528 and Labour Force Sur"
+    },
+    {
+      "page": 26,
+      "chars": 1692,
+      "head": "Page 26 of 32 Figure legends 546 547 Figure 1. Czech work accident rates, insured persons and the 2024-2025 decompositio"
+    },
+    {
+      "page": 27,
+      "chars": 1450,
+      "head": "Page 27 of 32 563 Figure 2. Czech national rates and ESAW standardised measures, 2015-2024. (A) ESAW standardised non-fa"
+    },
+    {
+      "page": 28,
+      "chars": 1304,
+      "head": "Page 28 of 32 References 578 Balk, B. M. 2025. \"Martini Indices, Fisher Indices, and Consistency-in-Aggregation.\" 579 Jo"
+    },
+    {
+      "page": 29,
+      "chars": 1655,
+      "head": "Page 29 of 32 Český statistický úřad and Státní úřad inspekce práce. 2025. Pracovní neschopnost pro 597 nemoc a úraz v Č"
+    },
+    {
+      "page": 30,
+      "chars": 1574,
+      "head": "Page 30 of 32 Eurostat. 2026d. \"Accidents at work statistics.\" Statistics Explained, accessed December 29, 621 2026. htt"
+    },
+    {
+      "page": 31,
+      "chars": 1662,
+      "head": "Page 31 of 32 Koštuříková, I. 2016. \"The Effect of Changes in Sickness Insurance on Incapacity for Work 643 in Selected "
+    },
+    {
+      "page": 32,
+      "chars": 941,
+      "head": "Page 32 of 32 Státní úřad inspekce práce. 2025. Analytická zpráva o pracovní úrazovosti v České republice 666 v roce 202"
+    }
+  ]
+}

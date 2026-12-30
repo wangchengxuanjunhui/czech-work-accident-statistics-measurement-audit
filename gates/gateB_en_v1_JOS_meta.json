@@ -1,0 +1,136 @@
+{
+ "deepseek": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro",
+  "ok": true,
+  "finish": "stop",
+  "elapsed_sec": 471.1,
+  "requested_at": "2026-12-30T22:59:14",
+  "usage": {
+   "prompt_tokens": 26670,
+   "completion_tokens": 28379,
+   "total_tokens": 55049,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 26034,
+    "safety_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 26670
+  },
+  "error": null,
+  "text_chars": 8759,
+  "text_file": "gateB_en_v1_JOS_deepseek_text.txt",
+  "text_bytes": 8853,
+  "text_sha256": "ffa748e1cb9c50f6a6702b23491b20dca6f5ab30eb4d666bcbc7a85a0e8481cd",
+  "prompt_file": "gateB_en_v1_JOS_prompt_deepseek.txt",
+  "prompt_bytes": 88231,
+  "prompt_sha256": "8d0ffb427bd195a851fdcea3c6f9322dedbf91d63ef4f24ba364fc831a0d6674",
+  "raw_file": "gateB_en_v1_JOS_deepseek_raw.json",
+  "raw_bytes": 9600,
+  "raw_sha256": "a25069fd24c74aa29e8e30d9483833ea7bf1d36254caa0b017c8098ed72741f8",
+  "text_lines": 62
+ },
+ "glm": {
+  "provider": "siliconflow",
+  "model": "zai-org/GLM-5.3",
+  "ok": true,
+  "finish": "stop",
+  "elapsed_sec": 438.5,
+  "requested_at": "2026-12-30T22:59:14",
+  "usage": {
+   "prompt_tokens": 27797,
+   "completion_tokens": 73085,
+   "total_tokens": 100882,
+   "completion_tokens_details": {
+    "reasoning_tokens": 69710
+   },
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 27797
+  },
+  "error": null,
+  "text_chars": 11527,
+  "text_file": "gateB_en_v1_JOS_glm_text.txt",
+  "text_bytes": 11609,
+  "text_sha256": "494fc1c68b607eef6b34fc01e74a7ceab386c6368c3ff144bfa750a1cdc099f7",
+  "prompt_file": "gateB_en_v1_JOS_prompt_glm.txt",
+  "prompt_bytes": 88351,
+  "prompt_sha256": "15b6ff953acff34f464eb199d677f46d68e9eb25f77c163e3bbf824514c66f1e",
+  "raw_file": "gateB_en_v1_JOS_glm_raw.json",
+  "raw_bytes": 12403,
+  "raw_sha256": "c10933500ca23d9717b73892eeccfc65aadb42075abe94e3e36c10ee1a6f4adf",
+  "text_lines": 50
+ },
+ "kimi": {
+  "ok": false,
+  "error": "raw file missing"
+ },
+ "qwen": {
+  "provider": "siliconflow",
+  "model": "Qwen/Qwen3.6-35B-A3B",
+  "ok": true,
+  "finish": "stop",
+  "elapsed_sec": 100.8,
+  "requested_at": "2026-12-30T22:59:14",
+  "usage": {
+   "prompt_tokens": 32688,
+   "completion_tokens": 6974,
+   "total_tokens": 39662,
+   "completion_tokens_details": {
+    "reasoning_tokens": 5021
+   },
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 32688
+  },
+  "error": null,
+  "text_chars": 6722,
+  "text_file": "gateB_en_v1_JOS_qwen_text.txt",
+  "text_bytes": 6814,
+  "text_sha256": "1b22c08643713210a00de909edd0fad124af4fcb9efd2e4fec373f0ada85027c",
+  "prompt_file": "gateB_en_v1_JOS_prompt_qwen.txt",
+  "prompt_bytes": 88537,
+  "prompt_sha256": "22021f28db10a8c2ce5cc89b300c86251007987fca7477c4d88e1d5cf23787d4",
+  "raw_file": "gateB_en_v1_JOS_qwen_raw.json",
+  "raw_bytes": 7517,
+  "raw_sha256": "17aed94ee7898fd267b3d6a0079bad14b54d2f9d0098bc47f463058770c38880",
+  "text_lines": 42
+ },
+ "ling": {
+  "provider": "siliconflow",
+  "model": "inclusionAI/Ling-flash-2.0",
+  "ok": true,
+  "finish": "stop",
+  "elapsed_sec": 64.3,
+  "requested_at": "2026-12-30T22:59:14",
+  "usage": {
+   "prompt_tokens": 32918,
+   "completion_tokens": 2846,
+   "total_tokens": 35764,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 32918
+  },
+  "error": null,
+  "text_chars": 7592,
+  "text_file": "gateB_en_v1_JOS_ling_text.txt",
+  "text_bytes": 7693,
+  "text_sha256": "7cd80273b6c1a9f424df5360066df6539c62609740a4c77ba761a6c0462d720d",
+  "prompt_file": "gateB_en_v1_JOS_prompt_ling.txt",
+  "prompt_bytes": 88627,
+  "prompt_sha256": "cee87e8b9c5714bb76d3580de9d1ceb24a673a746437c0fc57c7d837f2a0a9f7",
+  "raw_file": "gateB_en_v1_JOS_ling_raw.json",
+  "raw_bytes": 8412,
+  "raw_sha256": "a1ad33f083d21894be56f3438152d2c83e5e8dbdd3ca95873a33aa23b4b958b1",
+  "text_lines": 98
+ }
+}

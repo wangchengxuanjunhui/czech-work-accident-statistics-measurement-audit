@@ -1,0 +1,62 @@
+{
+  "task": "round-027 Czech candidate 3 stage 3 v0.6 JPH proof set: Gate C + proof writing-gate",
+  "generated_at": "2026-12-29 22:17:25",
+  "gateC": [
+    {
+      "key": "manuscript",
+      "docx": "Manuscript_v0.6_JPH_门A校样.docx",
+      "bytes": 1385531,
+      "sha256": "c142e70667ce04e9d6656e2fed1a9f75ff0dabb19ee56a19c36c931c4c60322b",
+      "returncode": 0,
+      "fail": 0,
+      "warn": 0,
+      "ok": true,
+      "log": "gateC_jph_v06_proof_1_20261229.log",
+      "log_sha256": "35fcc944112abf21a227dac16b33c839e3784cbe59f9433fe74e8d1a3354cdfb",
+      "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-捷克工作事故统计测量审计\\Manuscript_v0.6_JPH_门A校样.docx（32301 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    },
+    {
+      "key": "strobe",
+      "docx": "STROBE_v6_JPH_门A校样.docx",
+      "bytes": 42429,
+      "sha256": "ed5bb337319f2f20543e440484b56c8cdbadfbca066f2becb649d8763943fe8e",
+      "returncode": 0,
+      "fail": 0,
+      "warn": 0,
+      "ok": true,
+      "log": "gateC_jph_v06_proof_2_20261229.log",
+      "log_sha256": "f9f465533f9493ea8c28116cf1b0196c9df3f6bf4917e4301901d9053b26d229",
+      "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-捷克工作事故统计测量审计\\STROBE_v6_JPH_门A校样.docx（1672 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    },
+    {
+      "key": "supp",
+      "docx": "Supplementary_Tables_S1_S6_JPH_v06_门A校样.docx",
+      "bytes": 49180,
+      "sha256": "75ffce2ed3428bdd0f6c47f8359a8e3225578fc599e1eb0f920ec48d5dc11fde",
+      "returncode": 0,
+      "fail": 0,
+      "warn": 0,
+      "ok": true,
+      "log": "gateC_jph_v06_proof_3_20261229.log",
+      "log_sha256": "b3727245148657f602dbe2074de006f2616cc465c614e16e85c7c9d3dee79dfe",
+      "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-捷克工作事故统计测量审计\\Supplementary_Tables_S1_S6_JPH_v06_门A校样.docx（2536 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    }
+  ],
+  "writing_gate": {
+    "docx": "Manuscript_v0.6_JPH_门A校样.docx",
+    "returncode": 0,
+    "verdict": "PASS",
+    "reason": "无阻断项、无警告项",
+    "ai_score": 20.2,
+    "ai_risk": "low",
+    "ai_under_40": true,
+    "finding_counts": {
+      "limitation_marker": 1,
+      "long_sentence": 32
+    },
+    "passed": true,
+    "log": "jph_v06_writing_gate_proof_Manuscript_20261229.log",
+    "log_sha256": "f03f319a75e12fd7d07a5d1544dd129e116c36cef6ae95bb922c981e7bbae0e3"
+  },
+  "all_pass": true
+}

@@ -1,0 +1,232 @@
+{
+  "generated": "2026-12-30 22:53:37",
+  "journal": "Journal of Official Statistics (SAGE)",
+  "article_type": "Original article (double-anonymized main manuscript)",
+  "source": {
+    "file": "Manuscript_en_v1_JOS.md",
+    "sha256": "b440a0026a66395c7900ecca373ca8d6c0dc0a22c7a62e749e87c6339ea040c6",
+    "bytes": 56579,
+    "lines": 330
+  },
+  "figures": [
+    {
+      "file": "Figure1_Czech_rates_denominator_decomposition_bw.png",
+      "sha256": "4d8fa410453c85ac11570dae80e836c161f8e6ee188cb017d6aa6caebd0c24d5",
+      "bytes": 445126
+    },
+    {
+      "file": "Figure2_Czech_ESAW_gap_factors_bw.png",
+      "sha256": "2dd3b294b899da6c41e10fc964b66bce9713ac9d28b53eb339055db12e5e4226",
+      "bytes": 372053
+    }
+  ],
+  "outputs": {
+    "docx": {
+      "file": "GateA_proof_Manuscript_en_v1_JOS.docx",
+      "sha256": "cf2c1129417de868472204fa0f05f95cbe2e78bcffc937d2992e2fd74fe3f785",
+      "bytes": 816542
+    },
+    "pdf": {
+      "file": "GateA_proof_Manuscript_en_v1_JOS.pdf",
+      "sha256": "fdb8db8ec22054b7dba62a45b3e1ca819e70d615d99ef5291bce576dbf43e720",
+      "bytes": 630196
+    }
+  },
+  "word_pages": 30,
+  "word_words": 7925,
+  "pdf_pages": 30,
+  "line_numbers": {
+    "count": 664,
+    "min": 2,
+    "max": 665,
+    "continuous": true
+  },
+  "build": {
+    "tables": 6,
+    "figures": 2,
+    "headings": [
+      "Abstract",
+      "1. Introduction",
+      "2. Data, definitions and production chain",
+      "3. Audit framework and methods",
+      "4. Results",
+      "5. Discussion",
+      "6. Conclusions",
+      "7. Declarations",
+      "References",
+      "Tables"
+    ],
+    "table_font_pt": {
+      "Table 1": 8.0,
+      "Table 2": 8.0,
+      "Table 3": 8.0,
+      "Table 4": 8.0,
+      "Table 5": 8.0,
+      "Table 6": 8.0
+    }
+  },
+  "format": {
+    "page": "A4",
+    "margins_cm": 2.54,
+    "font": "Times New Roman",
+    "body_pt": 12,
+    "body_line_spacing": 2.0,
+    "caption_pt": 9.5,
+    "caption_line_spacing": 1.15,
+    "figure_width_cm": 10.0,
+    "line_numbers": "continuous, left margin",
+    "footer": "Page X of Y"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "chars": 1923,
+      "head": "Page 1 of 30 Auditing the quality of official work accident statistics: denominators, 2 definitional breaks, revisions a"
+    },
+    {
+      "page": 2,
+      "chars": 2215,
+      "head": "Page 2 of 30 published rate can be read as a change in risk even when it reflects a contracting denominator, 26 a defini"
+    },
+    {
+      "page": 3,
+      "chars": 2279,
+      "head": "Page 3 of 30 Union, Slovakia and the Czech Republic (Hollá et al. 2023) and analysed the effects of 51 sickness-insuranc"
+    },
+    {
+      "page": 4,
+      "chars": 2046,
+      "head": "Page 4 of 30 2025 increase in the Czech all-accident rate to the denominator through a log decomposition 76 and two coun"
+    },
+    {
+      "page": 5,
+      "chars": 1986,
+      "head": "Page 5 of 30 count and standardised incidence rates whose denominators are employed persons. The 100 national and intern"
+    },
+    {
+      "page": 6,
+      "chars": 1924,
+      "head": "Page 6 of 30 numerator and denominator effects and computes counterfactual rates; P7 tests aggregation 124 closure by co"
+    },
+    {
+      "page": 7,
+      "chars": 1904,
+      "head": "Page 7 of 30 958,918. Adding D to the 2024 average insured denominator gives the upper-bound 148 denominator 149 I_2024^"
+    },
+    {
+      "page": 8,
+      "chars": 1929,
+      "head": "Page 8 of 30 ESAW crude rate. The ESAW crude rate is C_E = 100,000 × N_E / P_E, so the number of 172 employed persons im"
+    },
+    {
+      "page": 9,
+      "chars": 2032,
+      "head": "Page 9 of 30 3.7 Sensitivity analyses and external benchmarks 196 Procedure P8 runs eight groups of sensitivity analyses"
+    },
+    {
+      "page": 10,
+      "chars": 2025,
+      "head": "Page 10 of 30 (-6.75%), fatal accidents from 131 to 87 (-33.59%) and severe accidents from 1,311 to 783 (- 220 40.27%). "
+    },
+    {
+      "page": 11,
+      "chars": 2001,
+      "head": "Page 11 of 30 (+958,918; +20.5%), while average insured employees changed little, from 4,667.9 to 4,669.4 243 thousand. "
+    },
+    {
+      "page": 12,
+      "chars": 2194,
+      "head": "Page 12 of 30 Fatal accidents in 2024 (70) agreed across all five sources: ČSÚ 2024, ČSÚ 2025, SÚIP 2024, 267 SÚIP 2025 "
+    },
+    {
+      "page": 13,
+      "chars": 2099,
+      "head": "Page 13 of 30 accident rate fell 0.30% for men (1,225.84 to 1,222.17) and rose 3.50% for women (623.73 to 291 645.54); w"
+    },
+    {
+      "page": 14,
+      "chars": 1993,
+      "head": "Page 14 of 30 opposite direction: the ESAW standardised fatal rate was 2.04 in 2023 and 2.14 in 2024 315 against nationa"
+    },
+    {
+      "page": 15,
+      "chars": 2178,
+      "head": "Page 15 of 30 1.47 against 2.10 (-30.00%) in 2024. On the standardised comparison Czechia is close to the 338 EU-27 aver"
+    },
+    {
+      "page": 16,
+      "chars": 1983,
+      "head": "Page 16 of 30 of accidents with three days of absence or less rose from 710 (2015) to 1,163 (2025), with a 363 2024-2025"
+    },
+    {
+      "page": 17,
+      "chars": 2355,
+      "head": "Page 17 of 30 DPP registrations to the 2024 average denominator as an upper bound raises the denominator 387 by 20.13%, "
+    },
+    {
+      "page": 18,
+      "chars": 2199,
+      "head": "Page 18 of 30 2026), and provide a bridge table for the national-ESAW gap. Sixth, disclose the size of 412 unallocated c"
+    },
+    {
+      "page": 19,
+      "chars": 2231,
+      "head": "Page 19 of 30 insured persons and the employed-person denominator used in the international indicator do 436 not cover t"
+    },
+    {
+      "page": 20,
+      "chars": 1900,
+      "head": "Page 20 of 30 Scopus, Web of Science, Embase or Czech-language databases, and the closest papers were 461 not read in fu"
+    },
+    {
+      "page": 21,
+      "chars": 1644,
+      "head": "Page 21 of 30 Data availability All source files are publicly available official statistics with the URLs cited 484 in t"
+    },
+    {
+      "page": 22,
+      "chars": 1553,
+      "head": "Page 22 of 30 Česká správa sociálního zabezpečení. 2025. Zpráva o činnosti ČSSZ za rok 2024. Prague: 506 ČSSZ. 507 https"
+    },
+    {
+      "page": 23,
+      "chars": 1683,
+      "head": "Page 23 of 30 Eurostat. 2026b. \"Accidents at work - non-fatal accidents at work by NACE activity and 529 severity (datas"
+    },
+    {
+      "page": 24,
+      "chars": 1719,
+      "head": "Page 24 of 30 Gootzen, Y. A. P. M., A. van Delden, and P. J. H. Daas. 2026. \"A Framework for Using 553 Metadata to Combi"
+    },
+    {
+      "page": 25,
+      "chars": 1422,
+      "head": "Page 25 of 30 Scholtus, S. 2025. \"The Unknown Future of Statistical Data Editing: Some Imputations.\" 576 Journal of Offi"
+    },
+    {
+      "page": 26,
+      "chars": 1455,
+      "head": "Page 26 of 30 Tables 596 Table 1. Work accidents, insured persons and rates in the Czech Republic, 2015-2025 597 Year Al"
+    },
+    {
+      "page": 27,
+      "chars": 1719,
+      "head": "Page 27 of 30 Table 2. Decomposition of the 2024-2025 all-accident rate change and sensitivity checks 605 Panel A. Decom"
+    },
+    {
+      "page": 28,
+      "chars": 2399,
+      "head": "Page 28 of 30 Table 3. External official benchmarks: Eurostat ESAW standardised incidence rates 617 and Labour Force Sur"
+    },
+    {
+      "page": 29,
+      "chars": 1672,
+      "head": "Page 29 of 30 Figure legends 634 635 Figure 1. Czech work accident rates, insured persons and the 2024-2025 decompositio"
+    },
+    {
+      "page": 30,
+      "chars": 1450,
+      "head": "Page 30 of 30 651 Figure 2. Czech national rates and ESAW standardised measures, 2015-2024. (A) ESAW standardised non-fa"
+    }
+  ]
+}
