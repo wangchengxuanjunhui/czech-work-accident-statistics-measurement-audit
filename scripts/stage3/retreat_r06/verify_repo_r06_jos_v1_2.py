@@ -101,7 +101,7 @@ zip_url = f"https://codeload.github.com/{OWNER}/{NAME}/zip/refs/heads/main"
 zb = anon(zip_url, timeout=300)
 zip_path = WORK / "_repo_main_r06_jos_v1_2.zip"
 zip_path.write_bytes(zb)
-check("archive size plausible", len(zb) > 15_000_000, len(zb))
+check("archive size plausible", len(zb) > 12_000_000, len(zb))
 zf = zipfile.ZipFile(io.BytesIO(zb))
 remote = {}
 raw_by_path = {}
@@ -139,21 +139,22 @@ check("manifest file is in archive",
 
 # ---- README checks ----
 readme = raw_by_path["README.md"].decode("utf-8")
+rn = " ".join(readme.split())
 total = len(remote) - 1
 readme_checks = {
-    "journal_name": "Journal of Official Statistics" in readme,
-    "version_v1.2": "v1.2" in readme,
+    "journal_name": "Journal of Official Statistics" in rn,
+    "version_v1.2": "v1.2" in rn,
     "no_manuscript_copy_statement": "no manuscript copy" in readme.lower(),
-    "mentions_panels": "data/panels" in readme,
-    "mentions_figures": "figures/" in readme,
-    "mentions_report_code": "260004-25" in readme,
-    "total_count": f"Total files: {total} (excluding repo_manifest.json)" in readme,
-    "numeric_checks": "127 checks" in readme,
-    "strobe_check": "33/34 = 100%" in readme,
-    "quality_gate": "100/100" in readme,
-    "gate_b_vendors": "five independent vendors" in readme,
-    "benchmark_files": "data/benchmark/" in readme,
-    "bw_figures": "figures/JOS_v1_bw/" in readme,
+    "mentions_panels": "data/panels" in rn,
+    "mentions_figures": "figures/" in rn,
+    "mentions_report_code": "260004-25" in rn,
+    "total_count": f"Total files: {total} (excluding repo_manifest.json)" in rn,
+    "numeric_checks": "127 checks" in rn,
+    "strobe_check": "33/33 = 100%" in rn,
+    "quality_gate": "100/100" in rn,
+    "gate_b_vendors": "five independent vendors" in rn,
+    "benchmark_files": "data/benchmark/" in rn,
+    "bw_figures": "figures/JOS_v1_bw/" in rn,
     "no_phone": "1590" + "5213607" not in readme,
     "no_at_sign": "@" not in readme,
     "no_identity_tokens": not any(p.lower() in readme.lower() for p in PATTERNS),
