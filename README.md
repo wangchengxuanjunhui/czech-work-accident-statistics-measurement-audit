@@ -13,11 +13,14 @@ Eurostat ESAW datasets for the Czech Republic.
 This repository was updated on 2026-12-31 for the Journal of Official
 Statistics submission version v1.2 (double-anonymous, title "Auditing the
 quality of official work accident statistics: denominators, definitional
-changes and cross-source revisions in Czechia, 2015-2025"). It contains no
-manuscript copy and no author-identifying text. Working records that name the
-author in the local archive are deposited here as redacted copies, with
-author identifiers replaced by neutral placeholders. The earlier v0.5 archive
-remains available in git history. Total files: 313 (excluding repo_manifest.json).
+breaks, revisions and the national-ESAW gap in Czechia, 2015-2025"). The
+manuscript was submitted to the Journal of Official Statistics on 2026-12-31
+through SAGE ScholarOne Manuscripts (manuscript number JOS-2026-0358); see
+`docs/submission_status_JOS_2026-12-31.md`. It contains no manuscript copy and
+no author-identifying text. Working records that name the author in the local
+archive are deposited here as redacted copies, with author identifiers
+replaced by neutral placeholders. The earlier v0.5 archive remains available
+in git history. Total files: 314 (excluding repo_manifest.json).
 
 ## What the study does
 
@@ -72,11 +75,11 @@ remains available in git history. Total files: 313 (excluding repo_manifest.json
 - `figures/`: the v0.5 colour figures (PNG and LZW TIFF), source CSVs, captions
   and manifest, plus `figures/JOS_v1_bw/`: 2 single-channel grayscale 600 dpi
   figures (PNG and LZW TIFF pairs), their source CSVs, captions and manifest.
-- `docs/`: 41 records: STROBE checklists (JPH versions and JOS v1, v1.1,
+- `docs/`: 42 records: STROBE checklists (JPH versions and JOS v1, v1.1,
   v1.2), supplementary tables S1-S7, number reconciliation reports (v0.5, v0.6
   and JOS v1 to v1.2), Gate A and Gate B records, Gate C record, innovation
-  and journal recommendation records, argument-chain self-check and AI-use
-  record.
+  and journal recommendation records, argument-chain self-check, AI-use record
+  and the submission status record.
 - `gates/`: 44 gate outputs: quality gate report, numbers reconciliation
   JSON files, proof and Gate A/C gate logs, Gate B metadata, benchmark and
   verification results.

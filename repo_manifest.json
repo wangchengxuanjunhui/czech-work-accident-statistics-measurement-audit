@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-31T01:29:43",
+ "generated_at": "2026-12-31T02:12:23",
  "repo": "czech-work-accident-statistics-measurement-audit",
- "file_count": 313,
+ "file_count": 314,
  "files": {
   "README.md": {
-   "bytes": 7713,
-   "sha256": "0aa97e6810bac4fc1cebfea348701ac6c2251dc90cbc52bedb8b863825198ed2"
+   "bytes": 7952,
+   "sha256": "b84d307c20f84d9c8693058f39cbcd186fb5754841ef7d1c5885595b08a7ae70"
   },
   "data/benchmark/benchmark_esaw_mi01_eu27_neighbours.json": {
    "bytes": 5851,
@@ -184,8 +184,8 @@
    "sha256": "a44bdbaa06f8c405c53a0a79490d78711576070e5a2521e7fa0e1bee86d76974"
   },
   "docs/AI使用记录.md": {
-   "bytes": 27509,
-   "sha256": "603117658cb4749a04a35d11fc9c40b9d57253e78b8e1d714a644cfe5e54d165"
+   "bytes": 28575,
+   "sha256": "f16ce436fb6aa71d973b842fb6af9c11d2296f2ab6450934a91bebac0786dfcf"
   },
   "docs/Numbers_traceability_stage3_v01_Czech.md": {
    "bytes": 7734,
@@ -259,6 +259,10 @@
    "bytes": 16082,
    "sha256": "cf096577e808e367b90ea76a94c42757cd15cf1caf1e9882938dd4b0de074779"
   },
+  "docs/submission_status_JOS_2026-12-31.md": {
+   "bytes": 3133,
+   "sha256": "62774265a2d88d595cdb3304c66b44cd5a4aa978a06ab358c8a98063308c737a"
+  },
   "docs/创新性评估.md": {
    "bytes": 14829,
    "sha256": "499b0a969c62f9934617cd52495893032be02f947b235a959030cbe6e43cf39c"
@@ -308,8 +312,8 @@
    "sha256": "74030c00b739890963004ea46bc8f0c15d3920a2da2bfbda5e720e7647bd9c61"
   },
   "docs/论证链自检.md": {
-   "bytes": 35957,
-   "sha256": "263ba8626274f3a23ee404e4bb014fdacb035b443364c099081157a5052cd824"
+   "bytes": 37268,
+   "sha256": "e789abae80518bf9a8e1d60f787b61c2065abf13f10eac198d4f81c86a0262dd"
   },
   "docs/门A_逐页目检记录_en_v1.1_JOS_2026-12-30.md": {
    "bytes": 6680,
